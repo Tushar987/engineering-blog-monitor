@@ -1,5 +1,15 @@
 [
   {
+    "id": "https://blog.bytebytego.com/p/last-call-cyber-monday-sale-on-bytebytego",
+    "blog_name": "ByteByteGo",
+    "title": "Last Call: Cyber Monday Sale on ByteByteGo Live Courses Ends Soon",
+    "link": "https://blog.bytebytego.com/p/last-call-cyber-monday-sale-on-bytebytego",
+    "summary": "Our biggest sale of the year is live!",
+    "published_iso": "2026-11-29T17:26:33+00:00",
+    "published_display": "2026-11-29",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
     "id": "https://blog.bytebytego.com/p/limited-time-offer-all-in-one-interview-33c",
     "blog_name": "ByteByteGo",
     "title": "⏳ LIMITED TIME OFFER: All in One Interview Prep Black Friday Sale",
@@ -908,16 +918,6 @@
     "published_iso": "2026-11-03T17:00:35+00:00",
     "published_display": "2026-11-03",
     "feed_url": "https://engineering.fb.com/feed/"
-  },
-  {
-    "id": "https://blog.bytebytego.com/p/how-netflix-uses-ai-agents-for-performance",
-    "blog_name": "ByteByteGo",
-    "title": "How Netflix Uses AI Agents for Performance Engineering",
-    "link": "https://blog.bytebytego.com/p/how-netflix-uses-ai-agents-for-performance",
-    "summary": "The Netflix engineering team has developed an autonomous performance agent system. In this article, we&#8217;ll be learning more about it.",
-    "published_iso": "2026-11-03T16:31:10+00:00",
-    "published_display": "2026-11-03",
-    "feed_url": "https://blog.bytebytego.com/feed"
   },
   {
     "id": "01M6GJ3RNQ17SDPWXJVW49JAFW",

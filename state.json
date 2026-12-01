@@ -113,6 +113,7 @@
     "d4d29b07b87e5cdd51a7c5bca643edfbbf406283"
   ],
   "https://blog.bytebytego.com/feed": [
+    "https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline",
     "https://blog.bytebytego.com/p/last-call-cyber-monday-sale-on-bytebytego",
     "https://blog.bytebytego.com/p/limited-time-offer-all-in-one-interview-33c",
     "https://blog.bytebytego.com/p/the-life-of-a-database-row-what-really",
@@ -248,6 +249,7 @@
     "https://blog.bytebytego.com/p/how-doordash-built-a-testing-system"
   ],
   "https://blog.cloudflare.com/rss/": [
+    "01M8QHTG2X8919VMG9FHJMCABJ",
     "01M87EHEACB4SNPV680X1CZPQ1",
     "01M7XNSFEMYQNMHGRYWVF2TQ82",
     "01M7X91JJQ5CWGQ65DZBAHW4Q9",
@@ -446,16 +448,16 @@
     "2rMCnbhtTEow346RobyHOh",
     "7oyaTqoAEONU38GUoFIdOa",
     "1laDOhrU8AchkELZi1AHGz",
-    "3DirDATXQ2gKSrJoeWtdTd",
-    "14SzggagKjSpBr8SZxHcYL"
+    "3DirDATXQ2gKSrJoeWtdTd"
   ],
   "https://developers.googleblog.com/feeds/posts/default?alt=rss": [
+    "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
     "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
     "https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/",
-    "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/",
-    "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
     "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/",
     "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/",
+    "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
+    "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/",
     "https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/",
     "https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/",
     "https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio/",
@@ -870,6 +872,7 @@
     "https://medium.com/p/c714d6910b45"
   ],
   "https://netflixtechblog.com/feed": [
+    "https://medium.com/p/a13b8b1ae8da",
     "https://medium.com/p/e244944cdc38",
     "https://medium.com/p/d7d85859d808",
     "https://medium.com/p/6b0811a1c015",

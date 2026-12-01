@@ -1,5 +1,35 @@
 [
   {
+    "id": "01M8QHTG2X8919VMG9FHJMCABJ",
+    "blog_name": "Cloudflare Blog",
+    "title": "Post-quantum cryptography is still safe",
+    "link": "https://blog.cloudflare.com/pq-is-still-safe/",
+    "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
+    "published_iso": "2026-12-01T01:04:14+00:00",
+    "published_display": "2026-12-01",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
+    "id": "https://medium.com/p/a13b8b1ae8da",
+    "blog_name": "Netflix Tech Blog",
+    "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+    "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
+    "summary": "Leo Isikdogan , Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul Debevec Image quality is often reduced to one number: resolution. But in professional media production, more pixels barely scratch the surface. It’s only one dimension of improving an image. Each pixel also needs enough bit depth, dynamic range, and color information to survive compositing, color grading, and HDR finis",
+    "published_iso": "2026-11-30T17:01:05+00:00",
+    "published_display": "2026-11-30",
+    "feed_url": "https://netflixtechblog.com/feed"
+  },
+  {
+    "id": "https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline",
+    "blog_name": "ByteByteGo",
+    "title": "Airbnb’s Same-Day Bug Fix Pipeline for Prod LLMs",
+    "link": "https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline",
+    "summary": "In this article, we&#8217;ll look at how the Airbnb engineering team built such a solution.",
+    "published_iso": "2026-11-30T16:30:57+00:00",
+    "published_display": "2026-11-30",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
     "id": "https://blog.bytebytego.com/p/last-call-cyber-monday-sale-on-bytebytego",
     "blog_name": "ByteByteGo",
     "title": "Last Call: Cyber Monday Sale on ByteByteGo Live Courses Ends Soon",
@@ -890,16 +920,6 @@
     "feed_url": "https://discord.com/blog/rss.xml"
   },
   {
-    "id": "https://blog.bytebytego.com/p/how-anthropic-redesigned-source-control",
-    "blog_name": "ByteByteGo",
-    "title": "How Anthropic Redesigned Source Control",
-    "link": "https://blog.bytebytego.com/p/how-anthropic-redesigned-source-control",
-    "summary": "In this article, we&#8217;ll look at the architecture behind Scion.",
-    "published_iso": "2026-11-04T16:30:59+00:00",
-    "published_display": "2026-11-04",
-    "feed_url": "https://blog.bytebytego.com/feed"
-  },
-  {
     "id": "01M6HZ245M2MBZAF7ZQXKC85X6",
     "blog_name": "Cloudflare Blog",
     "title": "See the agents, set the terms: New visibility and control for personal agents",
@@ -968,16 +988,6 @@
     "published_iso": "2026-11-02T00:00:00+00:00",
     "published_display": "2026-11-02",
     "feed_url": "https://discord.com/blog/rss.xml"
-  },
-  {
-    "id": "01M66XYRNK559YY01V2P37EBD7",
-    "blog_name": "Cloudflare Blog",
-    "title": "4 real? Tracking exploitation and patching of eMudhra’s weak keys",
-    "link": "https://blog.cloudflare.com/emudhra-patching/",
-    "summary": "Four, just four: that’s the key to break into any unpatched connection on the Internet that is using eMudhra certificates. Here’s how we quickly patched Cloudflare, what evidence we can see of attempted exploitation, and how much of the rest of the Internet remains exposed.",
-    "published_iso": "2026-10-30T17:38:50+00:00",
-    "published_display": "2026-10-30",
-    "feed_url": "https://blog.cloudflare.com/rss/"
   },
   {
     "id": "https://stripe.com/blog/stripe-on-stripe-what-we-learned-moving-1b-in-vendor-payments-to-global-payouts",
@@ -1226,16 +1236,6 @@
     "link": "https://netflixtechblog.com/datajunction-as-netflixs-answer-to-the-missing-piece-of-the-modern-data-stack-92af926b40a5?source=rss----2615bd06b42e---4",
     "summary": "by Olek Gorajek , Samuel Redai , Yian Shang Intro Our Netflix journey from data to dashboards, particularly within the space of the experimentation platform, always presented a unique set of challenges. This blog post aims to illuminate these hurdles and explain how an innovative open-source metric platform became instrumental in overcoming some of them. We’ll showcase the critical role that DataJunction played in streamlining our data workflows and enhancing our ability to derive meaningful ins",
     "published_iso": "2026-10-14T19:59:08+00:00",
-    "published_display": "2026-10-14",
-    "feed_url": "https://netflixtechblog.com/feed"
-  },
-  {
-    "id": "https://medium.com/p/4c26be3a4d96",
-    "blog_name": "Netflix Tech Blog",
-    "title": "Measuring the Impact of Personalized Recommendations",
-    "link": "https://netflixtechblog.com/measuring-the-impact-of-personalized-recommendations-4c26be3a4d96?source=rss----2615bd06b42e---4",
-    "summary": "By Kevin Zielnicki, Guy Aridor, Aurélien Bibaut, Allen Tran, Winston Chou, and Nathan Kallus Introduction Personalization is everywhere on the internet. It shapes the products we discover, the stories we read, the music we hear, and the movies and TV shows we watch. At Netflix, personalization has been central to the member experience for decades — from the Netflix Prize to our modern recommender system that helps members navigate a large and constantly changing catalog. But personalization is n",
-    "published_iso": "2026-10-14T19:57:43+00:00",
     "published_display": "2026-10-14",
     "feed_url": "https://netflixtechblog.com/feed"
   },

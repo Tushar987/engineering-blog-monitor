@@ -3,7 +3,6 @@
     "5b03aa6a8c737324eeee9c9c1c0fa27b1753a9d9",
     "608b9718cd78d7bad53e16258b6eececc17f4117",
     "34e3f58957d140cb0a7cc78f747bf021cb8e3acc",
-    "21032a754af772d94513aab509023ccb8f6169e9",
     "e44e2b1054ed24e5940e4bc107c6686e17597378",
     "a18e7a1662af94e704259bfebef144002bbd20ad",
     "efb4eacda3e1a2fd8ec45eb38c453e9e81c07be9",
@@ -21,6 +20,7 @@
     "c53a9f27de6a8c56c80b5e62d50ac123ff3f9488",
     "9fe42959d47f73e681e9e8fdb985f693467e82bd",
     "83a09926a03424a2dc1fff6fbe2589a84bd1b3f8",
+    "21032a754af772d94513aab509023ccb8f6169e9",
     "e13fe514d28666fe270c34695b0f527b45ed2ca4",
     "16d062176d7800eeade829d2deacabd73788e224",
     "1bba751f546476a4c71e3c9ad8177dbf258e30d5",
@@ -113,6 +113,7 @@
     "d4d29b07b87e5cdd51a7c5bca643edfbbf406283"
   ],
   "https://blog.bytebytego.com/feed": [
+    "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search",
     "https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline",
     "https://blog.bytebytego.com/p/last-call-cyber-monday-sale-on-bytebytego",
     "https://blog.bytebytego.com/p/limited-time-offer-all-in-one-interview-33c",
@@ -912,6 +913,7 @@
     "https://medium.com/p/60d7e4244ea8"
   ],
   "https://shopify.engineering/blog.atom": [
+    "https://shopify.engineering/webmcp",
     "https://shopify.engineering/secure-agentic-apps",
     "https://shopify.engineering/cyber-chaos-monkey",
     "https://shopify.engineering/generative-discovery",
@@ -1110,8 +1112,7 @@
     "https://shopify.engineering/real-time-buyer-signal-data-pipeline-shopify-inbox",
     "https://shopify.engineering/bfcm-live-map-2021-apache-flink-redesign",
     "https://shopify.engineering/upgrading-mysql-shopify",
-    "https://shopify.engineering/remote-rendering-ui-extensibility",
-    "https://shopify.engineering/building-app-clip-react-native"
+    "https://shopify.engineering/remote-rendering-ui-extensibility"
   ],
   "https://slack.engineering/feed/": [
     "https://slack.engineering/?p=17832",

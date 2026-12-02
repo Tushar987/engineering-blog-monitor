@@ -1,5 +1,25 @@
 [
   {
+    "id": "https://shopify.engineering/webmcp",
+    "blog_name": "Shopify Engineering",
+    "title": "Shipping WebMCP tools in storefronts and Checkout",
+    "link": "https://shopify.engineering/webmcp",
+    "summary": "What we learned deploying these tools at scale, the hurdles we hit, and the changes we propose for better agentic experiences.",
+    "published_iso": "2026-12-01T18:39:38+00:00",
+    "published_display": "2026-12-01",
+    "feed_url": "https://shopify.engineering/blog.atom"
+  },
+  {
+    "id": "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search",
+    "blog_name": "ByteByteGo",
+    "title": "How Pinterest Built LLM-Powered Search in 20 Languages With Minimal Training",
+    "link": "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search",
+    "summary": "In this article, we&#8217;ll try to understand the design behind this approach.",
+    "published_iso": "2026-12-01T16:30:38+00:00",
+    "published_display": "2026-12-01",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
     "id": "01M8QHTG2X8919VMG9FHJMCABJ",
     "blog_name": "Cloudflare Blog",
     "title": "Post-quantum cryptography is still safe",
@@ -218,16 +238,6 @@
     "published_iso": "2026-11-19T14:00:00+00:00",
     "published_display": "2026-11-19",
     "feed_url": "https://blog.cloudflare.com/rss/"
-  },
-  {
-    "id": "21032a754af772d94513aab509023ccb8f6169e9",
-    "blog_name": "AWS Architecture Blog",
-    "title": "Aderant modernizes analytics data pipeline with Apache Iceberg and AWS Lambda",
-    "link": "https://aws.amazon.com/blogs/architecture/aderant-modernizes-analytics-data-pipeline-with-apache-iceberg-and-aws-lambda/",
-    "summary": "Learn how Aderant modernized the data pipeline behind its Stridyn legal analytics platform with Apache Iceberg, AWS Lambda, and AWS Glue, moving from 15-minute batch cycles to an event-driven medallion architecture that processes change data capture events in single-digit seconds for 700 tenants, with 10-26x faster queries and 77 percent lower cost.",
-    "published_iso": "2026-11-19T00:36:23+00:00",
-    "published_display": "2026-11-19",
-    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
   },
   {
     "id": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
@@ -870,16 +880,6 @@
     "feed_url": "https://blog.cloudflare.com/rss/"
   },
   {
-    "id": "https://blog.bytebytego.com/p/the-hidden-work-behind-every-database",
-    "blog_name": "ByteByteGo",
-    "title": "The Hidden Work Behind Every Database Request",
-    "link": "https://blog.bytebytego.com/p/the-hidden-work-behind-every-database",
-    "summary": "Read amplification, write amplification, and space amplification show the differences between logical work and physical cost.",
-    "published_iso": "2026-11-05T16:31:07+00:00",
-    "published_display": "2026-11-05",
-    "feed_url": "https://blog.bytebytego.com/feed"
-  },
-  {
     "id": "https://shopify.engineering/reflex",
     "blog_name": "Shopify Engineering",
     "title": "Reflex: an architecture for building mobile apps with agents",
@@ -966,6 +966,16 @@
     "link": "https://aws.amazon.com/blogs/architecture/how-to-run-a-dr-readiness-engagement/",
     "summary": "This final post turns the DR framework into a repeatable engagement: a five-step sequence from kickoff and gap assessment through progressive validation to an updated recovery commitment, with a real before-and-after example and ways to compress the timeline from months to weeks. Part 3 of a three-part series.",
     "published_iso": "2026-11-02T17:26:49+00:00",
+    "published_display": "2026-11-02",
+    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
+  },
+  {
+    "id": "83a09926a03424a2dc1fff6fbe2589a84bd1b3f8",
+    "blog_name": "AWS Architecture Blog",
+    "title": "Validating your DR commitment: From controlled test to real-world readiness",
+    "link": "https://aws.amazon.com/blogs/architecture/validating-your-dr-commitment-from-controlled-test-to-real-world-readiness/",
+    "summary": "After you define your DR targets, testing tells you whether they hold. This post walks through a four-level progressive validation model (tabletop, planned failover, surprise drill, and game day) and shows how each level surfaces a different class of recovery gap that feeds back into your commitment. Part 2 of a three-part series.",
+    "published_iso": "2026-11-02T17:26:33+00:00",
     "published_display": "2026-11-02",
     "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
   },
@@ -4987,16 +4997,6 @@
     "summary": "",
     "published_iso": "2021-04-01T18:45:00+00:00",
     "published_display": "2021-04-01",
-    "feed_url": "https://shopify.engineering/blog.atom"
-  },
-  {
-    "id": "https://shopify.engineering/building-web-app-ruby-rails",
-    "blog_name": "Shopify Engineering",
-    "title": "How to Build a Web App with and without Rails Libraries",
-    "link": "https://shopify.engineering/building-web-app-ruby-rails",
-    "summary": "How would we build a web application only using the standard Ruby libraries? In this article, I’ll break down the key foundational concepts of how a web application works while building one from the ground up. If we can build a web application only using Ruby libraries, why would we need web server interfaces like Rack and web applications like Ruby on Rails? By the end of this article, you’ll gain a new appreciation for Rails and its magic.",
-    "published_iso": "2021-03-26T16:18:36+00:00",
-    "published_display": "2021-03-26",
     "feed_url": "https://shopify.engineering/blog.atom"
   }
 ]

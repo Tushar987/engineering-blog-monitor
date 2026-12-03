@@ -1,5 +1,65 @@
 [
   {
+    "id": "01M8XVW93E0KAJH0HTD8QVZM69",
+    "blog_name": "Cloudflare Blog",
+    "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+    "link": "https://blog.cloudflare.com/project-quantum-leap/",
+    "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
+    "published_iso": "2026-12-03T12:13:29+00:00",
+    "published_display": "2026-12-03",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
+    "id": "https://blog.bytebytego.com/p/how-llms-see-a-picture",
+    "blog_name": "ByteByteGo",
+    "title": "How LLMs See a Picture",
+    "link": "https://blog.bytebytego.com/p/how-llms-see-a-picture",
+    "summary": "In this article, we&#8217;ll look at how LLMs see a picture.",
+    "published_iso": "2026-12-02T16:30:42+00:00",
+    "published_display": "2026-12-02",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
+    "id": "https://shopify.engineering/bfcm-skate-game",
+    "blog_name": "Shopify Engineering",
+    "title": "Inside Shopify’s 2026 BFCM skate game",
+    "link": "https://shopify.engineering/bfcm-skate-game",
+    "summary": "We built a skate park around Shopify’s BFCM globe. Here’s how we squeezed a multiplayer browser game into less than 20 MB.",
+    "published_iso": "2026-12-02T16:22:01+00:00",
+    "published_display": "2026-12-02",
+    "feed_url": "https://shopify.engineering/blog.atom"
+  },
+  {
+    "id": "https://shopify.engineering/treewalker",
+    "blog_name": "Shopify Engineering",
+    "title": "TreeWalker: Avoiding redundant work across rows and trees",
+    "link": "https://shopify.engineering/treewalker",
+    "summary": "Our open-source Rust inference engine scored Shopify's delivery model nearly 4x faster than our current evaluator.",
+    "published_iso": "2026-12-02T14:22:05+00:00",
+    "published_display": "2026-12-02",
+    "feed_url": "https://shopify.engineering/blog.atom"
+  },
+  {
+    "id": "01M8T07HRDAQ8TNX7HV9JM3BBB",
+    "blog_name": "Cloudflare Blog",
+    "title": "Varlock is joining Cloudflare",
+    "link": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+    "summary": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
+    "published_iso": "2026-12-02T14:00:00+00:00",
+    "published_display": "2026-12-02",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
+    "id": "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
+    "blog_name": "Stripe Engineering",
+    "title": "Launch global cards faster with Stripe’s managed stablecoin card program",
+    "link": "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
+    "summary": "Today, we’re introducing a managed stablecoin card program that gives businesses a faster, simpler way to offer branded virtual cards linked to their customers’ stablecoin balances.",
+    "published_iso": "2026-12-02T00:00:00+00:00",
+    "published_display": "2026-12-02",
+    "feed_url": "https://stripe.com/blog/feed.rss"
+  },
+  {
     "id": "https://shopify.engineering/webmcp",
     "blog_name": "Shopify Engineering",
     "title": "Shipping WebMCP tools in storefronts and Checkout",
@@ -830,16 +890,6 @@
     "feed_url": "https://discord.com/blog/rss.xml"
   },
   {
-    "id": "https://blog.bytebytego.com/p/ep232-6-frequently-used-orchestration",
-    "blog_name": "ByteByteGo",
-    "title": "EP232: 6 Frequently Used Orchestration Frameworks in an AI system",
-    "link": "https://blog.bytebytego.com/p/ep232-6-frequently-used-orchestration",
-    "summary": "Orchestration in an AI system manages tasks across agents, handles failures, shared memory and context.",
-    "published_iso": "2026-11-07T16:30:58+00:00",
-    "published_display": "2026-11-07",
-    "feed_url": "https://blog.bytebytego.com/feed"
-  },
-  {
     "id": "01M6PDR60R01B25PZF6REB72W3",
     "blog_name": "Cloudflare Blog",
     "title": "The post-quantum future of web privacy",
@@ -940,16 +990,6 @@
     "feed_url": "https://engineering.fb.com/feed/"
   },
   {
-    "id": "01M6GJ3RNQ17SDPWXJVW49JAFW",
-    "blog_name": "Cloudflare Blog",
-    "title": "Introducing Zero Wire, a hub for investigating critical Internet vulnerabilities",
-    "link": "https://blog.cloudflare.com/zero-wire/",
-    "summary": "Zero Wire on Cloudflare Radar pairs plain-language briefings with global attack telemetry and remediation steps. Triage critical CVEs faster and decide how to protect your infrastructure.",
-    "published_iso": "2026-11-03T14:00:00+00:00",
-    "published_display": "2026-11-03",
-    "feed_url": "https://blog.cloudflare.com/rss/"
-  },
-  {
     "id": "https://discord.com/blog/discord-gift-cards-the-easiest-holiday-gift-on-your-list",
     "blog_name": "Discord Engineering",
     "title": "Discord Gift Cards: The Easiest Holiday Gift on Your List",
@@ -978,16 +1018,6 @@
     "published_iso": "2026-11-02T17:26:33+00:00",
     "published_display": "2026-11-02",
     "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
-  },
-  {
-    "id": "01M5J4YTFMTRT7PG1Y8HAPNPYG",
-    "blog_name": "Cloudflare Blog",
-    "title": "How we halved DNS build delay and cut memory use by 85%",
-    "link": "https://blog.cloudflare.com/dns-targeted-zone-builds/",
-    "summary": "Zone setting changes used to rebuild entire DNS zones, even ones with tens of millions of records. Here is how we built a planner that picks the smallest safe build, cutting full builds by 40%, peak memory by 85%, and halving build delay.",
-    "published_iso": "2026-11-02T14:00:00+00:00",
-    "published_display": "2026-11-02",
-    "feed_url": "https://blog.cloudflare.com/rss/"
   },
   {
     "id": "https://discord.com/blog/modernizing-the-video-playback-experience-at-discord",
@@ -1288,16 +1318,6 @@
     "published_iso": "2026-10-13T13:35:00+00:00",
     "published_display": "2026-10-13",
     "feed_url": "https://martinfowler.com/feed.atom"
-  },
-  {
-    "id": "https://stripe.com/blog/economics-of-ai-monetization",
-    "blog_name": "Stripe Engineering",
-    "title": "The “alien” economics of AI monetization",
-    "link": "https://stripe.com/blog/economics-of-ai-monetization",
-    "summary": "As usage, costs, and customer expectations change, AI companies are moving beyond traditional SaaS pricing. Leaders at Monetize 2026 shared how they’re combining subscriptions with usage-based billing, building spend controls into products, adapting packaging and value metrics, and making pricing readable for both human and AI buyers.",
-    "published_iso": "2026-10-13T00:00:00+00:00",
-    "published_display": "2026-10-13",
-    "feed_url": "https://stripe.com/blog/feed.rss"
   },
   {
     "id": "https://medium.com/p/cea7ee9b1ab2",
@@ -4977,26 +4997,6 @@
     "summary": "A year ago, we announced our decision to place our bets, and our developer resources, on React Native. As you could expect, the move was met internally with a mix of excitement and apprehension, but a year later, we are still convinced that we made the right decision.",
     "published_iso": "2021-04-16T14:30:52+00:00",
     "published_display": "2021-04-16",
-    "feed_url": "https://shopify.engineering/blog.atom"
-  },
-  {
-    "id": "https://shopify.engineering/dynamically-route-storefront-traffic",
-    "blog_name": "Shopify Engineering",
-    "title": "How Shopify Dynamically Routes Storefront Traffic",
-    "link": "https://shopify.engineering/dynamically-route-storefront-traffic",
-    "summary": "",
-    "published_iso": "2021-04-09T20:19:44+00:00",
-    "published_display": "2021-04-09",
-    "feed_url": "https://shopify.engineering/blog.atom"
-  },
-  {
-    "id": "https://shopify.engineering/evaluating-search-algorithms",
-    "blog_name": "Shopify Engineering",
-    "title": "Building Smarter Search Products: 3 Steps for Evaluating Search Algorithms",
-    "link": "https://shopify.engineering/evaluating-search-algorithms",
-    "summary": "",
-    "published_iso": "2021-04-01T18:45:00+00:00",
-    "published_display": "2021-04-01",
     "feed_url": "https://shopify.engineering/blog.atom"
   }
 ]

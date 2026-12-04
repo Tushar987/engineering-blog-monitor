@@ -113,6 +113,8 @@
     "d4d29b07b87e5cdd51a7c5bca643edfbbf406283"
   ],
   "https://blog.bytebytego.com/feed": [
+    "https://blog.bytebytego.com/p/were-hiring-at-bytebytego",
+    "https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond",
     "https://blog.bytebytego.com/p/how-llms-see-a-picture",
     "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search",
     "https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline",
@@ -453,13 +455,15 @@
     "7oyaTqoAEONU38GUoFIdOa"
   ],
   "https://developers.googleblog.com/feeds/posts/default?alt=rss": [
-    "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/",
+    "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
+    "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
     "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/",
+    "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/",
     "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
     "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
     "https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/",
-    "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/",
     "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
+    "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/",
     "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/",
     "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/",
     "https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/",
@@ -703,6 +707,8 @@
     "https://discord.com/blog/modern-image-formats-at-discord-supporting-webp-and-avif"
   ],
   "https://engineering.fb.com/feed/": [
+    "https://engineering.fb.com/?p=25176",
+    "https://engineering.fb.com/?p=25140",
     "https://engineering.fb.com/?p=25068",
     "https://engineering.fb.com/?p=25067",
     "https://engineering.fb.com/?p=25047",
@@ -916,6 +922,8 @@
     "https://medium.com/p/60d7e4244ea8"
   ],
   "https://shopify.engineering/blog.atom": [
+    "https://shopify.engineering/bfcm-war-room",
+    "https://shopify.engineering/option-standardization",
     "https://shopify.engineering/bfcm-skate-game",
     "https://shopify.engineering/treewalker",
     "https://shopify.engineering/webmcp",
@@ -1113,9 +1121,7 @@
     "https://shopify.engineering/search-at-shopify",
     "https://shopify.engineering/that-old-certificate-expired-and-started-an-outage-this-is-what-happened-next",
     "https://shopify.engineering/10-favorite-posts-2021",
-    "https://shopify.engineering/shopify-unique-data-science-hierarchy-of-needs",
-    "https://shopify.engineering/real-time-buyer-signal-data-pipeline-shopify-inbox",
-    "https://shopify.engineering/bfcm-live-map-2021-apache-flink-redesign"
+    "https://shopify.engineering/shopify-unique-data-science-hierarchy-of-needs"
   ],
   "https://slack.engineering/feed/": [
     "https://slack.engineering/?p=17832",
@@ -1129,6 +1135,7 @@
     "https://slack.engineering/?p=17474"
   ],
   "https://stripe.com/blog/feed.rss": [
+    "https://stripe.com/blog/pqc",
     "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
     "https://stripe.com/blog/custom-software-specialized-workflows-and-other-new-growth-paths-from-saas-platform-summit",
     "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",

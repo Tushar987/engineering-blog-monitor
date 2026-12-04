@@ -1,5 +1,55 @@
 [
   {
+    "id": "https://engineering.fb.com/?p=25176",
+    "blog_name": "Meta Engineering",
+    "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+    "link": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+    "summary": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language models (LLMs) for use in ads recommendations. By treating engagement history as an indexed set [...] Read More... The post Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Contex",
+    "published_iso": "2026-12-04T18:56:54+00:00",
+    "published_display": "2026-12-04",
+    "feed_url": "https://engineering.fb.com/feed/"
+  },
+  {
+    "id": "https://shopify.engineering/bfcm-war-room",
+    "blog_name": "Shopify Engineering",
+    "title": "Inside Shopify's BFCM war room",
+    "link": "https://shopify.engineering/bfcm-war-room",
+    "summary": "A glimpse at the people and infrastructure behind 13.1 million requests per second and $18.1 billion in merchant sales during BFCM ’26.",
+    "published_iso": "2026-12-04T16:25:40+00:00",
+    "published_display": "2026-12-04",
+    "feed_url": "https://shopify.engineering/blog.atom"
+  },
+  {
+    "id": "https://blog.bytebytego.com/p/were-hiring-at-bytebytego",
+    "blog_name": "ByteByteGo",
+    "title": "We're hiring at ByteByteGo",
+    "link": "https://blog.bytebytego.com/p/were-hiring-at-bytebytego",
+    "summary": "We&#8217;re hiring at ByteByteGo!",
+    "published_iso": "2026-12-04T16:02:11+00:00",
+    "published_display": "2026-12-04",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
+    "id": "https://shopify.engineering/option-standardization",
+    "blog_name": "Shopify Engineering",
+    "title": "Product option standardization: Making product choices clear to AI",
+    "link": "https://shopify.engineering/option-standardization",
+    "summary": "“Color,” “Colour,” or “Style”: How Shopify uses LLMs to reconcile product options and recover missing choices for AI shopping.",
+    "published_iso": "2026-12-04T13:51:58+00:00",
+    "published_display": "2026-12-04",
+    "feed_url": "https://shopify.engineering/blog.atom"
+  },
+  {
+    "id": "https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond",
+    "blog_name": "ByteByteGo",
+    "title": "Workflows and Durable Execution: Beyond Request-Response",
+    "link": "https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond",
+    "summary": "In this article, we&#8217;ll look at these types of processes in detail.",
+    "published_iso": "2026-12-03T16:30:44+00:00",
+    "published_display": "2026-12-03",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
     "id": "01M8XVW93E0KAJH0HTD8QVZM69",
     "blog_name": "Cloudflare Blog",
     "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
@@ -8,6 +58,26 @@
     "published_iso": "2026-12-03T12:13:29+00:00",
     "published_display": "2026-12-03",
     "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
+    "id": "https://stripe.com/blog/pqc",
+    "blog_name": "Stripe Engineering",
+    "title": "Securing internet commerce with post-quantum cryptography (PQC)",
+    "link": "https://stripe.com/blog/pqc",
+    "summary": "To balance the urgency of PQC migration with the reliability Stripe users expect, we’re accelerating our rollout of PQC support over the coming weeks. Stripe expects to support post-quantum key exchange algorithms for compatible clients across our customer-facing dashboard and API by December 31, 2026.",
+    "published_iso": "2026-12-03T00:00:00+00:00",
+    "published_display": "2026-12-03",
+    "feed_url": "https://stripe.com/blog/feed.rss"
+  },
+  {
+    "id": "https://engineering.fb.com/?p=25140",
+    "blog_name": "Meta Engineering",
+    "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+    "link": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
+    "summary": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fraction of the data. The key insight was surprisingly [...] Read More... The post Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L appeared first on Engineering at Meta .",
+    "published_iso": "2026-12-02T18:00:15+00:00",
+    "published_display": "2026-12-02",
+    "feed_url": "https://engineering.fb.com/feed/"
   },
   {
     "id": "https://blog.bytebytego.com/p/how-llms-see-a-picture",
@@ -770,16 +840,6 @@
     "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
   },
   {
-    "id": "https://blog.bytebytego.com/p/how-github-used-ai-to-port-copilot",
-    "blog_name": "ByteByteGo",
-    "title": "How GitHub Used AI to Port Copilot From TypeScript to Rust in Record Time",
-    "link": "https://blog.bytebytego.com/p/how-github-used-ai-to-port-copilot",
-    "summary": "In this article, we&#8217;ll look at how this porting was done and the learnings along the way.",
-    "published_iso": "2026-11-10T16:30:55+00:00",
-    "published_display": "2026-11-10",
-    "feed_url": "https://blog.bytebytego.com/feed"
-  },
-  {
     "id": "https://shopify.engineering/shopify-app-rebuild",
     "blog_name": "Shopify Engineering",
     "title": "How we rebuilt the Shopify app in 12 weeks",
@@ -848,16 +908,6 @@
     "published_iso": "2026-11-09T17:00:12+00:00",
     "published_display": "2026-11-09",
     "feed_url": "https://engineering.fb.com/feed/"
-  },
-  {
-    "id": "https://blog.bytebytego.com/p/how-linkedin-uses-ai-to-review-40000",
-    "blog_name": "ByteByteGo",
-    "title": "How LinkedIn Uses AI to Review 40,000 Pull Requests a Week",
-    "link": "https://blog.bytebytego.com/p/how-linkedin-uses-ai-to-review-40000",
-    "summary": "Most of its reviews are posted before the first human reviewer even opens the PR",
-    "published_iso": "2026-11-09T16:30:44+00:00",
-    "published_display": "2026-11-09",
-    "feed_url": "https://blog.bytebytego.com/feed"
   },
   {
     "id": "01M6SMASVYY5EVPJPHFF7WNPFG",
@@ -980,16 +1030,6 @@
     "feed_url": "https://blog.cloudflare.com/rss/"
   },
   {
-    "id": "https://engineering.fb.com/?p=24926",
-    "blog_name": "Meta Engineering",
-    "title": "F3 Lightning: How Meta Accelerates Ads ML Features to Production at Scale",
-    "link": "https://engineering.fb.com/2026/11/03/ml-applications/f3-lightning-how-meta-accelerates-ads-ml-features-to-production/",
-    "summary": "Facebook Feature Framework (F3) is Meta&#8217;s framework for authoring, compiling, and serving the machine learning features underlying ads ranking models, where a single request can require more than 20,000 features. We first presented F3 at AI @ Scale 2020. F3 reduced execution computational costs by compiling all features into a single merged graph, but that [...] Read More... The post F3 Lightning: How Meta Accelerates Ads ML Features to Production at Scale appeared first on Engineering at ",
-    "published_iso": "2026-11-03T17:00:35+00:00",
-    "published_display": "2026-11-03",
-    "feed_url": "https://engineering.fb.com/feed/"
-  },
-  {
     "id": "https://discord.com/blog/discord-gift-cards-the-easiest-holiday-gift-on-your-list",
     "blog_name": "Discord Engineering",
     "title": "Discord Gift Cards: The Easiest Holiday Gift on Your List",
@@ -1038,16 +1078,6 @@
     "published_iso": "2026-10-30T00:00:00+00:00",
     "published_display": "2026-10-30",
     "feed_url": "https://stripe.com/blog/feed.rss"
-  },
-  {
-    "id": "https://engineering.fb.com/?p=24907",
-    "blog_name": "Meta Engineering",
-    "title": "Catching Bugs Before They Land: JiTTesting’s Human-on-the-Loop Approach at Full Scale",
-    "link": "https://engineering.fb.com/2026/10/29/security/catching-bugs-before-they-land-jittestings-human-on-the-loop-approach-at-full-scale/",
-    "summary": "Over the last year we&#8217;ve been sharing our work leveraging large language models to catch bugs on the fly — a novel approach we call Catching Just-in-Time Tests (JiTTests). Now, we&#8217;re sharing the results and positive impact we&#8217;ve seen with Catching JiTTests deployed into production. Our paper, “Just-in-Time Catching Test Generation at Meta,” fully details [...] Read More... The post Catching Bugs Before They Land: JiTTesting’s Human-on-the-Loop Approach at Full Scale appeared fi",
-    "published_iso": "2026-10-29T16:00:12+00:00",
-    "published_display": "2026-10-29",
-    "feed_url": "https://engineering.fb.com/feed/"
   },
   {
     "id": "https://martinfowler.com/bliki/LLM-Voice.html",
@@ -1248,16 +1278,6 @@
     "published_iso": "2026-10-15T13:25:00+00:00",
     "published_display": "2026-10-15",
     "feed_url": "https://martinfowler.com/feed.atom"
-  },
-  {
-    "id": "https://stripe.com/blog/real-time-stripe-data-postgres",
-    "blog_name": "Stripe Engineering",
-    "title": "Sync real-time Stripe data to Postgres with Stripe Data Pipeline",
-    "link": "https://stripe.com/blog/real-time-stripe-data-postgres",
-    "summary": "Applications rely on current Stripe data to fulfill orders, update customer accounts, and manage access to paid features. Until now, developers have had to build and maintain custom integrations to keep application databases in sync with Stripe. We’re introducing real-time sync to Postgres for Stripe Data Pipeline, which lets them keep databases current without having to build custom integrations.",
-    "published_iso": "2026-10-15T00:00:00+00:00",
-    "published_display": "2026-10-15",
-    "feed_url": "https://stripe.com/blog/feed.rss"
   },
   {
     "id": "https://medium.com/p/cf176b5860eb",
@@ -4977,26 +4997,6 @@
     "summary": "",
     "published_iso": "2021-04-28T19:43:52+00:00",
     "published_display": "2021-04-28",
-    "feed_url": "https://shopify.engineering/blog.atom"
-  },
-  {
-    "id": "https://shopify.engineering/dynamic-proxysql-query-rules",
-    "blog_name": "Shopify Engineering",
-    "title": "Dynamic ProxySQL Query Rules",
-    "link": "https://shopify.engineering/dynamic-proxysql-query-rules",
-    "summary": "ProxySQL comes with a powerful feature called query rules. The main use of these rules at Shopify is to reroute, rewrite, or reject queries matching a specified regex. However, with great power comes great responsibility. These rules are powerful and can have unexpected consequences if used incorrectly. At Shopify’s scale, we’re running thousands of ProxySQL instances, so applying query rules to each one is a painful and time consuming process, especially during an incident. We’ve built a tool t",
-    "published_iso": "2021-04-20T19:00:00+00:00",
-    "published_display": "2021-04-20",
-    "feed_url": "https://shopify.engineering/blog.atom"
-  },
-  {
-    "id": "https://shopify.engineering/managing-native-code-react-native",
-    "blog_name": "Shopify Engineering",
-    "title": "Management of Native Code and React Native at Shopify",
-    "link": "https://shopify.engineering/managing-native-code-react-native",
-    "summary": "A year ago, we announced our decision to place our bets, and our developer resources, on React Native. As you could expect, the move was met internally with a mix of excitement and apprehension, but a year later, we are still convinced that we made the right decision.",
-    "published_iso": "2021-04-16T14:30:52+00:00",
-    "published_display": "2021-04-16",
     "feed_url": "https://shopify.engineering/blog.atom"
   }
 ]

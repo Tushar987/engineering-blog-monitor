@@ -1,5 +1,25 @@
 [
   {
+    "id": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
+    "blog_name": "ByteByteGo",
+    "title": "EP235: Classic RAG, GraphRAG & Agentic RAG",
+    "link": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
+    "summary": "Over to you: Do you think GraphRAG or Agentic RAG is worth the additional complexity?",
+    "published_iso": "2026-12-05T16:30:58+00:00",
+    "published_display": "2026-12-05",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
+    "id": "https://martinfowler.com/fragments/2026-12-05.html",
+    "blog_name": "Martin Fowler",
+    "title": "Fragments: December  5",
+    "link": "https://martinfowler.com/fragments/2026-12-05.html",
+    "summary": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently expressed in this post from Henry Farrell Huang’s reinstatement marks the merging of the Trump administration’s lawlessness with Silicon Valley’s detestation for accountability, in a moment where there is massi",
+    "published_iso": "2026-12-05T14:40:00+00:00",
+    "published_display": "2026-12-05",
+    "feed_url": "https://martinfowler.com/feed.atom"
+  },
+  {
     "id": "https://engineering.fb.com/?p=25176",
     "blog_name": "Meta Engineering",
     "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
@@ -770,16 +790,6 @@
     "feed_url": "https://engineering.fb.com/feed/"
   },
   {
-    "id": "https://blog.bytebytego.com/p/the-roundup-by-bytebytego",
-    "blog_name": "ByteByteGo",
-    "title": "The Roundup by ByteByteGo",
-    "link": "https://blog.bytebytego.com/p/the-roundup-by-bytebytego",
-    "summary": "The Roundup covers insights and trends from the world of software development.",
-    "published_iso": "2026-11-11T16:30:53+00:00",
-    "published_display": "2026-11-11",
-    "feed_url": "https://blog.bytebytego.com/feed"
-  },
-  {
     "id": "tag:martinfowler.com,2026-11-11:Tests-as-data--ensuring-AI-generated-code-does-what-we-want",
     "blog_name": "Martin Fowler",
     "title": "Tests as data: ensuring AI-generated code does what we want",
@@ -1205,7 +1215,7 @@
     "title": "Fragments: October 21",
     "link": "https://martinfowler.com/fragments/2026-10-21.html",
     "summary": "Gergely Orosz is frustrated at those that entered his explicitly “No AI” essay competition and used AI. He goes on to say: When I start to suspect some part is AI about someone I don’t know: how can I tell how much of it is? And how much time and effort do I want to invest to figure out? I fear most people do not realize this last part: that when it takes time and effort from others to figure out what % is AI, and what % is YOU, then I will simply assume it’s probably 100% AI and 0% you So when ",
-    "published_iso": "2026-10-21T16:51:00+00:00",
+    "published_iso": "2026-10-21T07:21:00+00:00",
     "published_display": "2026-10-21",
     "feed_url": "https://martinfowler.com/feed.atom"
   },
@@ -1618,16 +1628,6 @@
     "published_iso": "2026-09-02T16:30:45+00:00",
     "published_display": "2026-09-02",
     "feed_url": "https://shopify.engineering/blog.atom"
-  },
-  {
-    "id": "tag:martinfowler.com,2026-09-02:An-Accidental-Blackboard",
-    "blog_name": "Martin Fowler",
-    "title": "An Accidental Blackboard",
-    "link": "https://martinfowler.com/articles/exploring-gen-ai/an-accidental-blackboard.html",
-    "summary": "Giles Edwards-Alexander reports that during an experiment to see how productive a team could be using fully agentic engineering practices, the team accidentally prompted the agents into creating a blackboard coordination system inside the git repository. more…",
-    "published_iso": "2026-09-02T14:45:00+00:00",
-    "published_display": "2026-09-02",
-    "feed_url": "https://martinfowler.com/feed.atom"
   },
   {
     "id": "https://medium.com/p/74f8b26653fb",

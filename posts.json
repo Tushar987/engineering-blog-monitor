@@ -1,5 +1,95 @@
 [
   {
+    "id": "https://engineering.fb.com/?p=25214",
+    "blog_name": "Meta Engineering",
+    "title": "Meta Is Contributing Velox to the Linux Foundation",
+    "link": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
+    "summary": "Today, we’re announcing that Velox, Meta’s open-source unified execution engine, is being released to the Linux Foundation. Under the Linux Foundation, Velox will have the resources and neutrality required to continue fostering its open source community, and advocating for its long-term development. We are also announcing the intent to launch the Velox Foundation, a vendor-neutral [...] Read More... The post Meta Is Contributing Velox to the Linux Foundation appeared first on Engineering at Meta",
+    "published_iso": "2026-12-07T17:06:43+00:00",
+    "published_display": "2026-12-07",
+    "feed_url": "https://engineering.fb.com/feed/"
+  },
+  {
+    "id": "https://medium.com/p/b5f3e838b56d",
+    "blog_name": "Netflix Tech Blog",
+    "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+    "link": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
+    "summary": "By Colin Gray , Qianwei Shen , Yan Yang Opening Scene The Netflix Ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not enough: they also want to accurately quantify the incremental impact of ads on key outcomes like brand awareness, purchase intent, online engagement, and conversion. Measuring ad e",
+    "published_iso": "2026-12-07T17:01:02+00:00",
+    "published_display": "2026-12-07",
+    "feed_url": "https://netflixtechblog.com/feed"
+  },
+  {
+    "id": "https://engineering.fb.com/?p=25146",
+    "blog_name": "Meta Engineering",
+    "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+    "link": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+    "summary": "We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers engineers to scale inference optimization faster and more efficiently. In its first four months, ASEA contributed to about two-thirds of the capacity efficiency target for our ads inference service and helped one [...] Read More... The post From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+    "published_iso": "2026-12-07T17:00:57+00:00",
+    "published_display": "2026-12-07",
+    "feed_url": "https://engineering.fb.com/feed/"
+  },
+  {
+    "id": "336303c6398a6a80c992bd2e48dfda5483547187",
+    "blog_name": "AWS Architecture Blog",
+    "title": "How IBM automated IAM access key governance at enterprise scale",
+    "link": "https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/",
+    "summary": "IBM's Hyperscaler Center of Excellence built an automated IAM access key governance lifecycle that brought compliance from 49.3% to 100% across more than 200 AWS accounts in 26 days, with over half of non-compliant keys rotated voluntarily before enforcement. Learn the four-pillar architecture and how to apply it in your own environment.",
+    "published_iso": "2026-12-07T16:59:46+00:00",
+    "published_display": "2026-12-07",
+    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
+  },
+  {
+    "id": "https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how",
+    "blog_name": "ByteByteGo",
+    "title": "What Is Machine Unlearning And How It Works",
+    "link": "https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how",
+    "summary": "In this article, we&#8217;re going to look at what machine unlearning is and how it works.",
+    "published_iso": "2026-12-07T16:31:03+00:00",
+    "published_display": "2026-12-07",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
+    "id": "02c3e9f6ac88f4c2d2d26a6aeee12a934ab3e377",
+    "blog_name": "AWS Architecture Blog",
+    "title": "How Bajaj General Insurance achieved sub-second log search with Amazon OpenSearch Service",
+    "link": "https://aws.amazon.com/blogs/architecture/how-bajaj-general-insurance-achieved-sub-second-log-search-with-amazon-opensearch-service/",
+    "summary": "Bajaj General Insurance modernized its centralized observability platform with Amazon OpenSearch Service, moving off a 15 TB PostgreSQL backend. Learn how tiered storage, Amazon ElastiCache for Redis, and OpenSearch Dashboards cut log search from tens of seconds to milliseconds and gave every engineering team self-service access.",
+    "published_iso": "2026-12-07T16:11:10+00:00",
+    "published_display": "2026-12-07",
+    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
+  },
+  {
+    "id": "855d3f6fbfebd8066ed6e5b6919e06d9c53adc45",
+    "blog_name": "AWS Architecture Blog",
+    "title": "How Meltwater boosted Elasticsearch performance with AWS Graviton4",
+    "link": "https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/",
+    "summary": "Meltwater migrated the warm tier of its 300+ node Elasticsearch cluster from Intel I3en to AWS Graviton4-based Amazon EC2 I8ge instances, achieving more than 2x performance with fewer nodes, lower cost, and zero code changes. Learn the migration approach, results, and lessons for large-scale JVM workloads.",
+    "published_iso": "2026-12-07T15:58:41+00:00",
+    "published_display": "2026-12-07",
+    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
+  },
+  {
+    "id": "6af2704186ff544bff2bc0c8f8320927c8a98dd6",
+    "blog_name": "AWS Architecture Blog",
+    "title": "The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI",
+    "link": "https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/",
+    "summary": "Regulated industries in Türkiye must keep PII in-country, yet frontier AI models run only in nearby Regions. The Istanbul Bridge Pattern uses an AWS Local Zone as a PII firewall: it detects, tokenizes, and stores PII locally, sending only sanitized payloads to Amazon Bedrock in Frankfurt over AWS PrivateLink.",
+    "published_iso": "2026-12-07T15:55:42+00:00",
+    "published_display": "2026-12-07",
+    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
+  },
+  {
+    "id": "a9edb141ac9132598ad8d9b5a31a304364314634",
+    "blog_name": "AWS Architecture Blog",
+    "title": "Retire your Kafka consumer loop with Amazon MSK and AWS Lambda",
+    "link": "https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/",
+    "summary": "Migrating a hand-built Kafka consumer loop to Amazon MSK and AWS Lambda moves polling, work claiming, retries, and dead-lettering from code you operate into configuration you set. This post shows which pieces become managed and which stay yours, plus three event source mapping behaviors that are easy to get wrong.",
+    "published_iso": "2026-12-07T14:43:57+00:00",
+    "published_display": "2026-12-07",
+    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
+  },
+  {
     "id": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
     "blog_name": "ByteByteGo",
     "title": "EP235: Classic RAG, GraphRAG & Agentic RAG",
@@ -112,7 +202,7 @@
   {
     "id": "https://shopify.engineering/bfcm-skate-game",
     "blog_name": "Shopify Engineering",
-    "title": "Inside Shopify’s 2026 BFCM skate game",
+    "title": "Shopify’s 2026 BFCM skate game",
     "link": "https://shopify.engineering/bfcm-skate-game",
     "summary": "We built a skate park around Shopify’s BFCM globe. Here’s how we squeezed a multiplayer browser game into less than 20 MB.",
     "published_iso": "2026-12-02T16:22:01+00:00",
@@ -760,16 +850,6 @@
     "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
   },
   {
-    "id": "https://blog.bytebytego.com/p/last-call-for-enrollment-build-production",
-    "blog_name": "ByteByteGo",
-    "title": "LAST CALL FOR ENROLLMENT: Build Production Grade AI Systems",
-    "link": "https://blog.bytebytego.com/p/last-call-for-enrollment-build-production",
-    "summary": "Enrollment closes in 24 hours for Build Production Grade AI Systems. We kick off tomorrow, November 12, at 5pm PT.",
-    "published_iso": "2026-11-11T19:58:17+00:00",
-    "published_display": "2026-11-11",
-    "feed_url": "https://blog.bytebytego.com/feed"
-  },
-  {
     "id": "https://shopify.engineering/generative-discovery",
     "blog_name": "Shopify Engineering",
     "title": "Shopify’s generative discovery model",
@@ -830,16 +910,6 @@
     "feed_url": "https://engineering.fb.com/feed/"
   },
   {
-    "id": "https://engineering.fb.com/?p=24984",
-    "blog_name": "Meta Engineering",
-    "title": "How We Built TLX: A Hardware-Native GPU Compiler for Production ML at Scale",
-    "link": "https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml/",
-    "summary": "Triton Low-Level Extensions (TLX), is an extension to Triton that helps engineers optimize GPU performance while preserving Triton&#8217;s productive programming model. TLX introduces explicit warp-group and cluster-level orchestration, letting developers adopt new hardware capabilities without sacrificing velocity. TLX has demonstrated performance improvements in RecSys training, RecSys inference, and large-scale LLM pretraining. Modern GPU architectures increasingly [...] Read More... The post",
-    "published_iso": "2026-11-10T16:59:31+00:00",
-    "published_display": "2026-11-10",
-    "feed_url": "https://engineering.fb.com/feed/"
-  },
-  {
     "id": "f6a9f56d5db460e2fbdd27c136c5cb5b1ae0fe52",
     "blog_name": "AWS Architecture Blog",
     "title": "Self-service regional failover with Amazon Application Recovery Controller Region Switch and centralized ingress controls",
@@ -890,16 +960,6 @@
     "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
   },
   {
-    "id": "9dddc34ae33c0911687c69b7212f5eb67610c51d",
-    "blog_name": "AWS Architecture Blog",
-    "title": "How DeepL keeps closest-exit routing during maintenance with AWS Cloud WAN",
-    "link": "https://aws.amazon.com/blogs/architecture/how-deepl-keeps-closest-exit-routing-during-maintenance-with-aws-cloud-wan/",
-    "summary": "DeepL runs a multi-Region hybrid network across multiple AWS Regions and AWS Direct Connect locations. See how DeepL drains a single Direct Connect link for planned maintenance without packet loss or cross-Region rerouting, using AWS Cloud WAN and an on-premises AS_PATH prepend so every other Region keeps its closest-exit routing.",
-    "published_iso": "2026-11-09T20:15:09+00:00",
-    "published_display": "2026-11-09",
-    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
-  },
-  {
     "id": "https://medium.com/p/d7d85859d808",
     "blog_name": "Netflix Tech Blog",
     "title": "Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System",
@@ -908,16 +968,6 @@
     "published_iso": "2026-11-09T17:01:02+00:00",
     "published_display": "2026-11-09",
     "feed_url": "https://netflixtechblog.com/feed"
-  },
-  {
-    "id": "https://engineering.fb.com/?p=24955",
-    "blog_name": "Meta Engineering",
-    "title": "Extending LLDB to Debug Applications That Span CPUs and GPUs",
-    "link": "https://engineering.fb.com/2026/11/09/developer-tools/extending-lldb-to-debug-applications-that-span-cpus-and-gpus/",
-    "summary": "We built a vendor-neutral accelerator plugin architecture in lldb-server for debugging applications that span CPUs and GPUs. It separates shared debugger infrastructure from hardware-specific device control. The design represents the CPU and GPU as separate debugger processes while presenting them in one debugging session. Modern AI applications rarely execute in one place. A workload can [...] Read More... The post Extending LLDB to Debug Applications That Span CPUs and GPUs appeared first on E",
-    "published_iso": "2026-11-09T17:00:12+00:00",
-    "published_display": "2026-11-09",
-    "feed_url": "https://engineering.fb.com/feed/"
   },
   {
     "id": "01M6SMASVYY5EVPJPHFF7WNPFG",
@@ -958,26 +1008,6 @@
     "published_iso": "2026-11-06T14:00:00+00:00",
     "published_display": "2026-11-06",
     "feed_url": "https://blog.cloudflare.com/rss/"
-  },
-  {
-    "id": "e9cebe410ee846061537dbbffb133b4878afc216",
-    "blog_name": "AWS Architecture Blog",
-    "title": "How OrderServ achieved up to 64% cost savings with multi-tenant ECS",
-    "link": "https://aws.amazon.com/blogs/architecture/how-orderserv-achieved-up-to-64-cost-savings-with-multi-tenant-ecs/",
-    "summary": "See how Cognizant and AWS Professional Services transformed the OrderServ food-ordering platform into a multi-tenant SaaS offering on shared Amazon ECS, cutting compute costs up to 64%, reducing scaling time from minutes to seconds, and lowering authentication costs by 80%.",
-    "published_iso": "2026-11-06T00:09:41+00:00",
-    "published_display": "2026-11-06",
-    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
-  },
-  {
-    "id": "c53a9f27de6a8c56c80b5e62d50ac123ff3f9488",
-    "blog_name": "AWS Architecture Blog",
-    "title": "How TUI scales threat modeling for 100+ teams with Amazon Bedrock",
-    "link": "https://aws.amazon.com/blogs/architecture/how-tui-scales-threat-modeling-for-100-teams-with-amazon-bedrock/",
-    "summary": "Learn how TUI, the world's leading tourism group, built an AI-powered threat modeling system on Amazon Bedrock and Amazon Bedrock AgentCore to scale security assessments across more than 100 product teams, cutting threat modeling time by up to 70% while applying security standards consistently.",
-    "published_iso": "2026-11-05T18:45:07+00:00",
-    "published_display": "2026-11-05",
-    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
   },
   {
     "id": "01M6HXVSQY6XGPSH12AFMB81B9",
@@ -1048,26 +1078,6 @@
     "published_iso": "2026-11-03T00:00:00+00:00",
     "published_display": "2026-11-03",
     "feed_url": "https://discord.com/blog/rss.xml"
-  },
-  {
-    "id": "9fe42959d47f73e681e9e8fdb985f693467e82bd",
-    "blog_name": "AWS Architecture Blog",
-    "title": "How to run a DR readiness engagement",
-    "link": "https://aws.amazon.com/blogs/architecture/how-to-run-a-dr-readiness-engagement/",
-    "summary": "This final post turns the DR framework into a repeatable engagement: a five-step sequence from kickoff and gap assessment through progressive validation to an updated recovery commitment, with a real before-and-after example and ways to compress the timeline from months to weeks. Part 3 of a three-part series.",
-    "published_iso": "2026-11-02T17:26:49+00:00",
-    "published_display": "2026-11-02",
-    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
-  },
-  {
-    "id": "83a09926a03424a2dc1fff6fbe2589a84bd1b3f8",
-    "blog_name": "AWS Architecture Blog",
-    "title": "Validating your DR commitment: From controlled test to real-world readiness",
-    "link": "https://aws.amazon.com/blogs/architecture/validating-your-dr-commitment-from-controlled-test-to-real-world-readiness/",
-    "summary": "After you define your DR targets, testing tells you whether they hold. This post walks through a four-level progressive validation model (tabletop, planned failover, surprise drill, and game day) and shows how each level surfaces a different class of recovery gap that feeds back into your commitment. Part 2 of a three-part series.",
-    "published_iso": "2026-11-02T17:26:33+00:00",
-    "published_display": "2026-11-02",
-    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
   },
   {
     "id": "https://discord.com/blog/modernizing-the-video-playback-experience-at-discord",
@@ -1296,16 +1306,6 @@
     "link": "https://netflixtechblog.com/integrating-netflixs-foundation-model-into-personalization-applications-cf176b5860eb?source=rss----2615bd06b42e---4",
     "summary": "Authors: Divya Gadde , Ko-Jen Hsiao , Dhaval Patel and Moumita Bhattacharya The motivation for building the Netflix Foundation Model for personalization was laid out in this previous blog post. The Netflix homepage is powered by several specialized models and it requires significant time and resources to maintain and continue innovating on these individual models. Therefore, we decided to centralize member preference learning and have one powerful model learned from comprehensive user interactio",
     "published_iso": "2026-10-14T20:02:22+00:00",
-    "published_display": "2026-10-14",
-    "feed_url": "https://netflixtechblog.com/feed"
-  },
-  {
-    "id": "https://medium.com/p/92af926b40a5",
-    "blog_name": "Netflix Tech Blog",
-    "title": "DataJunction as Netflix’s answer to the missing piece of the modern data stack",
-    "link": "https://netflixtechblog.com/datajunction-as-netflixs-answer-to-the-missing-piece-of-the-modern-data-stack-92af926b40a5?source=rss----2615bd06b42e---4",
-    "summary": "by Olek Gorajek , Samuel Redai , Yian Shang Intro Our Netflix journey from data to dashboards, particularly within the space of the experimentation platform, always presented a unique set of challenges. This blog post aims to illuminate these hurdles and explain how an innovative open-source metric platform became instrumental in overcoming some of them. We’ll showcase the critical role that DataJunction played in streamlining our data workflows and enhancing our ability to derive meaningful ins",
-    "published_iso": "2026-10-14T19:59:08+00:00",
     "published_display": "2026-10-14",
     "feed_url": "https://netflixtechblog.com/feed"
   },

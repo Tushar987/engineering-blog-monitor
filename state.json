@@ -1,5 +1,10 @@
 {
   "https://aws.amazon.com/blogs/architecture/feed/": [
+    "336303c6398a6a80c992bd2e48dfda5483547187",
+    "02c3e9f6ac88f4c2d2d26a6aeee12a934ab3e377",
+    "855d3f6fbfebd8066ed6e5b6919e06d9c53adc45",
+    "6af2704186ff544bff2bc0c8f8320927c8a98dd6",
+    "a9edb141ac9132598ad8d9b5a31a304364314634",
     "5b03aa6a8c737324eeee9c9c1c0fa27b1753a9d9",
     "608b9718cd78d7bad53e16258b6eececc17f4117",
     "34e3f58957d140cb0a7cc78f747bf021cb8e3acc",
@@ -113,6 +118,7 @@
     "d4d29b07b87e5cdd51a7c5bca643edfbbf406283"
   ],
   "https://blog.bytebytego.com/feed": [
+    "https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how",
     "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
     "https://blog.bytebytego.com/p/were-hiring-at-bytebytego",
     "https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond",
@@ -456,6 +462,7 @@
     "7oyaTqoAEONU38GUoFIdOa"
   ],
   "https://developers.googleblog.com/feeds/posts/default?alt=rss": [
+    "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
     "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
     "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
     "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/",
@@ -463,10 +470,10 @@
     "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
     "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
     "https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/",
-    "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
-    "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/",
-    "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/",
     "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/",
+    "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
+    "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/",
+    "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/",
     "https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/",
     "https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/",
     "https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio/",
@@ -708,6 +715,8 @@
     "https://discord.com/blog/modern-image-formats-at-discord-supporting-webp-and-avif"
   ],
   "https://engineering.fb.com/feed/": [
+    "https://engineering.fb.com/?p=25214",
+    "https://engineering.fb.com/?p=25146",
     "https://engineering.fb.com/?p=25176",
     "https://engineering.fb.com/?p=25140",
     "https://engineering.fb.com/?p=25068",
@@ -884,6 +893,7 @@
     "https://medium.com/p/c714d6910b45"
   ],
   "https://netflixtechblog.com/feed": [
+    "https://medium.com/p/b5f3e838b56d",
     "https://medium.com/p/a13b8b1ae8da",
     "https://medium.com/p/e244944cdc38",
     "https://medium.com/p/d7d85859d808",

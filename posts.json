@@ -1,5 +1,55 @@
 [
   {
+    "id": "01M9BAS3A39BVKQEGXYXT8J8KX",
+    "blog_name": "Cloudflare Blog",
+    "title": "Making sites using Cloudflare easier to find",
+    "link": "https://blog.cloudflare.com/ai-discovery/",
+    "summary": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
+    "published_iso": "2026-12-08T19:06:08+00:00",
+    "published_display": "2026-12-08",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
+    "id": "https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger",
+    "blog_name": "ByteByteGo",
+    "title": "How Can a Small LLM Outsmart a Bigger Model",
+    "link": "https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger",
+    "summary": "How can a smaller model do so? How can we help a model use its limited capacity in an effective manner? This is what we&#8217;re going to understand in this article.",
+    "published_iso": "2026-12-08T16:30:50+00:00",
+    "published_display": "2026-12-08",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
+    "id": "https://shopify.engineering/rust",
+    "blog_name": "Shopify Engineering",
+    "title": "90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust",
+    "link": "https://shopify.engineering/rust",
+    "summary": "How we took a fleet of AI agents from 20 passing specs to 80 billion requests a day.",
+    "published_iso": "2026-12-08T13:57:57+00:00",
+    "published_display": "2026-12-08",
+    "feed_url": "https://shopify.engineering/blog.atom"
+  },
+  {
+    "id": "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",
+    "blog_name": "Stripe Engineering",
+    "title": "What 3.13 quadrillion tokens processed on OpenRouter show about the AI economy in 2026",
+    "link": "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",
+    "summary": "OpenRouter analyzed quadrillions of tokens used across 209 billion requests from December 2025 through November 30, 2026 to track which models people used, what they used them for, and how token prices changed.",
+    "published_iso": "2026-12-08T00:00:00+00:00",
+    "published_display": "2026-12-08",
+    "feed_url": "https://stripe.com/blog/feed.rss"
+  },
+  {
+    "id": "https://discord.com/blog/checkpoint-2026-discover-your-stats-cook-up-a-unique-character",
+    "blog_name": "Discord Engineering",
+    "title": "Discover the Checkpoint Lab: Discover Your 2026 Stats & Cook Up a Unique Character",
+    "link": "https://discord.com/blog/checkpoint-2026-discover-your-stats-cook-up-a-unique-character",
+    "summary": "Get cooking in the Checkpoint Lab! Discover your stats and assemble a unique character with unlockable traits like hats, outfits, and auras! Available until January 15, 2027.",
+    "published_iso": "2026-12-08T00:00:00+00:00",
+    "published_display": "2026-12-08",
+    "feed_url": "https://discord.com/blog/rss.xml"
+  },
+  {
     "id": "https://engineering.fb.com/?p=25214",
     "blog_name": "Meta Engineering",
     "title": "Meta Is Contributing Velox to the Linux Foundation",
@@ -14,7 +64,7 @@
     "blog_name": "Netflix Tech Blog",
     "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
     "link": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
-    "summary": "By Colin Gray , Qianwei Shen , Yan Yang Opening Scene The Netflix Ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not enough: they also want to accurately quantify the incremental impact of ads on key outcomes like brand awareness, purchase intent, online engagement, and conversion. Measuring ad e",
+    "summary": "By Colin Gray , Qianwei Shen , Yan Yang Opening Scene The Netflix ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity to reach a diverse and engaged member base, but reach is not enough: they also want to accurately quantify the incremental impact of ads on key outcomes like brand awareness, purchase intent, online engagement, and conversion. Measuring ad e",
     "published_iso": "2026-12-07T17:01:02+00:00",
     "published_display": "2026-12-07",
     "feed_url": "https://netflixtechblog.com/feed"
@@ -800,16 +850,6 @@
     "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
   },
   {
-    "id": "https://blog.bytebytego.com/p/top-types-of-hidden-coupling-and",
-    "blog_name": "ByteByteGo",
-    "title": "Top Types of Hidden Coupling and How to Deal With Them",
-    "link": "https://blog.bytebytego.com/p/top-types-of-hidden-coupling-and",
-    "summary": "When you create an architecture diagram, you usually try to show the services, databases, queues, and the connections between these different components.",
-    "published_iso": "2026-11-12T16:30:41+00:00",
-    "published_display": "2026-11-12",
-    "feed_url": "https://blog.bytebytego.com/feed"
-  },
-  {
     "id": "https://shopify.engineering/cyber-chaos-monkey",
     "blog_name": "Shopify Engineering",
     "title": "Cyber Chaos Monkey: Staying ahead of security threats with AI agents",
@@ -1060,16 +1100,6 @@
     "feed_url": "https://discord.com/blog/rss.xml"
   },
   {
-    "id": "01M6HZ245M2MBZAF7ZQXKC85X6",
-    "blog_name": "Cloudflare Blog",
-    "title": "See the agents, set the terms: New visibility and control for personal agents",
-    "link": "https://blog.cloudflare.com/personal-agents-visibility-control/",
-    "summary": "Personal AI agents have changed how users interact with the web, blurring the lines between automated and human traffic. Learn how Cloudflare gives site owners visibility and control to manage personal agent access.",
-    "published_iso": "2026-11-04T14:00:00+00:00",
-    "published_display": "2026-11-04",
-    "feed_url": "https://blog.cloudflare.com/rss/"
-  },
-  {
     "id": "https://discord.com/blog/discord-gift-cards-the-easiest-holiday-gift-on-your-list",
     "blog_name": "Discord Engineering",
     "title": "Discord Gift Cards: The Easiest Holiday Gift on Your List",
@@ -1278,16 +1308,6 @@
     "published_iso": "2026-10-16T16:01:02+00:00",
     "published_display": "2026-10-16",
     "feed_url": "https://netflixtechblog.com/feed"
-  },
-  {
-    "id": "https://stripe.com/blog/new-ways-for-fintechs-to-move-money-and-expand-globally",
-    "blog_name": "Stripe Engineering",
-    "title": "New ways for fintechs to move money and expand globally",
-    "link": "https://stripe.com/blog/new-ways-for-fintechs-to-move-money-and-expand-globally",
-    "summary": "We’re introducing three updates to help fintechs launch products and grow internationally more easily: simpler payout management with Stripe Global Payouts, support for stablecoin cards in more countries, and unified APIs for building global financial products.",
-    "published_iso": "2026-10-16T00:00:00+00:00",
-    "published_display": "2026-10-16",
-    "feed_url": "https://stripe.com/blog/feed.rss"
   },
   {
     "id": "tag:martinfowler.com,2026-10-15:When-Software-Meets-Hardware",
@@ -2908,16 +2928,6 @@
     "published_iso": "2025-05-28T14:00:00+00:00",
     "published_display": "2025-05-28",
     "feed_url": "https://shopify.engineering/blog.atom"
-  },
-  {
-    "id": "https://discord.com/blog/checkpoint-3-leveling-up-discord-quests-with-orbs-and-advanced-measurement",
-    "blog_name": "Discord Engineering",
-    "title": "Checkpoint 3: Leveling Up Discord Quests with Orbs and Advanced Measurement",
-    "link": "https://discord.com/blog/checkpoint-3-leveling-up-discord-quests-with-orbs-and-advanced-measurement",
-    "summary": "We're expanding our Quests advertising product with a new reward for users: Discord Orbs. We’re also introducing a new partnership with Kantar, which will further enhance the return on investment measurement and analytics capabilities of Quests for advertisers.",
-    "published_iso": "2025-05-28T00:00:00+00:00",
-    "published_display": "2025-05-28",
-    "feed_url": "https://discord.com/blog/rss.xml"
   },
   {
     "id": "https://shopify.engineering/evolution-product-classification",
@@ -4987,16 +4997,6 @@
     "summary": "There’s a way to build a model for your life and the other demands on you. It doesn’t have to be 100 hours a week. It might not even be 40 hours a week. Whatever sustainable model you come up with, prioritize fiercely and communicate expectations accordingly. I’ve worked this way for three decades through different phases of my life. The hours have changed, but the basic model and principles remain the same: Define the time, prioritize the work, and communicate those two effectively.",
     "published_iso": "2021-05-06T15:15:54+00:00",
     "published_display": "2021-05-06",
-    "feed_url": "https://shopify.engineering/blog.atom"
-  },
-  {
-    "id": "https://shopify.engineering/conducting-exploratory-data-analysis",
-    "blog_name": "Shopify Engineering",
-    "title": "A Five-Step Guide for Conducting Exploratory Data Analysis",
-    "link": "https://shopify.engineering/conducting-exploratory-data-analysis",
-    "summary": "",
-    "published_iso": "2021-04-28T19:43:52+00:00",
-    "published_display": "2021-04-28",
     "feed_url": "https://shopify.engineering/blog.atom"
   }
 ]

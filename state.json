@@ -118,6 +118,7 @@
     "d4d29b07b87e5cdd51a7c5bca643edfbbf406283"
   ],
   "https://blog.bytebytego.com/feed": [
+    "https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger",
     "https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how",
     "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
     "https://blog.bytebytego.com/p/were-hiring-at-bytebytego",
@@ -260,6 +261,7 @@
     "https://blog.bytebytego.com/p/how-doordash-built-a-testing-system"
   ],
   "https://blog.cloudflare.com/rss/": [
+    "01M9BAS3A39BVKQEGXYXT8J8KX",
     "01M8XVW93E0KAJH0HTD8QVZM69",
     "01M8T07HRDAQ8TNX7HV9JM3BBB",
     "01M8QHTG2X8919VMG9FHJMCABJ",
@@ -458,10 +460,13 @@
     "2K9aPHKPuXNJBQtPo0ylUi",
     "7it4N1iImLVhf4Mt9YilGH",
     "5Jw5AkmauDqCVgDeCs0mBa",
-    "2rMCnbhtTEow346RobyHOh",
-    "7oyaTqoAEONU38GUoFIdOa"
+    "2rMCnbhtTEow346RobyHOh"
   ],
   "https://developers.googleblog.com/feeds/posts/default?alt=rss": [
+    "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+    "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
+    "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+    "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
     "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
     "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
     "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
@@ -470,9 +475,9 @@
     "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
     "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
     "https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/",
-    "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/",
     "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
     "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/",
+    "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/",
     "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/",
     "https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/",
     "https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/",
@@ -585,6 +590,7 @@
     "https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/"
   ],
   "https://discord.com/blog/rss.xml": [
+    "https://discord.com/blog/checkpoint-2026-discover-your-stats-cook-up-a-unique-character",
     "https://discord.com/blog/black-friday-2026",
     "https://discord.com/blog/introducing-auto-clips",
     "https://discord.com/blog/discord-update-november-19-2026",
@@ -934,6 +940,7 @@
     "https://medium.com/p/60d7e4244ea8"
   ],
   "https://shopify.engineering/blog.atom": [
+    "https://shopify.engineering/rust",
     "https://shopify.engineering/bfcm-war-room",
     "https://shopify.engineering/option-standardization",
     "https://shopify.engineering/bfcm-skate-game",
@@ -1132,8 +1139,7 @@
     "https://shopify.engineering/cloud-load-modular-code-shopify-2022",
     "https://shopify.engineering/search-at-shopify",
     "https://shopify.engineering/that-old-certificate-expired-and-started-an-outage-this-is-what-happened-next",
-    "https://shopify.engineering/10-favorite-posts-2021",
-    "https://shopify.engineering/shopify-unique-data-science-hierarchy-of-needs"
+    "https://shopify.engineering/10-favorite-posts-2021"
   ],
   "https://slack.engineering/feed/": [
     "https://slack.engineering/?p=17832",
@@ -1147,6 +1153,7 @@
     "https://slack.engineering/?p=17474"
   ],
   "https://stripe.com/blog/feed.rss": [
+    "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",
     "https://stripe.com/blog/pqc",
     "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
     "https://stripe.com/blog/custom-software-specialized-workflows-and-other-new-growth-paths-from-saas-platform-summit",

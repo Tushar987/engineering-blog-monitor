@@ -1,6 +1,5 @@
 {
   "https://aws.amazon.com/blogs/architecture/feed/": [
-    "336303c6398a6a80c992bd2e48dfda5483547187",
     "02c3e9f6ac88f4c2d2d26a6aeee12a934ab3e377",
     "855d3f6fbfebd8066ed6e5b6919e06d9c53adc45",
     "6af2704186ff544bff2bc0c8f8320927c8a98dd6",
@@ -21,6 +20,7 @@
     "f6a9f56d5db460e2fbdd27c136c5cb5b1ae0fe52",
     "27a2686e2e42734176b93a5e5b1aab32fef27ce6",
     "9dddc34ae33c0911687c69b7212f5eb67610c51d",
+    "336303c6398a6a80c992bd2e48dfda5483547187",
     "e9cebe410ee846061537dbbffb133b4878afc216",
     "c53a9f27de6a8c56c80b5e62d50ac123ff3f9488",
     "9fe42959d47f73e681e9e8fdb985f693467e82bd",
@@ -118,6 +118,7 @@
     "d4d29b07b87e5cdd51a7c5bca643edfbbf406283"
   ],
   "https://blog.bytebytego.com/feed": [
+    "https://blog.bytebytego.com/p/how-spotify-used-portal-to-reduce",
     "https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger",
     "https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how",
     "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
@@ -261,6 +262,9 @@
     "https://blog.bytebytego.com/p/how-doordash-built-a-testing-system"
   ],
   "https://blog.cloudflare.com/rss/": [
+    "01M9E1GQ89DDRC93M5F61XSVZG",
+    "01M992J6W8J9NDKMKK6VP06R2N",
+    "01M8VY9KRYF49Y5TK1GZGQQ4RY",
     "01M9BAS3A39BVKQEGXYXT8J8KX",
     "01M8XVW93E0KAJH0HTD8QVZM69",
     "01M8T07HRDAQ8TNX7HV9JM3BBB",
@@ -457,16 +461,15 @@
     "1LDBKUul6cfW72f1DQaLyE",
     "1Ng3fFBbnnbu6qxP1HMqpB",
     "5MWTPJGehyLgdL2HT49JHB",
-    "2K9aPHKPuXNJBQtPo0ylUi",
-    "7it4N1iImLVhf4Mt9YilGH",
-    "5Jw5AkmauDqCVgDeCs0mBa",
-    "2rMCnbhtTEow346RobyHOh"
+    "2K9aPHKPuXNJBQtPo0ylUi"
   ],
   "https://developers.googleblog.com/feeds/posts/default?alt=rss": [
-    "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
-    "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
-    "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+    "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+    "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
     "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
+    "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+    "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
+    "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
     "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
     "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
     "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
@@ -721,6 +724,7 @@
     "https://discord.com/blog/modern-image-formats-at-discord-supporting-webp-and-avif"
   ],
   "https://engineering.fb.com/feed/": [
+    "https://engineering.fb.com/?p=25239",
     "https://engineering.fb.com/?p=25214",
     "https://engineering.fb.com/?p=25146",
     "https://engineering.fb.com/?p=25176",
@@ -1142,6 +1146,7 @@
     "https://shopify.engineering/10-favorite-posts-2021"
   ],
   "https://slack.engineering/feed/": [
+    "https://slack.engineering/?p=17945",
     "https://slack.engineering/?p=17832",
     "https://slack.engineering/?p=17854",
     "https://slack.engineering/?p=17812",

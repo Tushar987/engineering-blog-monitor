@@ -1,5 +1,65 @@
 [
   {
+    "id": "01M9E1GQ89DDRC93M5F61XSVZG",
+    "blog_name": "Cloudflare Blog",
+    "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+    "link": "https://blog.cloudflare.com/new-security-audit-skill/",
+    "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
+    "published_iso": "2026-12-09T20:27:24+00:00",
+    "published_display": "2026-12-09",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
+    "id": "https://engineering.fb.com/?p=25239",
+    "blog_name": "Meta Engineering",
+    "title": "Battery Life Engineering for AI Glasses",
+    "link": "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/",
+    "summary": "Our last episode delved into the hardware engineering that goes into the ultra-narrow batteries for Meta’s AI Glasses. On this episode of the Meta Tech Podcast, Pascal is joined by Rey and Dmitrii to discuss the software side of battery life for AI glasses. How do you create reliable power metrics for AI glasses that [...] Read More... The post Battery Life Engineering for AI Glasses appeared first on Engineering at Meta .",
+    "published_iso": "2026-12-09T18:45:05+00:00",
+    "published_display": "2026-12-09",
+    "feed_url": "https://engineering.fb.com/feed/"
+  },
+  {
+    "id": "https://slack.engineering/?p=17945",
+    "blog_name": "Slack Engineering",
+    "title": "Speck: We moved the agent, not the work",
+    "link": "https://slack.engineering/speck-we-moved-the-agent-not-the-work/",
+    "summary": "At Slack, we now do this work in Slack. A task starts as a message, and we plan, write, review, merge and monitor the change in a code channel.",
+    "published_iso": "2026-12-09T18:24:35+00:00",
+    "published_display": "2026-12-09",
+    "feed_url": "https://slack.engineering/feed/"
+  },
+  {
+    "id": "https://blog.bytebytego.com/p/how-spotify-used-portal-to-reduce",
+    "blog_name": "ByteByteGo",
+    "title": "How Spotify Used Portal to Reduce Claude Code Tokens by 90%",
+    "link": "https://blog.bytebytego.com/p/how-spotify-used-portal-to-reduce",
+    "summary": "In this article, we&#8217;ll look at how Spotify built Portal to handle this.",
+    "published_iso": "2026-12-09T16:31:01+00:00",
+    "published_display": "2026-12-09",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
+    "id": "01M992J6W8J9NDKMKK6VP06R2N",
+    "blog_name": "Cloudflare Blog",
+    "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+    "link": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+    "summary": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by default on Free plans.",
+    "published_iso": "2026-12-09T14:00:00+00:00",
+    "published_display": "2026-12-09",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
+    "id": "01M8VY9KRYF49Y5TK1GZGQQ4RY",
+    "blog_name": "Cloudflare Blog",
+    "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+    "link": "https://blog.cloudflare.com/freedom-on-the-net/",
+    "summary": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.",
+    "published_iso": "2026-12-09T14:00:00+00:00",
+    "published_display": "2026-12-09",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
     "id": "01M9BAS3A39BVKQEGXYXT8J8KX",
     "blog_name": "Cloudflare Blog",
     "title": "Making sites using Cloudflare easier to find",
@@ -22,7 +82,7 @@
   {
     "id": "https://shopify.engineering/rust",
     "blog_name": "Shopify Engineering",
-    "title": "90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust",
+    "title": "Making the internet faster: Shopify’s 90-day Storefront Renderer rewrite in Rust",
     "link": "https://shopify.engineering/rust",
     "summary": "How we took a fleet of AI agents from 20 passing specs to 80 billion requests a day.",
     "published_iso": "2026-12-08T13:57:57+00:00",
@@ -78,16 +138,6 @@
     "published_iso": "2026-12-07T17:00:57+00:00",
     "published_display": "2026-12-07",
     "feed_url": "https://engineering.fb.com/feed/"
-  },
-  {
-    "id": "336303c6398a6a80c992bd2e48dfda5483547187",
-    "blog_name": "AWS Architecture Blog",
-    "title": "How IBM automated IAM access key governance at enterprise scale",
-    "link": "https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/",
-    "summary": "IBM's Hyperscaler Center of Excellence built an automated IAM access key governance lifecycle that brought compliance from 49.3% to 100% across more than 200 AWS accounts in 26 days, with over half of non-compliant keys rotated voluntarily before enforcement. Learn the four-pillar architecture and how to apply it in your own environment.",
-    "published_iso": "2026-12-07T16:59:46+00:00",
-    "published_display": "2026-12-07",
-    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
   },
   {
     "id": "https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how",
@@ -790,16 +840,6 @@
     "feed_url": "https://blog.cloudflare.com/rss/"
   },
   {
-    "id": "https://blog.bytebytego.com/p/free-live-masterclass-building-ai",
-    "blog_name": "ByteByteGo",
-    "title": "Free Live Masterclass: Building AI Agents That Work in the Real World",
-    "link": "https://blog.bytebytego.com/p/free-live-masterclass-building-ai",
-    "summary": "An agent needs context to make decisions, tools to take action, guardrails to stay within bounds, and checks to verify the results.",
-    "published_iso": "2026-11-13T17:04:49+00:00",
-    "published_display": "2026-11-13",
-    "feed_url": "https://blog.bytebytego.com/feed"
-  },
-  {
     "id": "https://engineering.fb.com/?p=25047",
     "blog_name": "Meta Engineering",
     "title": "Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon",
@@ -940,16 +980,6 @@
     "feed_url": "https://medium.com/feed/airbnb-engineering"
   },
   {
-    "id": "https://engineering.fb.com/?p=24976",
-    "blog_name": "Meta Engineering",
-    "title": "Your Algorithm: Giving People More Ways to Personalize Facebook Recommendations",
-    "link": "https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/",
-    "summary": "Your algorithm is a suite of AI-powered tools that makes Facebook recommendations more transparent and steerable, with a single editable view of the interests that shape Feed and Reels. We’re sharing how Your algorithm turns people’s natural language preferences into responsive recommendations, and how LLMs are tailored to specific tasks within the system. Traditionally, the [...] Read More... The post Your Algorithm: Giving People More Ways to Personalize Facebook Recommendations appeared first",
-    "published_iso": "2026-11-10T17:00:49+00:00",
-    "published_display": "2026-11-10",
-    "feed_url": "https://engineering.fb.com/feed/"
-  },
-  {
     "id": "f6a9f56d5db460e2fbdd27c136c5cb5b1ae0fe52",
     "blog_name": "AWS Architecture Blog",
     "title": "Self-service regional failover with Amazon Application Recovery Controller Region Switch and centralized ingress controls",
@@ -1000,6 +1030,16 @@
     "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
   },
   {
+    "id": "9dddc34ae33c0911687c69b7212f5eb67610c51d",
+    "blog_name": "AWS Architecture Blog",
+    "title": "How DeepL keeps closest-exit routing during maintenance with AWS Cloud WAN",
+    "link": "https://aws.amazon.com/blogs/architecture/how-deepl-keeps-closest-exit-routing-during-maintenance-with-aws-cloud-wan/",
+    "summary": "DeepL runs a multi-Region hybrid network across multiple AWS Regions and AWS Direct Connect locations. See how DeepL drains a single Direct Connect link for planned maintenance without packet loss or cross-Region rerouting, using AWS Cloud WAN and an on-premises AS_PATH prepend so every other Region keeps its closest-exit routing.",
+    "published_iso": "2026-11-09T20:15:09+00:00",
+    "published_display": "2026-11-09",
+    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
+  },
+  {
     "id": "https://medium.com/p/d7d85859d808",
     "blog_name": "Netflix Tech Blog",
     "title": "Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System",
@@ -1008,16 +1048,6 @@
     "published_iso": "2026-11-09T17:01:02+00:00",
     "published_display": "2026-11-09",
     "feed_url": "https://netflixtechblog.com/feed"
-  },
-  {
-    "id": "01M6SMASVYY5EVPJPHFF7WNPFG",
-    "blog_name": "Cloudflare Blog",
-    "title": "Launching the Vite Ecosystem Fund",
-    "link": "https://blog.cloudflare.com/launching-vite-ecosystem-fund/",
-    "summary": "Cloudflare is distributing the first $301,300 of the Vite Ecosystem Fund to open source projects and maintainers. The recipients were chosen by a panel of Vite stack core team members, including maintainers not employed by Cloudflare.",
-    "published_iso": "2026-11-09T13:00:00+00:00",
-    "published_display": "2026-11-09",
-    "feed_url": "https://blog.cloudflare.com/rss/"
   },
   {
     "id": "https://discord.com/blog/discord-patch-notes-november-9-2026",
@@ -1038,26 +1068,6 @@
     "published_iso": "2026-11-09T00:00:00+00:00",
     "published_display": "2026-11-09",
     "feed_url": "https://discord.com/blog/rss.xml"
-  },
-  {
-    "id": "01M6PDR60R01B25PZF6REB72W3",
-    "blog_name": "Cloudflare Blog",
-    "title": "The post-quantum future of web privacy",
-    "link": "https://blog.cloudflare.com/vole-mole/",
-    "summary": "Cryptographic protocols like Privacy Pass help keep web sites safe from abuse while keeping their users private. This post looks at the quantum threat to these protocols, and some new post-quantum cryptography that may help close the gap.",
-    "published_iso": "2026-11-06T14:00:00+00:00",
-    "published_display": "2026-11-06",
-    "feed_url": "https://blog.cloudflare.com/rss/"
-  },
-  {
-    "id": "01M6HXVSQY6XGPSH12AFMB81B9",
-    "blog_name": "Cloudflare Blog",
-    "title": "Agents aren’t humans (but they kinda are)",
-    "link": "https://blog.cloudflare.com/trusted-agent-delegation/",
-    "summary": "AI agents act for millions, but servers see intermediaries that strip user visibility. This post defines the problem space and introduces a collaborative approach to safely identifying, allowing, and managing this automated traffic.",
-    "published_iso": "2026-11-05T17:03:04+00:00",
-    "published_display": "2026-11-05",
-    "feed_url": "https://blog.cloudflare.com/rss/"
   },
   {
     "id": "https://shopify.engineering/reflex",
@@ -2448,16 +2458,6 @@
     "published_iso": "2025-12-02T00:00:00+00:00",
     "published_display": "2025-12-02",
     "feed_url": "https://discord.com/blog/rss.xml"
-  },
-  {
-    "id": "https://slack.engineering/?p=17645",
-    "blog_name": "Slack Engineering",
-    "title": "Streamlining Security Investigations with Agents",
-    "link": "https://slack.engineering/streamlining-security-investigations-with-agents/",
-    "summary": "Slack’s Security Engineering team is responsible for protecting Slack’s core infrastructure and services. Our security event ingestion pipeline handles billions of events per day from a diverse array of data sources. Reviewing alerts produced by our security detection system is our primary responsibility during on-call shifts. We’re going to show you how we’re using AI&#8230;",
-    "published_iso": "2025-12-01T16:00:42+00:00",
-    "published_display": "2025-12-01",
-    "feed_url": "https://slack.engineering/feed/"
   },
   {
     "id": "https://shopify.engineering/how-we-built-a-gamified-treadmill",

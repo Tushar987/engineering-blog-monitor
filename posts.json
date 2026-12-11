@@ -1,5 +1,75 @@
 [
   {
+    "id": "https://engineering.fb.com/?p=25225",
+    "blog_name": "Meta Engineering",
+    "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+    "link": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
+    "summary": "As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a user’s identity from the requests they make on WhatsApp and Messenger to help ensure that no single party — including Meta and third [...] Read More... The post Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta appeared first on Engineering at Meta .",
+    "published_iso": "2026-12-10T18:00:32+00:00",
+    "published_display": "2026-12-10",
+    "feed_url": "https://engineering.fb.com/feed/"
+  },
+  {
+    "id": "https://blog.bytebytego.com/p/the-full-spectrum-of-data-consistency",
+    "blog_name": "ByteByteGo",
+    "title": "The Full Spectrum Of Data Consistency Models",
+    "link": "https://blog.bytebytego.com/p/the-full-spectrum-of-data-consistency",
+    "summary": "When you have an application that saves a change, what should happen next?",
+    "published_iso": "2026-12-10T16:31:00+00:00",
+    "published_display": "2026-12-10",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
+    "id": "01M9G236PV6Z0GYDH07XCK7K84",
+    "blog_name": "Cloudflare Blog",
+    "title": "What we learned from scaling Git to 40 million repos in 3 months",
+    "link": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+    "summary": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos.",
+    "published_iso": "2026-12-10T14:02:57+00:00",
+    "published_display": "2026-12-10",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
+    "id": "01M9BK9W2RGC17Z6C4JKS91HRZ",
+    "blog_name": "Cloudflare Blog",
+    "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+    "link": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+    "summary": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
+    "published_iso": "2026-12-10T14:00:00+00:00",
+    "published_display": "2026-12-10",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
+    "id": "01M9E8ZHG901ABAC66BX8J1QTE",
+    "blog_name": "Cloudflare Blog",
+    "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+    "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+    "summary": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet. We are making this announcement now to try to raise awareness of the issue and minimize disruption.",
+    "published_iso": "2026-12-10T10:00:00+00:00",
+    "published_display": "2026-12-10",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
+    "id": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
+    "blog_name": "Stripe Engineering",
+    "title": "Launch and grow your business faster with Stripe in Claude Duet",
+    "link": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
+    "summary": "Today, we’re expanding what you can delegate to Claude Duet with Stripe so you can build, launch, and run your business faster. Describe what you want to achieve, like building an app, setting up your business’s tax ID, or managing your business finances. Then, let Claude Duet plan and carry out that work for you.",
+    "published_iso": "2026-12-10T00:00:00+00:00",
+    "published_display": "2026-12-10",
+    "feed_url": "https://stripe.com/blog/feed.rss"
+  },
+  {
+    "id": "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
+    "blog_name": "Stripe Engineering",
+    "title": "Inside the 100 fastest-growing AI companies on Stripe: Insights from our data",
+    "link": "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
+    "summary": "To see which products and business models are outpacing the market, we ranked AI companies on Stripe using a composite score that combines year-over-year payment volume growth, recent payment volume growth, and total payment volume. Here’s what sets the fastest-growing AI companies apart.",
+    "published_iso": "2026-12-10T00:00:00+00:00",
+    "published_display": "2026-12-10",
+    "feed_url": "https://stripe.com/blog/feed.rss"
+  },
+  {
     "id": "01M9E1GQ89DDRC93M5F61XSVZG",
     "blog_name": "Cloudflare Blog",
     "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
@@ -800,16 +870,6 @@
     "feed_url": "https://blog.bytebytego.com/feed"
   },
   {
-    "id": "https://blog.bytebytego.com/p/ep233-kubernetes-explained-for-busy",
-    "blog_name": "ByteByteGo",
-    "title": "EP233: Kubernetes Explained for Busy Engineers",
-    "link": "https://blog.bytebytego.com/p/ep233-kubernetes-explained-for-busy",
-    "summary": "Kubernetes is an orchestration platform that manages the deployment and maintenance of containerized applications, particularly on multiple machines.",
-    "published_iso": "2026-11-14T16:30:57+00:00",
-    "published_display": "2026-11-14",
-    "feed_url": "https://blog.bytebytego.com/feed"
-  },
-  {
     "id": "5e029ed77164f9513582842352dda8bb456d5710",
     "blog_name": "AWS Architecture Blog",
     "title": "How Thermo Fisher Scientific built AI-powered patient matching on AWS",
@@ -830,16 +890,6 @@
     "feed_url": "https://blog.cloudflare.com/rss/"
   },
   {
-    "id": "01M7B3YSRJB0B2GD4ZN00Q227F",
-    "blog_name": "Cloudflare Blog",
-    "title": "Adapting to AI penetration testing orchestrators: The Modern Security Model",
-    "link": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/",
-    "summary": "AI-orchestrated penetration testing platforms like ARTEX have become increasingly powerful tools enabling effective attacks on exposed infrastructure. Here we share Cloudflare’s observations and recommended countermeasures.",
-    "published_iso": "2026-11-13T19:26:07+00:00",
-    "published_display": "2026-11-13",
-    "feed_url": "https://blog.cloudflare.com/rss/"
-  },
-  {
     "id": "https://engineering.fb.com/?p=25047",
     "blog_name": "Meta Engineering",
     "title": "Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon",
@@ -848,16 +898,6 @@
     "published_iso": "2026-11-13T17:00:39+00:00",
     "published_display": "2026-11-13",
     "feed_url": "https://engineering.fb.com/feed/"
-  },
-  {
-    "id": "01M7950HA1NFDM7V5HW3AMZ0SB",
-    "blog_name": "Cloudflare Blog",
-    "title": "Introducing Spend Management: Spending limits and alerts for Cloudflare",
-    "link": "https://blog.cloudflare.com/spend-management/",
-    "summary": "Spend Management adds opt-in spending caps for Cloudflare Workers and Durable Objects, and more products soon. Here is how we built the metering pipeline that turns usage into runtime decisions.",
-    "published_iso": "2026-11-13T14:00:00+00:00",
-    "published_display": "2026-11-13",
-    "feed_url": "https://blog.cloudflare.com/rss/"
   },
   {
     "id": "c8ea3b513000af6f8b9818ae801f614abdf32a8a",
@@ -940,16 +980,6 @@
     "feed_url": "https://shopify.engineering/blog.atom"
   },
   {
-    "id": "https://engineering.fb.com/?p=25010",
-    "blog_name": "Meta Engineering",
-    "title": "Intelligent Delivery: Making Every Unit of Compute Serve Better Ads",
-    "link": "https://engineering.fb.com/2026/11/11/ml-applications/intelligent-delivery-serve-better-ads/",
-    "summary": "Ads ranking models are growing toward LLM scale faster than the hardware to run them can keep up. An extra unit of compute has more impact on some ad requests, models, and chips than on others. The challenge is deciding where to allocate it to get the best outcome for the entire system. We built [...] Read More... The post Intelligent Delivery: Making Every Unit of Compute Serve Better Ads appeared first on Engineering at Meta .",
-    "published_iso": "2026-11-11T17:00:38+00:00",
-    "published_display": "2026-11-11",
-    "feed_url": "https://engineering.fb.com/feed/"
-  },
-  {
     "id": "tag:martinfowler.com,2026-11-11:Tests-as-data--ensuring-AI-generated-code-does-what-we-want",
     "blog_name": "Martin Fowler",
     "title": "Tests as data: ensuring AI-generated code does what we want",
@@ -958,16 +988,6 @@
     "published_iso": "2026-11-11T15:17:00+00:00",
     "published_display": "2026-11-11",
     "feed_url": "https://martinfowler.com/feed.atom"
-  },
-  {
-    "id": "01M742VWRK37TPYYPMXERSCWKN",
-    "blog_name": "Cloudflare Blog",
-    "title": "Choosing QuePaxa, an unusual consensus algorithm",
-    "link": "https://blog.cloudflare.com/choosing-quepaxa/",
-    "summary": "Cloudflare is building an experimental consensus service using a never-before-deployed consensus algorithm, QuePaxa. In this post we explain how QuePaxa works and why we chose it.",
-    "published_iso": "2026-11-11T14:24:46+00:00",
-    "published_display": "2026-11-11",
-    "feed_url": "https://blog.cloudflare.com/rss/"
   },
   {
     "id": "https://medium.com/p/78dd354f472b",
@@ -1240,16 +1260,6 @@
     "feed_url": "https://shopify.engineering/blog.atom"
   },
   {
-    "id": "https://stripe.com/blog/trends-from-money20-20-2026-the-rise-of-hidden-financial-services",
-    "blog_name": "Stripe Engineering",
-    "title": "Trends from Money20/20 2026: The rise of “hidden” financial services",
-    "link": "https://stripe.com/blog/trends-from-money20-20-2026-the-rise-of-hidden-financial-services",
-    "summary": "As fintech products become increasingly capable, the infrastructure behind them fades into the background. Three trends from Money20/20 show how stablecoins, agents, and always-on money are changing financial services.",
-    "published_iso": "2026-10-22T00:00:00+00:00",
-    "published_display": "2026-10-22",
-    "feed_url": "https://stripe.com/blog/feed.rss"
-  },
-  {
     "id": "https://discord.com/blog/discord-update-october-22-2026",
     "blog_name": "Discord Engineering",
     "title": "Discord Update: October 22, 2026",
@@ -1298,16 +1308,6 @@
     "published_iso": "2026-10-19T21:54:14+00:00",
     "published_display": "2026-10-19",
     "feed_url": "https://shopify.engineering/blog.atom"
-  },
-  {
-    "id": "https://stripe.com/blog/saas-platform-trends-in-AI-era",
-    "blog_name": "Stripe Engineering",
-    "title": "Stripe survey: Four trends reshaping how SaaS platforms compete in the AI era",
-    "link": "https://stripe.com/blog/saas-platform-trends-in-AI-era",
-    "summary": "AI is creating more SaaS competition, and platforms are feeling the pressure. A Stripe survey of 200 platform leaders shows how they plan to evolve pricing, grow revenue, and retain customers.",
-    "published_iso": "2026-10-19T00:00:00+00:00",
-    "published_display": "2026-10-19",
-    "feed_url": "https://stripe.com/blog/feed.rss"
   },
   {
     "id": "https://medium.com/p/421392cf5adf",

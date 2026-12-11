@@ -118,6 +118,7 @@
     "d4d29b07b87e5cdd51a7c5bca643edfbbf406283"
   ],
   "https://blog.bytebytego.com/feed": [
+    "https://blog.bytebytego.com/p/the-full-spectrum-of-data-consistency",
     "https://blog.bytebytego.com/p/how-spotify-used-portal-to-reduce",
     "https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger",
     "https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how",
@@ -262,6 +263,9 @@
     "https://blog.bytebytego.com/p/how-doordash-built-a-testing-system"
   ],
   "https://blog.cloudflare.com/rss/": [
+    "01M9G236PV6Z0GYDH07XCK7K84",
+    "01M9BK9W2RGC17Z6C4JKS91HRZ",
+    "01M9E8ZHG901ABAC66BX8J1QTE",
     "01M9E1GQ89DDRC93M5F61XSVZG",
     "01M992J6W8J9NDKMKK6VP06R2N",
     "01M8VY9KRYF49Y5TK1GZGQQ4RY",
@@ -458,21 +462,19 @@
     "5Ad3Svz0xFxJQNx6eQZjJP",
     "1kBoofDb8dfLiYnekjlUaX",
     "48yPgdpb7RGTBdh4DPPCUF",
-    "1LDBKUul6cfW72f1DQaLyE",
-    "1Ng3fFBbnnbu6qxP1HMqpB",
-    "5MWTPJGehyLgdL2HT49JHB",
-    "2K9aPHKPuXNJBQtPo0ylUi"
+    "1LDBKUul6cfW72f1DQaLyE"
   ],
   "https://developers.googleblog.com/feeds/posts/default?alt=rss": [
-    "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+    "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
     "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+    "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
     "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
     "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
-    "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
     "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+    "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
     "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
-    "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
     "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
+    "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
     "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/",
     "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/",
     "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
@@ -724,6 +726,7 @@
     "https://discord.com/blog/modern-image-formats-at-discord-supporting-webp-and-avif"
   ],
   "https://engineering.fb.com/feed/": [
+    "https://engineering.fb.com/?p=25225",
     "https://engineering.fb.com/?p=25239",
     "https://engineering.fb.com/?p=25214",
     "https://engineering.fb.com/?p=25146",
@@ -1158,6 +1161,8 @@
     "https://slack.engineering/?p=17474"
   ],
   "https://stripe.com/blog/feed.rss": [
+    "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
+    "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
     "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",
     "https://stripe.com/blog/pqc",
     "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",

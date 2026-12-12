@@ -118,6 +118,7 @@
     "d4d29b07b87e5cdd51a7c5bca643edfbbf406283"
   ],
   "https://blog.bytebytego.com/feed": [
+    "https://blog.bytebytego.com/p/domain-driven-design-ddd-demystified-182",
     "https://blog.bytebytego.com/p/the-full-spectrum-of-data-consistency",
     "https://blog.bytebytego.com/p/how-spotify-used-portal-to-reduce",
     "https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger",
@@ -263,6 +264,8 @@
     "https://blog.bytebytego.com/p/how-doordash-built-a-testing-system"
   ],
   "https://blog.cloudflare.com/rss/": [
+    "01M9GSE1413AYYV812NYZTW6EC",
+    "01M9EA2X45CQ4D8QQMSFJHDW67",
     "01M9G236PV6Z0GYDH07XCK7K84",
     "01M9BK9W2RGC17Z6C4JKS91HRZ",
     "01M9E8ZHG901ABAC66BX8J1QTE",
@@ -460,9 +463,7 @@
     "5X4Vz9KDcjIBXgHIFSuJFZ",
     "2EKaG8rvH4FLnpEQVgvJ4I",
     "5Ad3Svz0xFxJQNx6eQZjJP",
-    "1kBoofDb8dfLiYnekjlUaX",
-    "48yPgdpb7RGTBdh4DPPCUF",
-    "1LDBKUul6cfW72f1DQaLyE"
+    "1kBoofDb8dfLiYnekjlUaX"
   ],
   "https://developers.googleblog.com/feeds/posts/default?alt=rss": [
     "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
@@ -906,6 +907,7 @@
     "https://medium.com/p/c714d6910b45"
   ],
   "https://netflixtechblog.com/feed": [
+    "https://medium.com/p/28ba6b9b08f1",
     "https://medium.com/p/b5f3e838b56d",
     "https://medium.com/p/a13b8b1ae8da",
     "https://medium.com/p/e244944cdc38",

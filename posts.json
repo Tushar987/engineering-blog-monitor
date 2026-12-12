@@ -1,5 +1,45 @@
 [
   {
+    "id": "https://medium.com/p/28ba6b9b08f1",
+    "blog_name": "Netflix Tech Blog",
+    "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+    "link": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+    "summary": "How inference evolved from in-process execution to a unified service built on Triton and the Open Inference Protocol By Rajat Shah , Fan Yang , Daneo Zhang Historically, running a model at Netflix looked like a function call. The inference step, which executes the trained model, ran in the same JVM environment as the rest of the model serving workflow, and for a long time, that kept things simple. As models became more compute-heavy, we started to hit limits: the runtimes we needed lacked a Java",
+    "published_iso": "2026-12-11T17:01:03+00:00",
+    "published_display": "2026-12-11",
+    "feed_url": "https://netflixtechblog.com/feed"
+  },
+  {
+    "id": "https://blog.bytebytego.com/p/domain-driven-design-ddd-demystified-182",
+    "blog_name": "ByteByteGo",
+    "title": "Domain-Driven Design (DDD) Demystified",
+    "link": "https://blog.bytebytego.com/p/domain-driven-design-ddd-demystified-182",
+    "summary": "In this article, we explore the core ideas of DDD (such as Bounded Contexts, Aggregates, and Ubiquitous Language) and walk through how they work together in practice.",
+    "published_iso": "2026-12-11T16:31:06+00:00",
+    "published_display": "2026-12-11",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
+    "id": "01M9GSE1413AYYV812NYZTW6EC",
+    "blog_name": "Cloudflare Blog",
+    "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+    "link": "https://blog.cloudflare.com/pq-your-domain/",
+    "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
+    "published_iso": "2026-12-11T15:59:41+00:00",
+    "published_display": "2026-12-11",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
+    "id": "01M9EA2X45CQ4D8QQMSFJHDW67",
+    "blog_name": "Cloudflare Blog",
+    "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+    "link": "https://blog.cloudflare.com/open-sourcing-infire/",
+    "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
+    "published_iso": "2026-12-11T14:00:00+00:00",
+    "published_display": "2026-12-11",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
     "id": "https://engineering.fb.com/?p=25225",
     "blog_name": "Meta Engineering",
     "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
@@ -770,16 +810,6 @@
     "feed_url": "https://martinfowler.com/feed.atom"
   },
   {
-    "id": "01M7NJA4ESQ31MDVBT2RBP1ZHX",
-    "blog_name": "Cloudflare Blog",
-    "title": "Quad9’s withdrawal from France: A canary in the coal mine",
-    "link": "https://blog.cloudflare.com/quad9-withdrawal-from-france/",
-    "summary": "Quad9's forced withdrawal from France highlights the dangers of mandating DNS-level blocking. We explore why forcing public resolvers to act as content filters is technically flawed and threatens the open Internet.",
-    "published_iso": "2026-11-17T20:24:27+00:00",
-    "published_display": "2026-11-17",
-    "feed_url": "https://blog.cloudflare.com/rss/"
-  },
-  {
     "id": "https://medium.com/p/32f3ff8ff7d0",
     "blog_name": "Airbnb Engineering",
     "title": "De-identifying text at scale: How Airbnb protects personal data in AI training",
@@ -860,16 +890,6 @@
     "feed_url": "https://discord.com/blog/rss.xml"
   },
   {
-    "id": "https://blog.bytebytego.com/p/last-call-for-enrollment-ai-engineering",
-    "blog_name": "ByteByteGo",
-    "title": "LAST CALL FOR ENROLLMENT: AI Engineering Fundamentals",
-    "link": "https://blog.bytebytego.com/p/last-call-for-enrollment-ai-engineering",
-    "summary": "decision time",
-    "published_iso": "2026-11-15T22:15:41+00:00",
-    "published_display": "2026-11-15",
-    "feed_url": "https://blog.bytebytego.com/feed"
-  },
-  {
     "id": "5e029ed77164f9513582842352dda8bb456d5710",
     "blog_name": "AWS Architecture Blog",
     "title": "How Thermo Fisher Scientific built AI-powered patient matching on AWS",
@@ -878,16 +898,6 @@
     "published_iso": "2026-11-13T20:26:58+00:00",
     "published_display": "2026-11-13",
     "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
-  },
-  {
-    "id": "01M7B8MAKWAA44XACM7ZT7P4NN",
-    "blog_name": "Cloudflare Blog",
-    "title": "Kitesurf is now open source",
-    "link": "https://blog.cloudflare.com/kitesurf-open-source/",
-    "summary": "Kitesurf, our experimental browser engine for AI agents, is now open source. Inspect the code, run it locally, or deploy your own instance on Cloudflare Workers.",
-    "published_iso": "2026-11-13T20:20:21+00:00",
-    "published_display": "2026-11-13",
-    "feed_url": "https://blog.cloudflare.com/rss/"
   },
   {
     "id": "https://engineering.fb.com/?p=25047",
@@ -1328,16 +1338,6 @@
     "published_iso": "2026-10-15T13:25:00+00:00",
     "published_display": "2026-10-15",
     "feed_url": "https://martinfowler.com/feed.atom"
-  },
-  {
-    "id": "https://medium.com/p/cf176b5860eb",
-    "blog_name": "Netflix Tech Blog",
-    "title": "Integrating Netflix’s Foundation Model into Personalization applications",
-    "link": "https://netflixtechblog.com/integrating-netflixs-foundation-model-into-personalization-applications-cf176b5860eb?source=rss----2615bd06b42e---4",
-    "summary": "Authors: Divya Gadde , Ko-Jen Hsiao , Dhaval Patel and Moumita Bhattacharya The motivation for building the Netflix Foundation Model for personalization was laid out in this previous blog post. The Netflix homepage is powered by several specialized models and it requires significant time and resources to maintain and continue innovating on these individual models. Therefore, we decided to centralize member preference learning and have one powerful model learned from comprehensive user interactio",
-    "published_iso": "2026-10-14T20:02:22+00:00",
-    "published_display": "2026-10-14",
-    "feed_url": "https://netflixtechblog.com/feed"
   },
   {
     "id": "tag:martinfowler.com,2026-10-14:Build-your-slide-template",

@@ -1,5 +1,15 @@
 [
   {
+    "id": "https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every",
+    "blog_name": "ByteByteGo",
+    "title": "EP236: 9 Popular MCP Servers Every Engineer Should Know",
+    "link": "https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every",
+    "summary": "MCP gives your agent access to external tools. This is powerful because more tools often translate to more capability.",
+    "published_iso": "2026-12-12T16:30:42+00:00",
+    "published_display": "2026-12-12",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
     "id": "https://medium.com/p/28ba6b9b08f1",
     "blog_name": "Netflix Tech Blog",
     "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
@@ -868,16 +878,6 @@
     "published_iso": "2026-11-16T20:03:26+00:00",
     "published_display": "2026-11-16",
     "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
-  },
-  {
-    "id": "https://blog.bytebytego.com/p/how-instacart-uses-llms-to-make-people",
-    "blog_name": "ByteByteGo",
-    "title": "How Instacart Uses LLMs to Make People Buy More",
-    "link": "https://blog.bytebytego.com/p/how-instacart-uses-llms-to-make-people",
-    "summary": "In this article, we&#8217;ll look at how Instacart used LLMs to build a product search that could accurately understand a user&#8217;s shopping intention.",
-    "published_iso": "2026-11-16T16:30:56+00:00",
-    "published_display": "2026-11-16",
-    "feed_url": "https://blog.bytebytego.com/feed"
   },
   {
     "id": "https://discord.com/blog/vice-city-theme-available-in-discord",

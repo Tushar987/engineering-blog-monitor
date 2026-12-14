@@ -1,5 +1,15 @@
 [
   {
+    "id": "https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an",
+    "blog_name": "ByteByteGo",
+    "title": "Free workshop: How to Evaluate an AI Agent (Muse)",
+    "link": "https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an",
+    "summary": "&#8220;If there is one thing we can teach people, it&#8217;s that writing evals is probably the most important thing.&#8221; &#8212; Mike Krieger (Anthropic CPO)",
+    "published_iso": "2026-12-13T17:11:33+00:00",
+    "published_display": "2026-12-13",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
     "id": "https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every",
     "blog_name": "ByteByteGo",
     "title": "EP236: 9 Popular MCP Servers Every Engineer Should Know",
@@ -838,16 +848,6 @@
     "published_iso": "2026-11-17T17:01:02+00:00",
     "published_display": "2026-11-17",
     "feed_url": "https://netflixtechblog.com/feed"
-  },
-  {
-    "id": "https://blog.bytebytego.com/p/why-thinking-more-can-make-an-llm",
-    "blog_name": "ByteByteGo",
-    "title": "Why Thinking More Can Make an LLM Dumb",
-    "link": "https://blog.bytebytego.com/p/why-thinking-more-can-make-an-llm",
-    "summary": "In this article, we&#8217;ll try to understand why thinking longer can make an LLM dumber.",
-    "published_iso": "2026-11-17T16:31:11+00:00",
-    "published_display": "2026-11-17",
-    "feed_url": "https://blog.bytebytego.com/feed"
   },
   {
     "id": "e77041d35c2d4e0a098579fbff45e4d333272095",

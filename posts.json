@@ -1,5 +1,75 @@
 [
   {
+    "id": "01M9KZC2XCV7V0ACEXN93AHMQF",
+    "blog_name": "Cloudflare Blog",
+    "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+    "link": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+    "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+    "published_iso": "2026-12-14T17:16:25+00:00",
+    "published_display": "2026-12-14",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
+    "id": "https://engineering.fb.com/?p=25265",
+    "blog_name": "Meta Engineering",
+    "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+    "link": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+    "summary": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an AI-assisted pipeline that takes our large library of privacy requirements as input, makes them specific enough to test, and tests them against our codebase. By bringing the AI-assisted techniques [...] Read More... The post Exploring AI-Assisted Privacy Vulnerability Discovery appeared first on Engineer",
+    "published_iso": "2026-12-14T17:00:41+00:00",
+    "published_display": "2026-12-14",
+    "feed_url": "https://engineering.fb.com/feed/"
+  },
+  {
+    "id": "https://engineering.fb.com/?p=25277",
+    "blog_name": "Meta Engineering",
+    "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+    "link": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+    "summary": "We’re sharing how we applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines. This post covers what we reused, what we had to build from scratch, and where we see opportunities to make the next migration easier still. In our previous post, we [...] Read More... The post From Batch to Streaming: Reusing a Migration Methodology at Meta Scale appeared first on Engineering at Meta .",
+    "published_iso": "2026-12-14T16:59:59+00:00",
+    "published_display": "2026-12-14",
+    "feed_url": "https://engineering.fb.com/feed/"
+  },
+  {
+    "id": "https://blog.bytebytego.com/p/how-openai-built-chatgpts-ad-stack",
+    "blog_name": "ByteByteGo",
+    "title": "How OpenAI Built ChatGPT’s Ad Stack: An Intro to Chat-Based Ad Systems",
+    "link": "https://blog.bytebytego.com/p/how-openai-built-chatgpts-ad-stack",
+    "summary": "We spoke with Ritendra Datta and Karthik Gopalratnam, Members of Technical Staff at OpenAI, who worked on the system and wrote OpenAI&#8217;s engineering post about it.",
+    "published_iso": "2026-12-14T16:30:43+00:00",
+    "published_display": "2026-12-14",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
+    "id": "01M9KRMJE5AXC1NN572CAWY64K",
+    "blog_name": "Cloudflare Blog",
+    "title": "Programmable Flow Protection is now generally available",
+    "link": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+    "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
+    "published_iso": "2026-12-14T14:00:00+00:00",
+    "published_display": "2026-12-14",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
+    "id": "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse",
+    "blog_name": "Stripe Engineering",
+    "title": "Expanding Stripe Radar to protect AI companies from token abuse",
+    "link": "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse",
+    "summary": "You can now more easily add abuse checks to your sign-up and login flows and block abuse across more payment methods and checkout surfaces. You can also evaluate a customer’s overall risk of fraud and abuse for the first time rather than assessing risk at the payment level alone.",
+    "published_iso": "2026-12-14T00:00:00+00:00",
+    "published_display": "2026-12-14",
+    "feed_url": "https://stripe.com/blog/feed.rss"
+  },
+  {
+    "id": "https://discord.com/blog/discord-patch-notes-december-14-2026",
+    "blog_name": "Discord Engineering",
+    "title": "Discord Patch Notes: December 14, 2026",
+    "link": "https://discord.com/blog/discord-patch-notes-december-14-2026",
+    "summary": "Check out the finer details of the more technical fixes recently implemented in Discord.",
+    "published_iso": "2026-12-14T00:00:00+00:00",
+    "published_display": "2026-12-14",
+    "feed_url": "https://discord.com/blog/rss.xml"
+  },
+  {
     "id": "https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an",
     "blog_name": "ByteByteGo",
     "title": "Free workshop: How to Evaluate an AI Agent (Muse)",
@@ -730,16 +800,6 @@
     "feed_url": "https://discord.com/blog/rss.xml"
   },
   {
-    "id": "01M7R89D5X67THE8N5T2YSWARZ",
-    "blog_name": "Cloudflare Blog",
-    "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
-    "link": "https://blog.cloudflare.com/open-clairic/",
-    "summary": "Clairic graduates from preview, while Clairic-flash joins the repertoire on Workers AI. We’re doing an open-weight release for both extraction models.",
-    "published_iso": "2026-11-18T22:00:00+00:00",
-    "published_display": "2026-11-18",
-    "feed_url": "https://blog.cloudflare.com/rss/"
-  },
-  {
     "id": "e44e2b1054ed24e5940e4bc107c6686e17597378",
     "blog_name": "AWS Architecture Blog",
     "title": "How United Airlines streams database changes to Apache Iceberg with Amazon Data Firehose",
@@ -788,36 +848,6 @@
     "published_iso": "2026-11-18T17:00:00+00:00",
     "published_display": "2026-11-18",
     "feed_url": "https://engineering.fb.com/feed/"
-  },
-  {
-    "id": "https://engineering.fb.com/?p=25067",
-    "blog_name": "Meta Engineering",
-    "title": "Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem",
-    "link": "https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem/",
-    "summary": "As ML ecosystems grow to a large number of production models, the bottleneck is no longer inventing new techniques to improve these models, but rather shipping them reliably and efficiently across a fragmented model space, creating a rising tide that lifts all the boats. At Meta, we built a template-driven approach that standardizes model design [...] Read More... The post Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem appeared first on Engineering at Meta .",
-    "published_iso": "2026-11-18T16:59:38+00:00",
-    "published_display": "2026-11-18",
-    "feed_url": "https://engineering.fb.com/feed/"
-  },
-  {
-    "id": "https://blog.bytebytego.com/p/evals-for-ai-engineers",
-    "blog_name": "ByteByteGo",
-    "title": "Evals for AI Engineers",
-    "link": "https://blog.bytebytego.com/p/evals-for-ai-engineers",
-    "summary": "In today&#8217;s issue, we&#8217;re featuring an excerpt that introduces the Three Gulfs of LLM Application Development.",
-    "published_iso": "2026-11-18T16:31:02+00:00",
-    "published_display": "2026-11-18",
-    "feed_url": "https://blog.bytebytego.com/feed"
-  },
-  {
-    "id": "01M7QERD06VJ8ESJENBCYJESX5",
-    "blog_name": "Cloudflare Blog",
-    "title": "How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)",
-    "link": "https://blog.cloudflare.com/java4shell-waf-protection/",
-    "summary": "Java4Shell is a critical memory-corruption flaw in OpenJDK's Base64 decoder that can lead to remote code execution. Cloudflare has released six WAF managed rules for paid plans that logs matching requests by default. Patch your Java runtimes now.",
-    "published_iso": "2026-11-18T14:52:10+00:00",
-    "published_display": "2026-11-18",
-    "feed_url": "https://blog.cloudflare.com/rss/"
   },
   {
     "id": "tag:martinfowler.com,2026-11-18:Data-Contracts",
@@ -898,16 +928,6 @@
     "published_iso": "2026-11-13T20:26:58+00:00",
     "published_display": "2026-11-13",
     "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
-  },
-  {
-    "id": "https://engineering.fb.com/?p=25047",
-    "blog_name": "Meta Engineering",
-    "title": "Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon",
-    "link": "https://engineering.fb.com/2026/11/13/android/cuttlefish-on-mac/",
-    "summary": "How Meta's Reality Labs brought Cuttlefish and its QEMU backend to macOS and Apple silicon. [...] Read More... The post Cuttlefish on Mac: Running Android&#8217;s Virtual Device Framework Natively on Apple Silicon appeared first on Engineering at Meta .",
-    "published_iso": "2026-11-13T17:00:39+00:00",
-    "published_display": "2026-11-13",
-    "feed_url": "https://engineering.fb.com/feed/"
   },
   {
     "id": "c8ea3b513000af6f8b9818ae801f614abdf32a8a",
@@ -1198,16 +1218,6 @@
     "published_iso": "2026-10-28T12:55:00+00:00",
     "published_display": "2026-10-28",
     "feed_url": "https://martinfowler.com/feed.atom"
-  },
-  {
-    "id": "https://stripe.com/blog/how-the-fastest-growing-enterprises-on-stripe-scale-globally",
-    "blog_name": "Stripe Engineering",
-    "title": "How the fastest-growing enterprises on Stripe scale globally",
-    "link": "https://stripe.com/blog/how-the-fastest-growing-enterprises-on-stripe-scale-globally",
-    "summary": "Despite slower global economic growth and greater geopolitical fragmentation, the fastest-growing enterprises continue to look beyond their home markets and are investing in tools and workflows that make expansion faster and more repeatable.",
-    "published_iso": "2026-10-27T00:00:00+00:00",
-    "published_display": "2026-10-27",
-    "feed_url": "https://stripe.com/blog/feed.rss"
   },
   {
     "id": "https://discord.com/blog/making-content-from-discoverable-servers-easier-to-discover",
@@ -2907,16 +2917,6 @@
     "summary": "Check out the finer details of the more technical fixes implemented into Discord recently.",
     "published_iso": "2025-06-03T00:00:00+00:00",
     "published_display": "2025-06-03",
-    "feed_url": "https://discord.com/blog/rss.xml"
-  },
-  {
-    "id": "https://discord.com/blog/how-to-use-the-discord-soundboard-add-more-sounds",
-    "blog_name": "Discord Engineering",
-    "title": "How to Use the Discord Soundboard & Add More Sounds",
-    "link": "https://discord.com/blog/how-to-use-the-discord-soundboard-add-more-sounds",
-    "summary": "Discord’s Soundboard lets you instantly react to the call with quick custom soundbites. Where do you use it? How do you add more sounds, and how long can they be? Listen closely as we lay it all down!",
-    "published_iso": "2025-05-29T00:00:00+00:00",
-    "published_display": "2025-05-29",
     "feed_url": "https://discord.com/blog/rss.xml"
   },
   {

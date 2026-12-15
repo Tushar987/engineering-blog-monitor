@@ -118,6 +118,7 @@
     "d4d29b07b87e5cdd51a7c5bca643edfbbf406283"
   ],
   "https://blog.bytebytego.com/feed": [
+    "https://blog.bytebytego.com/p/how-openai-built-chatgpts-ad-stack",
     "https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an",
     "https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every",
     "https://blog.bytebytego.com/p/domain-driven-design-ddd-demystified-182",
@@ -266,6 +267,8 @@
     "https://blog.bytebytego.com/p/how-doordash-built-a-testing-system"
   ],
   "https://blog.cloudflare.com/rss/": [
+    "01M9KZC2XCV7V0ACEXN93AHMQF",
+    "01M9KRMJE5AXC1NN572CAWY64K",
     "01M9GSE1413AYYV812NYZTW6EC",
     "01M9EA2X45CQ4D8QQMSFJHDW67",
     "01M9G236PV6Z0GYDH07XCK7K84",
@@ -463,23 +466,23 @@
     "77AgsHNNnpUDvP0Z6gqgp6",
     "6ecffq4Al52D0ka1U4p2OR",
     "5X4Vz9KDcjIBXgHIFSuJFZ",
-    "2EKaG8rvH4FLnpEQVgvJ4I",
-    "5Ad3Svz0xFxJQNx6eQZjJP",
-    "1kBoofDb8dfLiYnekjlUaX"
+    "2EKaG8rvH4FLnpEQVgvJ4I"
   ],
   "https://developers.googleblog.com/feeds/posts/default?alt=rss": [
+    "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
+    "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
     "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
-    "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
     "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
-    "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
+    "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
     "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
-    "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
     "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
+    "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+    "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
     "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
-    "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
     "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
-    "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/",
+    "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
     "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/",
+    "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/",
     "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
     "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
     "https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/",
@@ -598,6 +601,7 @@
     "https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/"
   ],
   "https://discord.com/blog/rss.xml": [
+    "https://discord.com/blog/discord-patch-notes-december-14-2026",
     "https://discord.com/blog/checkpoint-2026-discover-your-stats-cook-up-a-unique-character",
     "https://discord.com/blog/black-friday-2026",
     "https://discord.com/blog/introducing-auto-clips",
@@ -729,6 +733,8 @@
     "https://discord.com/blog/modern-image-formats-at-discord-supporting-webp-and-avif"
   ],
   "https://engineering.fb.com/feed/": [
+    "https://engineering.fb.com/?p=25265",
+    "https://engineering.fb.com/?p=25277",
     "https://engineering.fb.com/?p=25225",
     "https://engineering.fb.com/?p=25239",
     "https://engineering.fb.com/?p=25214",
@@ -1165,6 +1171,7 @@
     "https://slack.engineering/?p=17474"
   ],
   "https://stripe.com/blog/feed.rss": [
+    "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse",
     "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
     "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
     "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",

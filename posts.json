@@ -1,5 +1,45 @@
 [
   {
+    "id": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+    "blog_name": "ByteByteGo",
+    "title": "How Uber Evaluates A Million Agentic Skill Calls Every Month",
+    "link": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+    "summary": "In this article, we&#8217;ll look at how Uber improved AI agent skills.",
+    "published_iso": "2026-12-16T16:30:39+00:00",
+    "published_display": "2026-12-16",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
+    "id": "01M9XX5NJ8NNKGBV1F4T5F9V3H",
+    "blog_name": "Cloudflare Blog",
+    "title": "A year in milliseconds: 2026 Radar Year in Review",
+    "link": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+    "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+    "published_iso": "2026-12-16T14:01:07+00:00",
+    "published_display": "2026-12-16",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
+    "id": "01M9Y4A7T21ECY8XCR6D5JX4TQ",
+    "blog_name": "Cloudflare Blog",
+    "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+    "link": "https://blog.cloudflare.com/oidc-workers-bindings/",
+    "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+    "published_iso": "2026-12-16T14:00:00+00:00",
+    "published_display": "2026-12-16",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
+    "id": "01M9XTXXDZWVABSFD09CHG3BWB",
+    "blog_name": "Cloudflare Blog",
+    "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+    "link": "https://blog.cloudflare.com/crawler-waste-freshness/",
+    "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
+    "published_iso": "2026-12-16T14:00:00+00:00",
+    "published_display": "2026-12-16",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
     "id": "https://medium.com/p/c8f6e4c505e7",
     "blog_name": "Netflix Tech Blog",
     "title": "Isolating, observing and controlling AI agents",
@@ -730,32 +770,12 @@
     "feed_url": "https://discord.com/blog/rss.xml"
   },
   {
-    "id": "https://blog.bytebytego.com/p/ep234-docker-vs-kubernetes",
-    "blog_name": "ByteByteGo",
-    "title": "EP234: Docker vs Kubernetes",
-    "link": "https://blog.bytebytego.com/p/ep234-docker-vs-kubernetes",
-    "summary": "Which one should we use?",
-    "published_iso": "2026-11-21T16:31:20+00:00",
-    "published_display": "2026-11-21",
-    "feed_url": "https://blog.bytebytego.com/feed"
-  },
-  {
     "id": "01M7X91JJQ5CWGQ65DZBAHW4Q9",
     "blog_name": "Cloudflare Blog",
     "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
     "link": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
     "summary": "ruby2shell lets attackers corrupt memory in default Rails and Sinatra apps without logging in. Cloudflare WAF blocks it for every customer, including Free plans. Upgrade Ruby now, and use the WAF to cover the gap.",
     "published_iso": "2026-11-20T20:24:38+00:00",
-    "published_display": "2026-11-20",
-    "feed_url": "https://blog.cloudflare.com/rss/"
-  },
-  {
-    "id": "01M7X76K1JK00SF9K4YN83WANQ",
-    "blog_name": "Cloudflare Blog",
-    "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
-    "link": "https://blog.cloudflare.com/phpaftershell-waf-protection/",
-    "summary": "phpAfterShell is a critical flaw in PHP's default session handler that can lead to code execution. Cloudflare WAF blocks it for all customers, including Free plans, and adds new rules for other PHP flaws fixed in the same release.",
-    "published_iso": "2026-11-20T20:00:45+00:00",
     "published_display": "2026-11-20",
     "feed_url": "https://blog.cloudflare.com/rss/"
   },
@@ -780,16 +800,6 @@
     "feed_url": "https://martinfowler.com/feed.atom"
   },
   {
-    "id": "01M7V6MST3Z48AB8DBH1WGS8EX",
-    "blog_name": "Cloudflare Blog",
-    "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
-    "link": "https://blog.cloudflare.com/nginx2root/",
-    "summary": "Five memory corruption bugs in nginx, called nginx2root, can let an unauthenticated attacker run code on a server. Here’s how they work, and why origins behind Cloudflare's proxy are shielded from the most serious of these bugs.",
-    "published_iso": "2026-11-20T01:58:29+00:00",
-    "published_display": "2026-11-20",
-    "feed_url": "https://blog.cloudflare.com/rss/"
-  },
-  {
     "id": "608b9718cd78d7bad53e16258b6eececc17f4117",
     "blog_name": "AWS Architecture Blog",
     "title": "AI coding agents on Amazon EC2 Mac: How Cognition scales Devin for macOS",
@@ -808,16 +818,6 @@
     "published_iso": "2026-11-19T23:07:30+00:00",
     "published_display": "2026-11-19",
     "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
-  },
-  {
-    "id": "01M7R5N9JG35DGY66ZG3E9RXSW",
-    "blog_name": "Cloudflare Blog",
-    "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
-    "link": "https://blog.cloudflare.com/internet-traffic-2026-us-election/",
-    "summary": "On November 3, 2026 U.S. voters headed to the polls. Here’s what Cloudflare data across more than 1,400 protected sites tells us about Election Day Internet traffic and cyberattacks.",
-    "published_iso": "2026-11-19T14:00:00+00:00",
-    "published_display": "2026-11-19",
-    "feed_url": "https://blog.cloudflare.com/rss/"
   },
   {
     "id": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",

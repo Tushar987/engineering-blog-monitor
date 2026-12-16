@@ -118,6 +118,7 @@
     "d4d29b07b87e5cdd51a7c5bca643edfbbf406283"
   ],
   "https://blog.bytebytego.com/feed": [
+    "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
     "https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform",
     "https://blog.bytebytego.com/p/how-openai-built-chatgpts-ad-stack",
     "https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an",
@@ -268,6 +269,9 @@
     "https://blog.bytebytego.com/p/how-doordash-built-a-testing-system"
   ],
   "https://blog.cloudflare.com/rss/": [
+    "01M9XX5NJ8NNKGBV1F4T5F9V3H",
+    "01M9Y4A7T21ECY8XCR6D5JX4TQ",
+    "01M9XTXXDZWVABSFD09CHG3BWB",
     "01M9KZC2XCV7V0ACEXN93AHMQF",
     "01M9KRMJE5AXC1NN572CAWY64K",
     "01M9GSE1413AYYV812NYZTW6EC",
@@ -464,22 +468,21 @@
     "6dNg0U03j4cnbacP8txDok",
     "3qEwyKxigFNDK4JTlPfl8A",
     "6BmERiKIIt4pIJoFmNy7Jn",
-    "77AgsHNNnpUDvP0Z6gqgp6",
-    "6ecffq4Al52D0ka1U4p2OR",
-    "5X4Vz9KDcjIBXgHIFSuJFZ",
-    "2EKaG8rvH4FLnpEQVgvJ4I"
+    "77AgsHNNnpUDvP0Z6gqgp6"
   ],
   "https://developers.googleblog.com/feeds/posts/default?alt=rss": [
+    "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+    "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
     "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
     "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
     "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
     "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
     "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
     "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
-    "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
-    "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
-    "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
     "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+    "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+    "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
+    "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
     "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
     "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
     "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",

@@ -118,6 +118,7 @@
     "d4d29b07b87e5cdd51a7c5bca643edfbbf406283"
   ],
   "https://blog.bytebytego.com/feed": [
+    "https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform",
     "https://blog.bytebytego.com/p/how-openai-built-chatgpts-ad-stack",
     "https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an",
     "https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every",
@@ -469,15 +470,16 @@
     "2EKaG8rvH4FLnpEQVgvJ4I"
   ],
   "https://developers.googleblog.com/feeds/posts/default?alt=rss": [
-    "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
+    "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
     "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+    "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
     "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
-    "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
     "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
-    "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+    "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
     "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
     "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
     "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
+    "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
     "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
     "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
     "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
@@ -807,6 +809,7 @@
     "65bceaca3953980001659b4b"
   ],
   "https://martinfowler.com/feed.atom": [
+    "https://martinfowler.com/fragments/2026-12-15.html",
     "https://martinfowler.com/fragments/2026-12-05.html",
     "https://martinfowler.com/fragments/2026-11-20.html",
     "tag:martinfowler.com,2026-11-18:Data-Contracts",
@@ -834,9 +837,9 @@
     "https://martinfowler.com/fragments/2026-09-16.html",
     "tag:martinfowler.com,2026-09-15:Nail-the-Narrative",
     "tag:martinfowler.com,2026-09-09:Social-Media-Engagement--summer-2026",
-    "https://martinfowler.com/fragments/2026-09-08.html",
     "tag:martinfowler.com,2026-09-08:Do-you-even-need-a-presentation-",
     "https://martinfowler.com/bliki/ParacelsusMaxim.html",
+    "https://martinfowler.com/fragments/2026-09-08.html",
     "tag:martinfowler.com,2026-09-02:An-Accidental-Blackboard",
     "https://martinfowler.com/rachels-ramblings/code-review.html",
     "https://martinfowler.com/fragments/2026-09-01.html",
@@ -915,6 +918,8 @@
     "https://medium.com/p/c714d6910b45"
   ],
   "https://netflixtechblog.com/feed": [
+    "https://medium.com/p/c8f6e4c505e7",
+    "https://medium.com/p/09a835d6335a",
     "https://medium.com/p/28ba6b9b08f1",
     "https://medium.com/p/b5f3e838b56d",
     "https://medium.com/p/a13b8b1ae8da",
@@ -1171,9 +1176,10 @@
     "https://slack.engineering/?p=17474"
   ],
   "https://stripe.com/blog/feed.rss": [
+    "https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027",
     "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse",
-    "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
     "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
+    "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
     "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",
     "https://stripe.com/blog/pqc",
     "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",

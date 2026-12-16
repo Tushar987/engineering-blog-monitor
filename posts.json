@@ -1,5 +1,55 @@
 [
   {
+    "id": "https://medium.com/p/c8f6e4c505e7",
+    "blog_name": "Netflix Tech Blog",
+    "title": "Isolating, observing and controlling AI agents",
+    "link": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+    "summary": "How Netflix sandboxed agents without slowing developers down Alex Burnos , Ian Haken , Josh Leder , Justice Cassel , Scott Behrens At Netflix we embrace AI agents for tasks ranging from internal productivity to member-facing workflows. Our infrastructure trusts developers. When agents act on a developer’s behalf, they inherit that trust without the judgment the developer would bring. To make the problem more interesting, we let developers choose agentic harnesses and models based on their needs,",
+    "published_iso": "2026-12-15T18:05:53+00:00",
+    "published_display": "2026-12-15",
+    "feed_url": "https://netflixtechblog.com/feed"
+  },
+  {
+    "id": "https://medium.com/p/09a835d6335a",
+    "blog_name": "Netflix Tech Blog",
+    "title": "How Netflix Sees Inside GenAI Requests",
+    "link": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
+    "summary": "By Dharamendra Kumar , Luis Pollo and David Leen . Introduction At Netflix, understanding a GenAI interaction requires more than its latency or status code. Engineers need to inspect what an application sent to a model or tool and what came back. Our centralized gateways provide a common place to observe those exchanges, but turning them into analytical records introduces work that competes with serving requests. Figure 1. Centralized GenAI gateways connect Netflix applications and AI agents to ",
+    "published_iso": "2026-12-15T18:05:43+00:00",
+    "published_display": "2026-12-15",
+    "feed_url": "https://netflixtechblog.com/feed"
+  },
+  {
+    "id": "https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform",
+    "blog_name": "ByteByteGo",
+    "title": "Inside Microsoft’s AI Agent Platform",
+    "link": "https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform",
+    "summary": "Stop attackers from exploiting your AI apps (Sponsored)",
+    "published_iso": "2026-12-15T16:30:50+00:00",
+    "published_display": "2026-12-15",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
+    "id": "https://martinfowler.com/fragments/2026-12-15.html",
+    "blog_name": "Martin Fowler",
+    "title": "Fragments: December 15",
+    "link": "https://martinfowler.com/fragments/2026-12-15.html",
+    "summary": "Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard enough Indian perspectives on the rise of agentic engineering . India is a major center of enterprise software development, so their perspective is important. As usual, I could only attend a few of the open-space sessions, but here are some of my notes on what we discussed. The session was held u",
+    "published_iso": "2026-12-15T14:29:00+00:00",
+    "published_display": "2026-12-15",
+    "feed_url": "https://martinfowler.com/feed.atom"
+  },
+  {
+    "id": "https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027",
+    "blog_name": "Stripe Engineering",
+    "title": "Giving Tuesday 2026 on Stripe, and four new ways nonprofits can build for 2027",
+    "link": "https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027",
+    "summary": "More than 3.5 million donors gave to 157,000 organizations on Stripe this Giving Tuesday. We’ve also added new features to help nonprofits accept agentic donations, distribute money globally, and expand their impact.",
+    "published_iso": "2026-12-15T00:00:00+00:00",
+    "published_display": "2026-12-15",
+    "feed_url": "https://stripe.com/blog/feed.rss"
+  },
+  {
     "id": "01M9KZC2XCV7V0ACEXN93AHMQF",
     "blog_name": "Cloudflare Blog",
     "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
@@ -174,20 +224,10 @@
     "blog_name": "Cloudflare Blog",
     "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
     "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-    "summary": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet. We are making this announcement now to try to raise awareness of the issue and minimize disruption.",
+    "summary": "On January 9, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet. We are making this announcement now to try to raise awareness of the issue and minimize disruption.",
     "published_iso": "2026-12-10T10:00:00+00:00",
     "published_display": "2026-12-10",
     "feed_url": "https://blog.cloudflare.com/rss/"
-  },
-  {
-    "id": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
-    "blog_name": "Stripe Engineering",
-    "title": "Launch and grow your business faster with Stripe in Claude Duet",
-    "link": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
-    "summary": "Today, we’re expanding what you can delegate to Claude Duet with Stripe so you can build, launch, and run your business faster. Describe what you want to achieve, like building an app, setting up your business’s tax ID, or managing your business finances. Then, let Claude Duet plan and carry out that work for you.",
-    "published_iso": "2026-12-10T00:00:00+00:00",
-    "published_display": "2026-12-10",
-    "feed_url": "https://stripe.com/blog/feed.rss"
   },
   {
     "id": "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
@@ -195,6 +235,16 @@
     "title": "Inside the 100 fastest-growing AI companies on Stripe: Insights from our data",
     "link": "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
     "summary": "To see which products and business models are outpacing the market, we ranked AI companies on Stripe using a composite score that combines year-over-year payment volume growth, recent payment volume growth, and total payment volume. Here’s what sets the fastest-growing AI companies apart.",
+    "published_iso": "2026-12-10T00:00:00+00:00",
+    "published_display": "2026-12-10",
+    "feed_url": "https://stripe.com/blog/feed.rss"
+  },
+  {
+    "id": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
+    "blog_name": "Stripe Engineering",
+    "title": "Launch and grow your business faster with Stripe in Claude Duet",
+    "link": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
+    "summary": "Today, we’re expanding what you can delegate to Claude Duet with Stripe so you can build, launch, and run your business faster. Describe what you want to achieve, like building an app, setting up your business’s tax ID, or managing your business finances. Then, let Claude Duet plan and carry out that work for you.",
     "published_iso": "2026-12-10T00:00:00+00:00",
     "published_display": "2026-12-10",
     "feed_url": "https://stripe.com/blog/feed.rss"
@@ -390,6 +440,16 @@
     "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
   },
   {
+    "id": "https://martinfowler.com/fragments/2026-12-05.html",
+    "blog_name": "Martin Fowler",
+    "title": "Fragments: December  5",
+    "link": "https://martinfowler.com/fragments/2026-12-05.html",
+    "summary": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently expressed in this post from Henry Farrell Huang’s reinstatement marks the merging of the Trump administration’s lawlessness with Silicon Valley’s detestation for accountability, in a moment where there is massi",
+    "published_iso": "2026-12-06T01:10:00+00:00",
+    "published_display": "2026-12-06",
+    "feed_url": "https://martinfowler.com/feed.atom"
+  },
+  {
     "id": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
     "blog_name": "ByteByteGo",
     "title": "EP235: Classic RAG, GraphRAG & Agentic RAG",
@@ -398,16 +458,6 @@
     "published_iso": "2026-12-05T16:30:58+00:00",
     "published_display": "2026-12-05",
     "feed_url": "https://blog.bytebytego.com/feed"
-  },
-  {
-    "id": "https://martinfowler.com/fragments/2026-12-05.html",
-    "blog_name": "Martin Fowler",
-    "title": "Fragments: December  5",
-    "link": "https://martinfowler.com/fragments/2026-12-05.html",
-    "summary": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently expressed in this post from Henry Farrell Huang’s reinstatement marks the merging of the Trump administration’s lawlessness with Silicon Valley’s detestation for accountability, in a moment where there is massi",
-    "published_iso": "2026-12-05T14:40:00+00:00",
-    "published_display": "2026-12-05",
-    "feed_url": "https://martinfowler.com/feed.atom"
   },
   {
     "id": "https://engineering.fb.com/?p=25176",
@@ -758,16 +808,6 @@
     "published_iso": "2026-11-19T23:07:30+00:00",
     "published_display": "2026-11-19",
     "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
-  },
-  {
-    "id": "https://blog.bytebytego.com/p/the-invisible-systems-what-happens",
-    "blog_name": "ByteByteGo",
-    "title": "The Invisible Systems: What Happens Between Services",
-    "link": "https://blog.bytebytego.com/p/the-invisible-systems-what-happens",
-    "summary": "When you draw a system architecture diagram, services are often shown as boxes, and arrows between them show the communication pathways.",
-    "published_iso": "2026-11-19T16:30:47+00:00",
-    "published_display": "2026-11-19",
-    "feed_url": "https://blog.bytebytego.com/feed"
   },
   {
     "id": "01M7R5N9JG35DGY66ZG3E9RXSW",
@@ -1180,16 +1220,6 @@
     "feed_url": "https://discord.com/blog/rss.xml"
   },
   {
-    "id": "https://stripe.com/blog/stripe-on-stripe-what-we-learned-moving-1b-in-vendor-payments-to-global-payouts",
-    "blog_name": "Stripe Engineering",
-    "title": "Stripe on Stripe: What we learned moving $1B in vendor payments to Global Payouts",
-    "link": "https://stripe.com/blog/stripe-on-stripe-what-we-learned-moving-1b-in-vendor-payments-to-global-payouts",
-    "summary": "In early 2026, we began moving our vendor payments to Global Payouts, Stripe’s product for paying recipients in 160+ countries. New-market setup fell from six weeks to one, with a 99.9% payout success rate. Here’s what we learned.",
-    "published_iso": "2026-10-30T00:00:00+00:00",
-    "published_display": "2026-10-30",
-    "feed_url": "https://stripe.com/blog/feed.rss"
-  },
-  {
     "id": "https://martinfowler.com/bliki/LLM-Voice.html",
     "blog_name": "Martin Fowler",
     "title": "Bliki: LLM Voice",
@@ -1260,16 +1290,6 @@
     "feed_url": "https://netflixtechblog.com/feed"
   },
   {
-    "id": "https://medium.com/p/6d8b1909d163",
-    "blog_name": "Netflix Tech Blog",
-    "title": "Single-tenant Titus: VM-level isolation on a multi-tenant container platform",
-    "link": "https://netflixtechblog.com/single-tenant-titus-vm-level-isolation-on-a-multi-tenant-container-platform-6d8b1909d163?source=rss----2615bd06b42e---4",
-    "summary": "Samartha Chandrashekar &amp; Nick Parker You click play on a Friday night, and in the second that follows, dozens of services answer in milliseconds. Most of them run on Titus, our internal container platform. Titus is, in essence, a Kubernetes-based container hosting platform: we keep both the control plane and the data plane (the container hosts that actually run containers) patched and up to date, so application teams get a consistent and reliable container experience. They hand us a containe",
-    "published_iso": "2026-10-22T22:19:12+00:00",
-    "published_display": "2026-10-22",
-    "feed_url": "https://netflixtechblog.com/feed"
-  },
-  {
     "id": "https://shopify.engineering/remote-dev",
     "blog_name": "Shopify Engineering",
     "title": "We gave AI agents a mobile dev environment",
@@ -1295,7 +1315,7 @@
     "title": "Fragments: October 21",
     "link": "https://martinfowler.com/fragments/2026-10-21.html",
     "summary": "Gergely Orosz is frustrated at those that entered his explicitly “No AI” essay competition and used AI. He goes on to say: When I start to suspect some part is AI about someone I don’t know: how can I tell how much of it is? And how much time and effort do I want to invest to figure out? I fear most people do not realize this last part: that when it takes time and effort from others to figure out what % is AI, and what % is YOU, then I will simply assume it’s probably 100% AI and 0% you So when ",
-    "published_iso": "2026-10-21T07:21:00+00:00",
+    "published_iso": "2026-10-21T16:51:00+00:00",
     "published_display": "2026-10-21",
     "feed_url": "https://martinfowler.com/feed.atom"
   },
@@ -1328,16 +1348,6 @@
     "published_iso": "2026-10-19T21:54:14+00:00",
     "published_display": "2026-10-19",
     "feed_url": "https://shopify.engineering/blog.atom"
-  },
-  {
-    "id": "https://medium.com/p/421392cf5adf",
-    "blog_name": "Netflix Tech Blog",
-    "title": "Ontology-Driven Observability: Building an End-to-End Knowledge Graph at Netflix Scale",
-    "link": "https://netflixtechblog.com/ontology-driven-observability-building-an-end-to-end-knowledge-graph-at-netflix-scale-421392cf5adf?source=rss----2615bd06b42e---4",
-    "summary": "Prasanna Vijayanathan , Renzo Sanchez-Silva When Jake Paul and Mike Tyson stepped into the ring in November 2024, we delivered the fight to roughly 65 million concurrent streams. On an ordinary day our infrastructure takes in more than 2 billion requests and handles upwards of 38 million real-time logging events every second. At that scale, the whole picture doesn’t fit into a single engineering team’s head or onto a single dashboard. With more Live content, Podcasts and real-time streams, our n",
-    "published_iso": "2026-10-16T16:01:02+00:00",
-    "published_display": "2026-10-16",
-    "feed_url": "https://netflixtechblog.com/feed"
   },
   {
     "id": "tag:martinfowler.com,2026-10-15:When-Software-Meets-Hardware",
@@ -1617,16 +1627,6 @@
     "summary": "A quick survey of recent engagement of my posts on social media, indicating which service has by far the most engagement, and which service has seen a precipitous decline since early 2025. more…",
     "published_iso": "2026-09-09T16:21:00+00:00",
     "published_display": "2026-09-09",
-    "feed_url": "https://martinfowler.com/feed.atom"
-  },
-  {
-    "id": "https://martinfowler.com/fragments/2026-09-08.html",
-    "blog_name": "Martin Fowler",
-    "title": "Fragments: September  8",
-    "link": "https://martinfowler.com/fragments/2026-09-08.html",
-    "summary": "Christian Catalini says we’re in a situation where we are vastly reducing the cost of generating things, but not the cost of verifying them: . This explains why the first major AI products appeared in chat, image generation, and code assistance. Not because these were the hardest human problems, but because their outputs were relatively easy to inspect. A user can judge the tone of a message, look at an image, or run a test on a piece of code. […] The old automation boundary was routine versus n",
-    "published_iso": "2026-09-08T15:22:00+00:00",
-    "published_display": "2026-09-08",
     "feed_url": "https://martinfowler.com/feed.atom"
   },
   {

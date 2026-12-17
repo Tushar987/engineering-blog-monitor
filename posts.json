@@ -1,5 +1,35 @@
 [
   {
+    "id": "https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution",
+    "blog_name": "ByteByteGo",
+    "title": "FanOut and FanIn: Two Shapes of Distribution",
+    "link": "https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution",
+    "summary": "In this article, we&#8217;re going to look at these patterns in more detail.",
+    "published_iso": "2026-12-17T16:30:41+00:00",
+    "published_display": "2026-12-17",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
+    "id": "tag:martinfowler.com,2026-12-17:Owning-the-story-and-outsourcing-visuals-to-AI",
+    "blog_name": "Martin Fowler",
+    "title": "Owning the story and outsourcing visuals to AI",
+    "link": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+    "summary": "AI can generate your slides and videos, but it does best after you've nailed your narrative. Writing your narrative as a speech or script gives AI a tight specification to design against &#x2014; the same way a voiceover or piece-to-camera constrains AI-generated motion graphics. One-shotting the whole process without that discipline produces generic, wordy slides and plausible-sounding slop. Sumeet Gayathri Moghe urges us to own the narrative, and let AI handle the visuals. more…",
+    "published_iso": "2026-12-17T14:36:00+00:00",
+    "published_display": "2026-12-17",
+    "feed_url": "https://martinfowler.com/feed.atom"
+  },
+  {
+    "id": "https://engineering.fb.com/?p=25315",
+    "blog_name": "Meta Engineering",
+    "title": "A Framework for Anonymizing Unstructured Data",
+    "link": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+    "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder or through internal attempts to reverse the process, is very low. This blog post [...] Read More... The post A Framework for Anonymizing Unstructured Data appeared first on Engineering at Meta .",
+    "published_iso": "2026-12-17T00:30:37+00:00",
+    "published_display": "2026-12-17",
+    "feed_url": "https://engineering.fb.com/feed/"
+  },
+  {
     "id": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
     "blog_name": "ByteByteGo",
     "title": "How Uber Evaluates A Million Agentic Skill Calls Every Month",
@@ -730,16 +760,6 @@
     "feed_url": "https://discord.com/blog/rss.xml"
   },
   {
-    "id": "https://blog.bytebytego.com/p/doordash-dispatch-building-a-lightning",
-    "blog_name": "ByteByteGo",
-    "title": "DoorDash Dispatch: Building a Lightning-Fast Delivery System",
-    "link": "https://blog.bytebytego.com/p/doordash-dispatch-building-a-lightning",
-    "summary": "In this article, we&#8217;ll look at how DoorDash Dispatch built a lightning-fast delivery system.",
-    "published_iso": "2026-11-23T16:31:03+00:00",
-    "published_display": "2026-11-23",
-    "feed_url": "https://blog.bytebytego.com/feed"
-  },
-  {
     "id": "01M7XNSFEMYQNMHGRYWVF2TQ82",
     "blog_name": "Cloudflare Blog",
     "title": "Probing DNS at Cloudflare",
@@ -878,16 +898,6 @@
     "published_iso": "2026-11-18T18:35:14+00:00",
     "published_display": "2026-11-18",
     "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
-  },
-  {
-    "id": "https://engineering.fb.com/?p=25068",
-    "blog_name": "Meta Engineering",
-    "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
-    "link": "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/",
-    "summary": "Our previous post in this series introduced the Ranking Engineer Agent (REA), an autonomous system that generates hypotheses, designs experiments, and proves new machine learning (ML) techniques on ads ranking models. Now, we’re sharing how we propagate ranking model improvements like architectural advancements and training optimizations efficiently across a large and diverse fleet of ads [...] Read More... The post How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models appear",
-    "published_iso": "2026-11-18T17:00:00+00:00",
-    "published_display": "2026-11-18",
-    "feed_url": "https://engineering.fb.com/feed/"
   },
   {
     "id": "tag:martinfowler.com,2026-11-18:Data-Contracts",
@@ -1648,16 +1658,6 @@
     "published_iso": "2026-09-08T00:00:00+00:00",
     "published_display": "2026-09-08",
     "feed_url": "https://discord.com/blog/rss.xml"
-  },
-  {
-    "id": "https://martinfowler.com/bliki/ParacelsusMaxim.html",
-    "blog_name": "Martin Fowler",
-    "title": "Bliki: Paracelsus Maxim",
-    "link": "https://martinfowler.com/bliki/ParacelsusMaxim.html",
-    "summary": "The difference between a medicine and a poison is dosage. Often we talk about certain habits, in programming or life, are good or bad. But few things are simple binaries. Some vary with context: reading a book is a good thing sitting in my garden, but not while driving my car. But another variable is dosage: a little pain-killer salves my headache, but too much will kill me. The importance of dosage was noticed by a 16th century Swiss physician called Paracelsus. His quote was originally in Germ",
-    "published_iso": "2026-09-02T22:03:00+00:00",
-    "published_display": "2026-09-02",
-    "feed_url": "https://martinfowler.com/feed.atom"
   },
   {
     "id": "https://shopify.engineering/river-vulnerability-remediation",

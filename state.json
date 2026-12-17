@@ -118,6 +118,7 @@
     "d4d29b07b87e5cdd51a7c5bca643edfbbf406283"
   ],
   "https://blog.bytebytego.com/feed": [
+    "https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution",
     "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
     "https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform",
     "https://blog.bytebytego.com/p/how-openai-built-chatgpts-ad-stack",
@@ -471,17 +472,19 @@
     "77AgsHNNnpUDvP0Z6gqgp6"
   ],
   "https://developers.googleblog.com/feeds/posts/default?alt=rss": [
+    "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+    "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
     "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
     "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
     "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
     "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
     "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
     "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
-    "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
     "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+    "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
     "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
-    "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
     "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
+    "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
     "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
     "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
     "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
@@ -738,6 +741,7 @@
     "https://discord.com/blog/modern-image-formats-at-discord-supporting-webp-and-avif"
   ],
   "https://engineering.fb.com/feed/": [
+    "https://engineering.fb.com/?p=25315",
     "https://engineering.fb.com/?p=25265",
     "https://engineering.fb.com/?p=25277",
     "https://engineering.fb.com/?p=25225",
@@ -812,6 +816,7 @@
     "65bceaca3953980001659b4b"
   ],
   "https://martinfowler.com/feed.atom": [
+    "tag:martinfowler.com,2026-12-17:Owning-the-story-and-outsourcing-visuals-to-AI",
     "https://martinfowler.com/fragments/2026-12-15.html",
     "https://martinfowler.com/fragments/2026-12-05.html",
     "https://martinfowler.com/fragments/2026-11-20.html",

@@ -1,5 +1,25 @@
 [
   {
+    "id": "01MA505FZ1S49TWEDH20JJ4TQK",
+    "blog_name": "Cloudflare Blog",
+    "title": "Observing BGP during an RPKI outage",
+    "link": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+    "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+    "published_iso": "2026-12-18T16:45:08+00:00",
+    "published_display": "2026-12-18",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
+    "id": "55bf2044edd4890ffb2a9a14c9d418b8c4c17b44",
+    "blog_name": "AWS Architecture Blog",
+    "title": "How we built a composable clinical data layer at Merck & Co., Inc.",
+    "link": "https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/",
+    "summary": "Merck and AWS Professional Services built the Clinical Data Layer, a serverless platform that separates reusable clinical data-processing capabilities from the workflows that use them. This post walks through the architecture and shows how specification-driven composition generates standardized submission datasets inside database lock.",
+    "published_iso": "2026-12-17T18:37:53+00:00",
+    "published_display": "2026-12-17",
+    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
+  },
+  {
     "id": "https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution",
     "blog_name": "ByteByteGo",
     "title": "FanOut and FanIn: Two Shapes of Distribution",
@@ -28,6 +48,26 @@
     "published_iso": "2026-12-17T00:30:37+00:00",
     "published_display": "2026-12-17",
     "feed_url": "https://engineering.fb.com/feed/"
+  },
+  {
+    "id": "https://stripe.com/blog/atlas-10-year-census",
+    "blog_name": "Stripe Engineering",
+    "title": "The 10-year Stripe Atlas census: How AI is reshaping startups",
+    "link": "https://stripe.com/blog/atlas-10-year-census",
+    "summary": "We asked more than 1,000 Stripe Atlas founders who started companies over the past decade how AI has affected their decisions across hiring, fundraising, and spending. The data shows how much the work of starting and running a company has changed.",
+    "published_iso": "2026-12-17T00:00:00+00:00",
+    "published_display": "2026-12-17",
+    "feed_url": "https://stripe.com/blog/feed.rss"
+  },
+  {
+    "id": "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
+    "blog_name": "Discord Engineering",
+    "title": "Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong",
+    "link": "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
+    "summary": "Not all traffic is equal. Here's how Discord tags every request with a tier and uses tier-aware circuit breakers to shed typing events before chat ever feels it.",
+    "published_iso": "2026-12-17T00:00:00+00:00",
+    "published_display": "2026-12-17",
+    "feed_url": "https://discord.com/blog/rss.xml"
   },
   {
     "id": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
@@ -790,16 +830,6 @@
     "feed_url": "https://discord.com/blog/rss.xml"
   },
   {
-    "id": "01M7X91JJQ5CWGQ65DZBAHW4Q9",
-    "blog_name": "Cloudflare Blog",
-    "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
-    "link": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
-    "summary": "ruby2shell lets attackers corrupt memory in default Rails and Sinatra apps without logging in. Cloudflare WAF blocks it for every customer, including Free plans. Upgrade Ruby now, and use the WAF to cover the gap.",
-    "published_iso": "2026-11-20T20:24:38+00:00",
-    "published_display": "2026-11-20",
-    "feed_url": "https://blog.cloudflare.com/rss/"
-  },
-  {
     "id": "5b03aa6a8c737324eeee9c9c1c0fa27b1753a9d9",
     "blog_name": "AWS Architecture Blog",
     "title": "How Bee implemented Zero Operator Access for personal AI on AWS",
@@ -1130,16 +1160,6 @@
     "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
   },
   {
-    "id": "9dddc34ae33c0911687c69b7212f5eb67610c51d",
-    "blog_name": "AWS Architecture Blog",
-    "title": "How DeepL keeps closest-exit routing during maintenance with AWS Cloud WAN",
-    "link": "https://aws.amazon.com/blogs/architecture/how-deepl-keeps-closest-exit-routing-during-maintenance-with-aws-cloud-wan/",
-    "summary": "DeepL runs a multi-Region hybrid network across multiple AWS Regions and AWS Direct Connect locations. See how DeepL drains a single Direct Connect link for planned maintenance without packet loss or cross-Region rerouting, using AWS Cloud WAN and an on-premises AS_PATH prepend so every other Region keeps its closest-exit routing.",
-    "published_iso": "2026-11-09T20:15:09+00:00",
-    "published_display": "2026-11-09",
-    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
-  },
-  {
     "id": "https://medium.com/p/d7d85859d808",
     "blog_name": "Netflix Tech Blog",
     "title": "Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System",
@@ -1188,16 +1208,6 @@
     "published_iso": "2026-11-05T14:11:00+00:00",
     "published_display": "2026-11-05",
     "feed_url": "https://martinfowler.com/feed.atom"
-  },
-  {
-    "id": "https://stripe.com/blog/analyze-your-stripe-data-directly-with-your-agent",
-    "blog_name": "Stripe Engineering",
-    "title": "Analyze your Stripe data directly with your agent",
-    "link": "https://stripe.com/blog/analyze-your-stripe-data-directly-with-your-agent",
-    "summary": "You can now use natural language to create an investor slide deck highlighting where your business outperformed in the previous quarter, or build a custom dashboard to understand why your Stripe revenue changed.",
-    "published_iso": "2026-11-05T00:00:00+00:00",
-    "published_display": "2026-11-05",
-    "feed_url": "https://stripe.com/blog/feed.rss"
   },
   {
     "id": "https://discord.com/blog/nitros-biggest-year-yet-a-look-back-at-2026",
@@ -2907,16 +2917,6 @@
     "summary": "Dig into the latest news about the Discord Social SDK! Learn how Facepunch Studios implemented the SDK directly in their game Rust to enhance their player’s social experience, and how you can do the same.",
     "published_iso": "2025-06-05T00:00:00+00:00",
     "published_display": "2025-06-05",
-    "feed_url": "https://discord.com/blog/rss.xml"
-  },
-  {
-    "id": "https://discord.com/blog/discord-patch-notes-june-3-2025",
-    "blog_name": "Discord Engineering",
-    "title": "Discord Patch Notes: June 3, 2025",
-    "link": "https://discord.com/blog/discord-patch-notes-june-3-2025",
-    "summary": "Check out the finer details of the more technical fixes implemented into Discord recently.",
-    "published_iso": "2025-06-03T00:00:00+00:00",
-    "published_display": "2025-06-03",
     "feed_url": "https://discord.com/blog/rss.xml"
   },
   {

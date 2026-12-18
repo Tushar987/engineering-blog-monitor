@@ -1,5 +1,6 @@
 {
   "https://aws.amazon.com/blogs/architecture/feed/": [
+    "55bf2044edd4890ffb2a9a14c9d418b8c4c17b44",
     "02c3e9f6ac88f4c2d2d26a6aeee12a934ab3e377",
     "855d3f6fbfebd8066ed6e5b6919e06d9c53adc45",
     "6af2704186ff544bff2bc0c8f8320927c8a98dd6",
@@ -270,6 +271,7 @@
     "https://blog.bytebytego.com/p/how-doordash-built-a-testing-system"
   ],
   "https://blog.cloudflare.com/rss/": [
+    "01MA505FZ1S49TWEDH20JJ4TQK",
     "01M9XX5NJ8NNKGBV1F4T5F9V3H",
     "01M9Y4A7T21ECY8XCR6D5JX4TQ",
     "01M9XTXXDZWVABSFD09CHG3BWB",
@@ -468,17 +470,19 @@
     "FWKHybUFEZFSsFCrbEwAd",
     "6dNg0U03j4cnbacP8txDok",
     "3qEwyKxigFNDK4JTlPfl8A",
-    "6BmERiKIIt4pIJoFmNy7Jn",
-    "77AgsHNNnpUDvP0Z6gqgp6"
+    "6BmERiKIIt4pIJoFmNy7Jn"
   ],
   "https://developers.googleblog.com/feeds/posts/default?alt=rss": [
-    "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+    "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+    "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+    "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
     "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-    "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+    "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
     "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+    "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
     "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
-    "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
     "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
+    "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
     "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
     "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
     "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
@@ -609,6 +613,7 @@
     "https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/"
   ],
   "https://discord.com/blog/rss.xml": [
+    "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
     "https://discord.com/blog/discord-patch-notes-december-14-2026",
     "https://discord.com/blog/checkpoint-2026-discover-your-stats-cook-up-a-unique-character",
     "https://discord.com/blog/black-friday-2026",
@@ -1184,6 +1189,7 @@
     "https://slack.engineering/?p=17474"
   ],
   "https://stripe.com/blog/feed.rss": [
+    "https://stripe.com/blog/atlas-10-year-census",
     "https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027",
     "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse",
     "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",

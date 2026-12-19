@@ -119,6 +119,7 @@
     "d4d29b07b87e5cdd51a7c5bca643edfbbf406283"
   ],
   "https://blog.bytebytego.com/feed": [
+    "https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families",
     "https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution",
     "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
     "https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform",
@@ -473,11 +474,12 @@
     "6BmERiKIIt4pIJoFmNy7Jn"
   ],
   "https://developers.googleblog.com/feeds/posts/default?alt=rss": [
-    "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
     "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+    "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+    "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
     "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
-    "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
     "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+    "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
     "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
     "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
     "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
@@ -931,6 +933,7 @@
     "https://medium.com/p/c714d6910b45"
   ],
   "https://netflixtechblog.com/feed": [
+    "https://medium.com/p/8626c8d802f4",
     "https://medium.com/p/c8f6e4c505e7",
     "https://medium.com/p/09a835d6335a",
     "https://medium.com/p/28ba6b9b08f1",
@@ -1189,11 +1192,12 @@
     "https://slack.engineering/?p=17474"
   ],
   "https://stripe.com/blog/feed.rss": [
+    "https://stripe.com/blog/introducing-stripe-vault",
     "https://stripe.com/blog/atlas-10-year-census",
     "https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027",
     "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse",
-    "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
     "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
+    "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
     "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",
     "https://stripe.com/blog/pqc",
     "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",

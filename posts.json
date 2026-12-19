@@ -1,5 +1,25 @@
 [
   {
+    "id": "https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families",
+    "blog_name": "ByteByteGo",
+    "title": "EP237: Top AI Lab Model Families",
+    "link": "https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families",
+    "summary": "Every top AI lab now offers a family of models, and most of them go beyond text.",
+    "published_iso": "2026-12-19T16:31:17+00:00",
+    "published_display": "2026-12-19",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
+    "id": "https://medium.com/p/8626c8d802f4",
+    "blog_name": "Netflix Tech Blog",
+    "title": "Generative Recommendation at Netflix with Semantic IDs",
+    "link": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+    "summary": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish Rastogi A newly released show arrives with a synopsis, a cast, and plenty of information about its story. What it does not yet have is much viewing history. For a recommender, that makes finding the right audience harder. At Netflix, we are exploring how a large language model (LLM) can reco",
+    "published_iso": "2026-12-19T11:16:31+00:00",
+    "published_display": "2026-12-19",
+    "feed_url": "https://netflixtechblog.com/feed"
+  },
+  {
     "id": "01MA505FZ1S49TWEDH20JJ4TQK",
     "blog_name": "Cloudflare Blog",
     "title": "Observing BGP during an RPKI outage",
@@ -8,6 +28,16 @@
     "published_iso": "2026-12-18T16:45:08+00:00",
     "published_display": "2026-12-18",
     "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
+    "id": "https://stripe.com/blog/introducing-stripe-vault",
+    "blog_name": "Stripe Engineering",
+    "title": "Store and protect payment credentials with Stripe Vault",
+    "link": "https://stripe.com/blog/introducing-stripe-vault",
+    "summary": "Stripe has run a vault for over a decade, helping you reduce the PCI burden by keeping sensitive card credentials in Stripe. Today, we’re introducing Stripe Vault for every transaction, human or agentic, whether you process on Stripe or elsewhere.",
+    "published_iso": "2026-12-18T00:00:00+00:00",
+    "published_display": "2026-12-18",
+    "feed_url": "https://stripe.com/blog/feed.rss"
   },
   {
     "id": "55bf2044edd4890ffb2a9a14c9d418b8c4c17b44",
@@ -340,21 +370,21 @@
     "feed_url": "https://blog.cloudflare.com/rss/"
   },
   {
-    "id": "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
-    "blog_name": "Stripe Engineering",
-    "title": "Inside the 100 fastest-growing AI companies on Stripe: Insights from our data",
-    "link": "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
-    "summary": "To see which products and business models are outpacing the market, we ranked AI companies on Stripe using a composite score that combines year-over-year payment volume growth, recent payment volume growth, and total payment volume. Here’s what sets the fastest-growing AI companies apart.",
-    "published_iso": "2026-12-10T00:00:00+00:00",
-    "published_display": "2026-12-10",
-    "feed_url": "https://stripe.com/blog/feed.rss"
-  },
-  {
     "id": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
     "blog_name": "Stripe Engineering",
     "title": "Launch and grow your business faster with Stripe in Claude Duet",
     "link": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
     "summary": "Today, we’re expanding what you can delegate to Claude Duet with Stripe so you can build, launch, and run your business faster. Describe what you want to achieve, like building an app, setting up your business’s tax ID, or managing your business finances. Then, let Claude Duet plan and carry out that work for you.",
+    "published_iso": "2026-12-10T00:00:00+00:00",
+    "published_display": "2026-12-10",
+    "feed_url": "https://stripe.com/blog/feed.rss"
+  },
+  {
+    "id": "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
+    "blog_name": "Stripe Engineering",
+    "title": "Inside the 100 fastest-growing AI companies on Stripe: Insights from our data",
+    "link": "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data",
+    "summary": "To see which products and business models are outpacing the market, we ranked AI companies on Stripe using a composite score that combines year-over-year payment volume growth, recent payment volume growth, and total payment volume. Here’s what sets the fastest-growing AI companies apart.",
     "published_iso": "2026-12-10T00:00:00+00:00",
     "published_display": "2026-12-10",
     "feed_url": "https://stripe.com/blog/feed.rss"
@@ -770,16 +800,6 @@
     "feed_url": "https://blog.bytebytego.com/feed"
   },
   {
-    "id": "https://blog.bytebytego.com/p/the-life-of-a-database-row-what-really",
-    "blog_name": "ByteByteGo",
-    "title": "The Life of a Database Row: What Really Happens Behind the Scenes",
-    "link": "https://blog.bytebytego.com/p/the-life-of-a-database-row-what-really",
-    "summary": "In this article, we&#8217;ll look at the life of a row in the database with respect to these operations.",
-    "published_iso": "2026-11-26T16:30:34+00:00",
-    "published_display": "2026-11-26",
-    "feed_url": "https://blog.bytebytego.com/feed"
-  },
-  {
     "id": "01M87EHEACB4SNPV680X1CZPQ1",
     "blog_name": "Cloudflare Blog",
     "title": "Introducing Search for Agents",
@@ -868,16 +888,6 @@
     "published_iso": "2026-11-19T23:07:30+00:00",
     "published_display": "2026-11-19",
     "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
-  },
-  {
-    "id": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
-    "blog_name": "Stripe Engineering",
-    "title": "Give your agents controlled access to analyze your data and move funds",
-    "link": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
-    "summary": "Stripe Treasury now lets agents transfer funds, convert currencies, and pay vendors within limits you set. Give agents the access they need to help run your business, with customizable controls and human approvals.",
-    "published_iso": "2026-11-19T00:00:00+00:00",
-    "published_display": "2026-11-19",
-    "feed_url": "https://stripe.com/blog/feed.rss"
   },
   {
     "id": "https://discord.com/blog/discord-update-november-19-2026",
@@ -1297,16 +1307,6 @@
     "summary": "Serdar Cellat , Yuchen Xie , Bernadette Marcu , Blaid Burgess , Cody Jarrett , Carlos Pereira , Qing Shi , Samuel Carvajal , Manuel Pamplona , Dorothy Jung , Feiko Ritsema , Benjamin Klein , Alex Woo , Eugene Lok , Anna Pulido , Rebecka Swe , Sanford Holsapple , Ranjith Kumar Shetty Introduction Clips in the Netflix mobile app. At Netflix, a crucial part of our mission is ensuring our content looks stunning on any device. Vertical formats are increasingly important for Netflix, as we have 1.2B f",
     "published_iso": "2026-10-26T16:01:02+00:00",
     "published_display": "2026-10-26",
-    "feed_url": "https://netflixtechblog.com/feed"
-  },
-  {
-    "id": "https://medium.com/p/9474f2fd4f90",
-    "blog_name": "Netflix Tech Blog",
-    "title": "Beyond API Compatibility: Building a Tool to Measure the Blast Radius of Library Changes",
-    "link": "https://netflixtechblog.com/beyond-api-compatibility-building-a-tool-to-measure-the-blast-radius-of-library-changes-9474f2fd4f90?source=rss----2615bd06b42e---4",
-    "summary": "By Roberto Perez Alcolea , Java Platform Team Quasar connects a proposed API change with observed references in consumer repositories, giving the producer evidence for a release decision At Netflix, shared Java libraries support applications developed across a large, independently evolving repository ecosystem. A library change begins in one repository, but its impact can reach many others. Producers can see the API diff in front of them. What they often cannot see is who still depends on the sy",
-    "published_iso": "2026-10-23T18:32:51+00:00",
-    "published_display": "2026-10-23",
     "feed_url": "https://netflixtechblog.com/feed"
   },
   {

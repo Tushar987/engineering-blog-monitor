@@ -1,5 +1,45 @@
 [
   {
+    "id": "https://martinfowler.com/fragments/2026-12-21.html",
+    "blog_name": "Martin Fowler",
+    "title": "Fragments: December 21",
+    "link": "https://martinfowler.com/fragments/2026-12-21.html",
+    "summary": "Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. In one conversation about AI my interlocutor observed that the limit on how fast you can make a car go is its brakes. That brought to mind a rare thing for me - a sporting analogy. In the 60’s and 70’s Formula 1 cars had powerful engines, but the safety measures didn’t keep up. So during that period a couple of drivers a year were killed, until the sport got safety under control. We seem to ",
+    "published_iso": "2026-12-21T20:38:00+00:00",
+    "published_display": "2026-12-21",
+    "feed_url": "https://martinfowler.com/feed.atom"
+  },
+  {
+    "id": "https://medium.com/p/68e747e53371",
+    "blog_name": "Netflix Tech Blog",
+    "title": "Building a Real-Time Ads Entity Graph",
+    "link": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+    "summary": "By: Gerard Taylor , George Pesmazoglou , Alejandro Quesada and Nathaniel Navarro Everything in Netflix Ads today hangs off a chain of ~100M relationships between 245 entity types and ~65M entity instances. An advertiser buys through one or more ad accounts, each account holds campaigns (the contracts that say what the advertiser has bought), and each campaign breaks down into line items, the units that are targeted, priced and delivered. Any one of these entities is easy to describe on their own",
+    "published_iso": "2026-12-21T18:20:37+00:00",
+    "published_display": "2026-12-21",
+    "feed_url": "https://netflixtechblog.com/feed"
+  },
+  {
+    "id": "https://engineering.fb.com/?p=25392",
+    "blog_name": "Meta Engineering",
+    "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+    "link": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+    "summary": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us to accelerate our transition in order to make sure our systems and users are secure for the long term. We plan [...] Read More... The post Accelerating Meta’s Migration to Post-Quantum Cryptography appeared first on Engineering at Meta .",
+    "published_iso": "2026-12-21T17:00:08+00:00",
+    "published_display": "2026-12-21",
+    "feed_url": "https://engineering.fb.com/feed/"
+  },
+  {
+    "id": "01MA5RQ1RCT3KFPADDZKRF1CH2",
+    "blog_name": "Cloudflare Blog",
+    "title": "Introducing global rate limiting",
+    "link": "https://blog.cloudflare.com/global-rate-limiting/",
+    "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+    "published_iso": "2026-12-21T14:00:00+00:00",
+    "published_display": "2026-12-21",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
     "id": "https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families",
     "blog_name": "ByteByteGo",
     "title": "EP237: Top AI Lab Model Families",
@@ -670,16 +710,6 @@
     "feed_url": "https://stripe.com/blog/feed.rss"
   },
   {
-    "id": "https://engineering.fb.com/?p=25140",
-    "blog_name": "Meta Engineering",
-    "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
-    "link": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
-    "summary": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fraction of the data. The key insight was surprisingly [...] Read More... The post Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L appeared first on Engineering at Meta .",
-    "published_iso": "2026-12-02T18:00:15+00:00",
-    "published_display": "2026-12-02",
-    "feed_url": "https://engineering.fb.com/feed/"
-  },
-  {
     "id": "https://blog.bytebytego.com/p/how-llms-see-a-picture",
     "blog_name": "ByteByteGo",
     "title": "How LLMs See a Picture",
@@ -818,16 +848,6 @@
     "published_iso": "2026-11-24T00:00:00+00:00",
     "published_display": "2026-11-24",
     "feed_url": "https://discord.com/blog/rss.xml"
-  },
-  {
-    "id": "01M7XNSFEMYQNMHGRYWVF2TQ82",
-    "blog_name": "Cloudflare Blog",
-    "title": "Probing DNS at Cloudflare",
-    "link": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
-    "summary": "At Cloudflare we’ve built tools to enable teams to extend our internal testing framework and build test tooling for networking protocols. This is the story of how this was used for DNS.",
-    "published_iso": "2026-11-23T14:00:00+00:00",
-    "published_display": "2026-11-23",
-    "feed_url": "https://blog.cloudflare.com/rss/"
   },
   {
     "id": "https://stripe.com/blog/custom-software-specialized-workflows-and-other-new-growth-paths-from-saas-platform-summit",
@@ -1300,16 +1320,6 @@
     "feed_url": "https://netflixtechblog.com/feed"
   },
   {
-    "id": "https://medium.com/p/2e6b42810f49",
-    "blog_name": "Netflix Tech Blog",
-    "title": "Multi‑Ratio Video Resizing for Mobile Feed and Marketing",
-    "link": "https://netflixtechblog.com/multi-ratio-video-resizing-for-mobile-feed-and-marketing-2e6b42810f49?source=rss----2615bd06b42e---4",
-    "summary": "Serdar Cellat , Yuchen Xie , Bernadette Marcu , Blaid Burgess , Cody Jarrett , Carlos Pereira , Qing Shi , Samuel Carvajal , Manuel Pamplona , Dorothy Jung , Feiko Ritsema , Benjamin Klein , Alex Woo , Eugene Lok , Anna Pulido , Rebecka Swe , Sanford Holsapple , Ranjith Kumar Shetty Introduction Clips in the Netflix mobile app. At Netflix, a crucial part of our mission is ensuring our content looks stunning on any device. Vertical formats are increasingly important for Netflix, as we have 1.2B f",
-    "published_iso": "2026-10-26T16:01:02+00:00",
-    "published_display": "2026-10-26",
-    "feed_url": "https://netflixtechblog.com/feed"
-  },
-  {
     "id": "https://shopify.engineering/remote-dev",
     "blog_name": "Shopify Engineering",
     "title": "We gave AI agents a mobile dev environment",
@@ -1577,16 +1587,6 @@
     "summary": "I have a lot of mixed feelings about AI and LLM technology. I’m fascinated by its effect on our profession, excited by the potential gains in productivity - and thus the products we could rapidly build. On the other hand, I’m fearful of the damage AI might cause: agent swarms taking over our virtual and physical infrastructure, designing bio weapons. But, back on my first hand, LLMs might also design miracle cures, and come up with clever ways to raise our prosperity. Fundamentally I don’t think",
     "published_iso": "2026-09-17T13:50:00+00:00",
     "published_display": "2026-09-17",
-    "feed_url": "https://martinfowler.com/feed.atom"
-  },
-  {
-    "id": "https://martinfowler.com/fragments/2026-09-16.html",
-    "blog_name": "Martin Fowler",
-    "title": "Fragments: September 16",
-    "link": "https://martinfowler.com/fragments/2026-09-16.html",
-    "summary": "Reports of agentic hacking continue, in this case it happened back in May and it seems OpenAI did not disclose that they were responsible. Simon Willison sees two options: After the Hugging Face and Wiki attacks OpenAI were still unable to review their previous logs and determine that they had previously attacked RubyGems. They knew about the attack on RubyGems and made the decision not to reach out to the RubyGems team about it. Both of these are bad! Given this incident, the Hugging Face situa",
-    "published_iso": "2026-09-16T20:05:00+00:00",
-    "published_display": "2026-09-16",
     "feed_url": "https://martinfowler.com/feed.atom"
   },
   {

@@ -272,6 +272,7 @@
     "https://blog.bytebytego.com/p/how-doordash-built-a-testing-system"
   ],
   "https://blog.cloudflare.com/rss/": [
+    "01MA5RQ1RCT3KFPADDZKRF1CH2",
     "01MA505FZ1S49TWEDH20JJ4TQK",
     "01M9XX5NJ8NNKGBV1F4T5F9V3H",
     "01M9Y4A7T21ECY8XCR6D5JX4TQ",
@@ -470,18 +471,18 @@
     "YqZRSH26JlDBUNvwASOr2",
     "FWKHybUFEZFSsFCrbEwAd",
     "6dNg0U03j4cnbacP8txDok",
-    "3qEwyKxigFNDK4JTlPfl8A",
-    "6BmERiKIIt4pIJoFmNy7Jn"
+    "3qEwyKxigFNDK4JTlPfl8A"
   ],
   "https://developers.googleblog.com/feeds/posts/default?alt=rss": [
-    "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
-    "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
-    "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+    "https://developers.googleblog.com/using-decision-models-with-a2ui/",
     "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
-    "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+    "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+    "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+    "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
     "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-    "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+    "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
     "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+    "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
     "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
     "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
     "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
@@ -748,6 +749,7 @@
     "https://discord.com/blog/modern-image-formats-at-discord-supporting-webp-and-avif"
   ],
   "https://engineering.fb.com/feed/": [
+    "https://engineering.fb.com/?p=25392",
     "https://engineering.fb.com/?p=25315",
     "https://engineering.fb.com/?p=25265",
     "https://engineering.fb.com/?p=25277",
@@ -823,6 +825,7 @@
     "65bceaca3953980001659b4b"
   ],
   "https://martinfowler.com/feed.atom": [
+    "https://martinfowler.com/fragments/2026-12-21.html",
     "tag:martinfowler.com,2026-12-17:Owning-the-story-and-outsourcing-visuals-to-AI",
     "https://martinfowler.com/fragments/2026-12-15.html",
     "https://martinfowler.com/fragments/2026-12-05.html",
@@ -849,10 +852,10 @@
     "https://martinfowler.com/fragments/2026-09-24.html",
     "tag:martinfowler.com,2026-09-24:Healthy-Feedback",
     "https://martinfowler.com/articles/2026-dont-like-llms.html",
-    "https://martinfowler.com/fragments/2026-09-16.html",
     "tag:martinfowler.com,2026-09-15:Nail-the-Narrative",
     "tag:martinfowler.com,2026-09-09:Social-Media-Engagement--summer-2026",
     "tag:martinfowler.com,2026-09-08:Do-you-even-need-a-presentation-",
+    "https://martinfowler.com/fragments/2026-09-16.html",
     "https://martinfowler.com/bliki/ParacelsusMaxim.html",
     "https://martinfowler.com/fragments/2026-09-08.html",
     "tag:martinfowler.com,2026-09-02:An-Accidental-Blackboard",
@@ -933,6 +936,7 @@
     "https://medium.com/p/c714d6910b45"
   ],
   "https://netflixtechblog.com/feed": [
+    "https://medium.com/p/68e747e53371",
     "https://medium.com/p/8626c8d802f4",
     "https://medium.com/p/c8f6e4c505e7",
     "https://medium.com/p/09a835d6335a",

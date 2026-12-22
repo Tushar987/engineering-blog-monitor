@@ -1,5 +1,45 @@
 [
   {
+    "id": "01MAFFS3HNHHXBQHWDFYYGRXT0",
+    "blog_name": "Cloudflare Blog",
+    "title": "How we built UDP flood protection for Cloudflare Realtime",
+    "link": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+    "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+    "published_iso": "2026-12-22T18:28:16+00:00",
+    "published_display": "2026-12-22",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
+    "id": "01MAFBE9Y3Q6P5T5T6T1D3RJBV",
+    "blog_name": "Cloudflare Blog",
+    "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+    "link": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+    "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+    "published_iso": "2026-12-22T17:10:18+00:00",
+    "published_display": "2026-12-22",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
+    "id": "https://blog.bytebytego.com/p/how-to-make-a-stronger-model-by-stitching",
+    "blog_name": "ByteByteGo",
+    "title": "How To Make A Stronger Model By Stitching Together Multiple Models",
+    "link": "https://blog.bytebytego.com/p/how-to-make-a-stronger-model-by-stitching",
+    "summary": "In this article, we&#8217;re going to look at this in detail.",
+    "published_iso": "2026-12-22T16:30:46+00:00",
+    "published_display": "2026-12-22",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
+    "id": "https://discord.com/blog/discord-update-december-22-2026",
+    "blog_name": "Discord Engineering",
+    "title": "Discord Update: December 22, 2026",
+    "link": "https://discord.com/blog/discord-update-december-22-2026",
+    "summary": "Check out the finer details of the more technical fixes recently implemented in Discord.",
+    "published_iso": "2026-12-22T00:00:00+00:00",
+    "published_display": "2026-12-22",
+    "feed_url": "https://discord.com/blog/rss.xml"
+  },
+  {
     "id": "https://martinfowler.com/fragments/2026-12-21.html",
     "blog_name": "Martin Fowler",
     "title": "Fragments: December 21",
@@ -780,16 +820,6 @@
     "feed_url": "https://blog.bytebytego.com/feed"
   },
   {
-    "id": "01M8QHTG2X8919VMG9FHJMCABJ",
-    "blog_name": "Cloudflare Blog",
-    "title": "Post-quantum cryptography is still safe",
-    "link": "https://blog.cloudflare.com/pq-is-still-safe/",
-    "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
-    "published_iso": "2026-12-01T01:04:14+00:00",
-    "published_display": "2026-12-01",
-    "feed_url": "https://blog.cloudflare.com/rss/"
-  },
-  {
     "id": "https://medium.com/p/a13b8b1ae8da",
     "blog_name": "Netflix Tech Blog",
     "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
@@ -818,26 +848,6 @@
     "published_iso": "2026-11-29T17:26:33+00:00",
     "published_display": "2026-11-29",
     "feed_url": "https://blog.bytebytego.com/feed"
-  },
-  {
-    "id": "https://blog.bytebytego.com/p/limited-time-offer-all-in-one-interview-33c",
-    "blog_name": "ByteByteGo",
-    "title": "⏳ LIMITED TIME OFFER: All in One Interview Prep Black Friday Sale",
-    "link": "https://blog.bytebytego.com/p/limited-time-offer-all-in-one-interview-33c",
-    "summary": "Yearly Black Friday sale is now live!",
-    "published_iso": "2026-11-27T15:30:45+00:00",
-    "published_display": "2026-11-27",
-    "feed_url": "https://blog.bytebytego.com/feed"
-  },
-  {
-    "id": "01M87EHEACB4SNPV680X1CZPQ1",
-    "blog_name": "Cloudflare Blog",
-    "title": "Introducing Search for Agents",
-    "link": "https://blog.cloudflare.com/search-for-agents/",
-    "summary": "Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support.",
-    "published_iso": "2026-11-25T14:00:00+00:00",
-    "published_display": "2026-11-25",
-    "feed_url": "https://blog.cloudflare.com/rss/"
   },
   {
     "id": "https://discord.com/blog/black-friday-2026",
@@ -2908,16 +2918,6 @@
     "published_iso": "2025-06-12T18:38:14+00:00",
     "published_display": "2025-06-12",
     "feed_url": "https://shopify.engineering/blog.atom"
-  },
-  {
-    "id": "https://discord.com/blog/discord-social-sdk-updates-integrations",
-    "blog_name": "Discord Engineering",
-    "title": "Discord Social SDK Updates & Integrations",
-    "link": "https://discord.com/blog/discord-social-sdk-updates-integrations",
-    "summary": "Dig into the latest news about the Discord Social SDK! Learn how Facepunch Studios implemented the SDK directly in their game Rust to enhance their player’s social experience, and how you can do the same.",
-    "published_iso": "2025-06-05T00:00:00+00:00",
-    "published_display": "2025-06-05",
-    "feed_url": "https://discord.com/blog/rss.xml"
   },
   {
     "id": "https://shopify.engineering/resilient-import-maps",

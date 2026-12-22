@@ -119,6 +119,7 @@
     "d4d29b07b87e5cdd51a7c5bca643edfbbf406283"
   ],
   "https://blog.bytebytego.com/feed": [
+    "https://blog.bytebytego.com/p/how-to-make-a-stronger-model-by-stitching",
     "https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families",
     "https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution",
     "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
@@ -272,6 +273,8 @@
     "https://blog.bytebytego.com/p/how-doordash-built-a-testing-system"
   ],
   "https://blog.cloudflare.com/rss/": [
+    "01MAFFS3HNHHXBQHWDFYYGRXT0",
+    "01MAFBE9Y3Q6P5T5T6T1D3RJBV",
     "01MA5RQ1RCT3KFPADDZKRF1CH2",
     "01MA505FZ1S49TWEDH20JJ4TQK",
     "01M9XX5NJ8NNKGBV1F4T5F9V3H",
@@ -469,20 +472,19 @@
     "1WYEYtVwQSo4H3jKHTcKmO",
     "3wrqj94tEFsKCZ8OBUE52R",
     "YqZRSH26JlDBUNvwASOr2",
-    "FWKHybUFEZFSsFCrbEwAd",
-    "6dNg0U03j4cnbacP8txDok",
-    "3qEwyKxigFNDK4JTlPfl8A"
+    "FWKHybUFEZFSsFCrbEwAd"
   ],
   "https://developers.googleblog.com/feeds/posts/default?alt=rss": [
+    "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
     "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+    "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
     "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
     "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
     "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
-    "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
     "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
     "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
-    "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
     "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+    "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
     "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
     "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
     "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
@@ -616,6 +618,7 @@
     "https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/"
   ],
   "https://discord.com/blog/rss.xml": [
+    "https://discord.com/blog/discord-update-december-22-2026",
     "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
     "https://discord.com/blog/discord-patch-notes-december-14-2026",
     "https://discord.com/blog/checkpoint-2026-discover-your-stats-cook-up-a-unique-character",

@@ -1,5 +1,25 @@
 [
   {
+    "id": "acd071bd9c09e7dd2586fdd67cfc2e9e8f979149",
+    "blog_name": "AWS Architecture Blog",
+    "title": "How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore",
+    "link": "https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/",
+    "summary": "QyrusAI built AI Session on Amazon Bedrock AgentCore and AWS Device Farm and estimates it lowers mobile testing costs by 79%, with reviewable evidence from real Android and iOS devices. See how QyrusAI turns a natural-language test objective into a managed, auditable agent run on AWS.",
+    "published_iso": "2026-12-22T21:07:23+00:00",
+    "published_display": "2026-12-22",
+    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
+  },
+  {
+    "id": "01MAFQBDWXXVWJMYWVG0KB51M4",
+    "blog_name": "Cloudflare Blog",
+    "title": "Introducing Autonomous WAF: The attack is in the pattern",
+    "link": "https://blog.cloudflare.com/autonomous-waf/",
+    "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+    "published_iso": "2026-12-22T20:50:57+00:00",
+    "published_display": "2026-12-22",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
     "id": "01MAFFS3HNHHXBQHWDFYYGRXT0",
     "blog_name": "Cloudflare Blog",
     "title": "How we built UDP flood protection for Cloudflare Realtime",
@@ -780,16 +800,6 @@
     "feed_url": "https://shopify.engineering/blog.atom"
   },
   {
-    "id": "01M8T07HRDAQ8TNX7HV9JM3BBB",
-    "blog_name": "Cloudflare Blog",
-    "title": "Varlock is joining Cloudflare",
-    "link": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
-    "summary": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
-    "published_iso": "2026-12-02T14:00:00+00:00",
-    "published_display": "2026-12-02",
-    "feed_url": "https://blog.cloudflare.com/rss/"
-  },
-  {
     "id": "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
     "blog_name": "Stripe Engineering",
     "title": "Launch global cards faster with Stripe’s managed stablecoin card program",
@@ -1188,16 +1198,6 @@
     "published_iso": "2026-11-10T14:10:00+00:00",
     "published_display": "2026-11-10",
     "feed_url": "https://martinfowler.com/feed.atom"
-  },
-  {
-    "id": "27a2686e2e42734176b93a5e5b1aab32fef27ce6",
-    "blog_name": "AWS Architecture Blog",
-    "title": "Transforming fleet analytics for Novus Hi-Tech through agentic AI",
-    "link": "https://aws.amazon.com/blogs/architecture/transforming-fleet-analytics-for-novus-hi-tech-through-agentic-ai/",
-    "summary": "Learn how Novus Hi-Tech, with the AWS Prototyping and AI Customer Engineering (PACE) team, built FleetGPT, an agentic AI solution on Amazon Bedrock that turns fleet IoT data into real-time safety interventions through natural language querying, automated investigation, and AI-powered driver voice calls, cutting road-behavior violations by 46% and drowsiness alerts by 55%.",
-    "published_iso": "2026-11-09T20:34:35+00:00",
-    "published_display": "2026-11-09",
-    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
   },
   {
     "id": "https://medium.com/p/d7d85859d808",

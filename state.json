@@ -1,5 +1,6 @@
 {
   "https://aws.amazon.com/blogs/architecture/feed/": [
+    "71e296a57cd7458e80ef5b4a122f5a7cba2fa818",
     "acd071bd9c09e7dd2586fdd67cfc2e9e8f979149",
     "55bf2044edd4890ffb2a9a14c9d418b8c4c17b44",
     "02c3e9f6ac88f4c2d2d26a6aeee12a934ab3e377",
@@ -120,6 +121,7 @@
     "d4d29b07b87e5cdd51a7c5bca643edfbbf406283"
   ],
   "https://blog.bytebytego.com/feed": [
+    "https://blog.bytebytego.com/p/the-different-database-shapes-and",
     "https://blog.bytebytego.com/p/how-to-make-a-stronger-model-by-stitching",
     "https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families",
     "https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution",
@@ -274,6 +276,7 @@
     "https://blog.bytebytego.com/p/how-doordash-built-a-testing-system"
   ],
   "https://blog.cloudflare.com/rss/": [
+    "01MAJ6J2FRJKHAMR2R7EGAATC3",
     "01MAFQBDWXXVWJMYWVG0KB51M4",
     "01MAFFS3HNHHXBQHWDFYYGRXT0",
     "01MAFBE9Y3Q6P5T5T6T1D3RJBV",
@@ -472,8 +475,7 @@
     "7zbgYCOZDfvIIsVrPpZ8xJ",
     "3xHevpKOOM76zUSrlPcQno",
     "1WYEYtVwQSo4H3jKHTcKmO",
-    "3wrqj94tEFsKCZ8OBUE52R",
-    "YqZRSH26JlDBUNvwASOr2"
+    "3wrqj94tEFsKCZ8OBUE52R"
   ],
   "https://developers.googleblog.com/feeds/posts/default?alt=rss": [
     "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",

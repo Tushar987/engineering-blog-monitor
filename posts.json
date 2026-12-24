@@ -1,5 +1,35 @@
 [
   {
+    "id": "https://blog.bytebytego.com/p/the-different-database-shapes-and",
+    "blog_name": "ByteByteGo",
+    "title": "The Different Database Shapes and Why They Exist",
+    "link": "https://blog.bytebytego.com/p/the-different-database-shapes-and",
+    "summary": "In this article, we&#8217;re going to look at how different types of databases handle this type of problem.",
+    "published_iso": "2026-12-24T16:30:54+00:00",
+    "published_display": "2026-12-24",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
+    "id": "71e296a57cd7458e80ef5b4a122f5a7cba2fa818",
+    "blog_name": "AWS Architecture Blog",
+    "title": "Building partition-aware infrastructure as code for the AWS European Sovereign Cloud",
+    "link": "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/",
+    "summary": "Build one CDK or Terraform codebase and one pipeline that deploy the same workload to AWS Regions and to the AWS European Sovereign Cloud. This post covers four principles for partition-aware infrastructure as code and introduces esc-preflight, an open source CLI that scans your templates, CDK assembly, or Terraform plan before you deploy.",
+    "published_iso": "2026-12-23T21:49:43+00:00",
+    "published_display": "2026-12-23",
+    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
+  },
+  {
+    "id": "01MAJ6J2FRJKHAMR2R7EGAATC3",
+    "blog_name": "Cloudflare Blog",
+    "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+    "link": "https://blog.cloudflare.com/tepd-disaggregation/",
+    "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+    "published_iso": "2026-12-23T20:11:04+00:00",
+    "published_display": "2026-12-23",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
     "id": "acd071bd9c09e7dd2586fdd67cfc2e9e8f979149",
     "blog_name": "AWS Architecture Blog",
     "title": "How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore",
@@ -750,16 +780,6 @@
     "feed_url": "https://blog.bytebytego.com/feed"
   },
   {
-    "id": "01M8XVW93E0KAJH0HTD8QVZM69",
-    "blog_name": "Cloudflare Blog",
-    "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-    "link": "https://blog.cloudflare.com/project-quantum-leap/",
-    "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
-    "published_iso": "2026-12-03T12:13:29+00:00",
-    "published_display": "2026-12-03",
-    "feed_url": "https://blog.cloudflare.com/rss/"
-  },
-  {
     "id": "https://stripe.com/blog/pqc",
     "blog_name": "Stripe Engineering",
     "title": "Securing internet commerce with post-quantum cryptography (PQC)",
@@ -847,16 +867,6 @@
     "summary": "In this article, we&#8217;ll look at how the Airbnb engineering team built such a solution.",
     "published_iso": "2026-11-30T16:30:57+00:00",
     "published_display": "2026-11-30",
-    "feed_url": "https://blog.bytebytego.com/feed"
-  },
-  {
-    "id": "https://blog.bytebytego.com/p/last-call-cyber-monday-sale-on-bytebytego",
-    "blog_name": "ByteByteGo",
-    "title": "Last Call: Cyber Monday Sale on ByteByteGo Live Courses Ends Soon",
-    "link": "https://blog.bytebytego.com/p/last-call-cyber-monday-sale-on-bytebytego",
-    "summary": "Our biggest sale of the year is live!",
-    "published_iso": "2026-11-29T17:26:33+00:00",
-    "published_display": "2026-11-29",
     "feed_url": "https://blog.bytebytego.com/feed"
   },
   {
@@ -1158,16 +1168,6 @@
     "published_iso": "2026-11-10T18:01:02+00:00",
     "published_display": "2026-11-10",
     "feed_url": "https://medium.com/feed/airbnb-engineering"
-  },
-  {
-    "id": "f6a9f56d5db460e2fbdd27c136c5cb5b1ae0fe52",
-    "blog_name": "AWS Architecture Blog",
-    "title": "Self-service regional failover with Amazon Application Recovery Controller Region Switch and centralized ingress controls",
-    "link": "https://aws.amazon.com/blogs/architecture/self-service-regional-failover-with-amazon-application-recovery-controller-region-switch-and-centralized-ingress-controls/",
-    "summary": "Application teams in regulated enterprises can execute self-service regional failover with Amazon Application Recovery Controller (ARC) Region Switch, even behind centrally managed ingress proxy fleets. Learn how Transit Gateway peering, Route 53 Private Hosted Zones, and VPC Lattice preserve security controls while removing cross-team coordination during DR.",
-    "published_iso": "2026-11-10T16:48:09+00:00",
-    "published_display": "2026-11-10",
-    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
   },
   {
     "id": "https://shopify.engineering/shopify-app-rebuild",

@@ -1,5 +1,35 @@
 [
   {
+    "id": "https://engineering.fb.com/?p=25429",
+    "blog_name": "Meta Engineering",
+    "title": "Astryx: Building a Design System With the Community",
+    "link": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+    "summary": "In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since Astryx went public, the project has grown with new features, community [...] Read More... The post Astryx: Building a Design System With the Community appeared first on Engineering at Meta .",
+    "published_iso": "2026-12-28T17:00:17+00:00",
+    "published_display": "2026-12-28",
+    "feed_url": "https://engineering.fb.com/feed/"
+  },
+  {
+    "id": "https://medium.com/p/3c697eeed4e4",
+    "blog_name": "Netflix Tech Blog",
+    "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+    "link": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+    "summary": "How we rebuilt the platform that runs machine learning over every title Netflix receives — creating assets like artwork, clips and synopses, and extracting insights like tags and maturity ratings — and found that most of our pipeline was waiting. Dewang Sultania , Harry Singh , Victor Chiapaikeo , Obi-Ike Nwoke , Benjamin Klein Every title on Netflix needs promotional and descriptive material around launch: artwork, clips, synopses, tags, maturity ratings. Our team runs the machine learning pipe",
+    "published_iso": "2026-12-28T16:47:45+00:00",
+    "published_display": "2026-12-28",
+    "feed_url": "https://netflixtechblog.com/feed"
+  },
+  {
+    "id": "https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more",
+    "blog_name": "ByteByteGo",
+    "title": "How Meta’s Andromeda Evaluates More Than a Billion Ads per Second",
+    "link": "https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more",
+    "summary": "In this article, we&#8217;re going to look at how they built Andromeda.",
+    "published_iso": "2026-12-28T16:30:59+00:00",
+    "published_display": "2026-12-28",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
     "id": "https://blog.bytebytego.com/p/the-different-database-shapes-and",
     "blog_name": "ByteByteGo",
     "title": "The Different Database Shapes and Why They Exist",
@@ -730,16 +760,6 @@
     "feed_url": "https://blog.bytebytego.com/feed"
   },
   {
-    "id": "https://engineering.fb.com/?p=25176",
-    "blog_name": "Meta Engineering",
-    "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
-    "link": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
-    "summary": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language models (LLMs) for use in ads recommendations. By treating engagement history as an indexed set [...] Read More... The post Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Contex",
-    "published_iso": "2026-12-04T18:56:54+00:00",
-    "published_display": "2026-12-04",
-    "feed_url": "https://engineering.fb.com/feed/"
-  },
-  {
     "id": "https://shopify.engineering/bfcm-war-room",
     "blog_name": "Shopify Engineering",
     "title": "Inside Shopify's BFCM war room",
@@ -858,16 +878,6 @@
     "published_iso": "2026-11-30T17:01:05+00:00",
     "published_display": "2026-11-30",
     "feed_url": "https://netflixtechblog.com/feed"
-  },
-  {
-    "id": "https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline",
-    "blog_name": "ByteByteGo",
-    "title": "Airbnb’s Same-Day Bug Fix Pipeline for Prod LLMs",
-    "link": "https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline",
-    "summary": "In this article, we&#8217;ll look at how the Airbnb engineering team built such a solution.",
-    "published_iso": "2026-11-30T16:30:57+00:00",
-    "published_display": "2026-11-30",
-    "feed_url": "https://blog.bytebytego.com/feed"
   },
   {
     "id": "https://discord.com/blog/black-friday-2026",
@@ -1318,16 +1328,6 @@
     "published_iso": "2026-10-27T00:00:00+00:00",
     "published_display": "2026-10-27",
     "feed_url": "https://discord.com/blog/rss.xml"
-  },
-  {
-    "id": "https://medium.com/p/6b0811a1c015",
-    "blog_name": "Netflix Tech Blog",
-    "title": "Making Failure Diagnosis Reliable with Pensive AI",
-    "link": "https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015?source=rss----2615bd06b42e---4",
-    "summary": "By Praneeth Yenugutala , Victor Dusa , Anastasia Samoilova , Megan Ren , Justin Wei , Marcelo Mayworm At Netflix, data and machine learning practitioners run millions of workloads each day across orchestration systems and compute engines such as Titus, Spark, Trino, and Druid. On peak days, roughly 100,000 workloads fail. When workloads fail, the failure itself is only the beginning. Someone still needs to find the useful signal in several logs, decide whether the cause sits in their code or the",
-    "published_iso": "2026-10-26T17:04:57+00:00",
-    "published_display": "2026-10-26",
-    "feed_url": "https://netflixtechblog.com/feed"
   },
   {
     "id": "https://shopify.engineering/remote-dev",

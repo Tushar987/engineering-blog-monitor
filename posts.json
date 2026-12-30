@@ -1,5 +1,45 @@
 [
   {
+    "id": "649835d013afbed1210f2a79a19808d91d907756",
+    "blog_name": "AWS Architecture Blog",
+    "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 3",
+    "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3/",
+    "summary": "In the final post of the series, put your Well-Architected optimization recommendations to work with AWS Ops Agent: ask the agent about them, apply fixes through change control, share optimization profiles with workload teams, report across your organization, and shift left by reviewing infrastructure as code before it ships.",
+    "published_iso": "2026-12-30T18:16:58+00:00",
+    "published_display": "2026-12-30",
+    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
+  },
+  {
+    "id": "e7fcaa8301822cf25eb23fb27371a5832da29577",
+    "blog_name": "AWS Architecture Blog",
+    "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 2",
+    "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2/",
+    "summary": "Part 2 of the series goes deeper into tuning Well-Architected optimization in AWS Ops Agent: define application context and boundaries, choose Well-Architected pillars, write goals it can rank against, and turn on the data sources that sharpen recommendations for your own environment.",
+    "published_iso": "2026-12-30T18:16:43+00:00",
+    "published_display": "2026-12-30",
+    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
+  },
+  {
+    "id": "d604d8d65e3e7713cbc4505326118626d60d4b75",
+    "blog_name": "AWS Architecture Blog",
+    "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 1",
+    "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-1/",
+    "summary": "Well-Architected optimization, from AWS Support and integrated with AWS Ops Agent, continuously analyzes your accounts and delivers prioritized recommendations across cost, security, resilience, and performance. In this first post of a three-part series, learn how to design and onboard optimization profiles so your recommendations stay relevant from day one.",
+    "published_iso": "2026-12-30T18:16:26+00:00",
+    "published_display": "2026-12-30",
+    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
+  },
+  {
+    "id": "https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to",
+    "blog_name": "ByteByteGo",
+    "title": "How DoorDash Uses a Transformer to Decide Which Stores We See First",
+    "link": "https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to",
+    "summary": "In this article, we&#8217;re going to look at how DoorDash developed its first Transformer for homepage store ranking.",
+    "published_iso": "2026-12-30T16:31:00+00:00",
+    "published_display": "2026-12-30",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
     "id": "https://engineering.fb.com/?p=25429",
     "blog_name": "Meta Engineering",
     "title": "Astryx: Building a Design System With the Community",
@@ -860,16 +900,6 @@
     "feed_url": "https://shopify.engineering/blog.atom"
   },
   {
-    "id": "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search",
-    "blog_name": "ByteByteGo",
-    "title": "How Pinterest Built LLM-Powered Search in 20 Languages With Minimal Training",
-    "link": "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search",
-    "summary": "In this article, we&#8217;ll try to understand the design behind this approach.",
-    "published_iso": "2026-12-01T16:30:38+00:00",
-    "published_display": "2026-12-01",
-    "feed_url": "https://blog.bytebytego.com/feed"
-  },
-  {
     "id": "https://medium.com/p/a13b8b1ae8da",
     "blog_name": "Netflix Tech Blog",
     "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
@@ -1090,26 +1120,6 @@
     "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
   },
   {
-    "id": "91ce29ebd48a097f36e161515cb31060c32704b3",
-    "blog_name": "AWS Architecture Blog",
-    "title": "Scale distributed AI workloads with Ray and Anyscale on Amazon EC2",
-    "link": "https://aws.amazon.com/blogs/architecture/scale-distributed-ai-workloads-with-ray-and-anyscale-on-amazon-ec2/",
-    "summary": "Building multimodal AI/ML pipelines on Amazon EC2 means scaling distributed compute, controlling costs across stages, and keeping up with new models and hardware. This post shows how the Ray-powered Anyscale application on AWS helps you deploy Ray across three compute options and scale from prototype to production without code changes.",
-    "published_iso": "2026-11-12T20:51:20+00:00",
-    "published_display": "2026-11-12",
-    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
-  },
-  {
-    "id": "ce76eb437354488a193ae08f901d905b396214f5",
-    "blog_name": "AWS Architecture Blog",
-    "title": "Inside an enterprise AI agent: A governed, observable loop architecture",
-    "link": "https://aws.amazon.com/blogs/architecture/inside-an-enterprise-ai-agent-a-governed-observable-loop-architecture/",
-    "summary": "This post lays out a five-layer reference architecture for governed, observable enterprise AI agents on AWS: an API gateway, a five-phase agent runtime, a knowledge and state tier, platform services, and a cross-cutting trust and control framework. Each layer maps to managed AWS services, with the design patterns worth copying and the mistakes to avoid.",
-    "published_iso": "2026-11-12T19:31:28+00:00",
-    "published_display": "2026-11-12",
-    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
-  },
-  {
     "id": "https://shopify.engineering/cyber-chaos-monkey",
     "blog_name": "Shopify Engineering",
     "title": "Cyber Chaos Monkey: Staying ahead of security threats with AI agents",
@@ -1138,16 +1148,6 @@
     "published_iso": "2026-11-12T00:00:00+00:00",
     "published_display": "2026-11-12",
     "feed_url": "https://discord.com/blog/rss.xml"
-  },
-  {
-    "id": "8b9fad4748a4d59131110e00f9e8ed7881e76f6d",
-    "blog_name": "AWS Architecture Blog",
-    "title": "How Zillow runs 100 million daily notifications on AWS Step Functions",
-    "link": "https://aws.amazon.com/blogs/architecture/how-zillow-runs-100-million-daily-notifications-on-aws-step-functions/",
-    "summary": "Zillow sends more than 100 million personalized notifications a day, each as a short-lived AWS Step Functions Express workflow. See how the Comms Experience team replaced more than 10 campaign generators with one configuration-driven orchestration platform and a library of reusable content modules.",
-    "published_iso": "2026-11-11T23:25:00+00:00",
-    "published_display": "2026-11-11",
-    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
   },
   {
     "id": "https://shopify.engineering/generative-discovery",

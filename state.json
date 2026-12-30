@@ -1,5 +1,8 @@
 {
   "https://aws.amazon.com/blogs/architecture/feed/": [
+    "649835d013afbed1210f2a79a19808d91d907756",
+    "e7fcaa8301822cf25eb23fb27371a5832da29577",
+    "d604d8d65e3e7713cbc4505326118626d60d4b75",
     "71e296a57cd7458e80ef5b4a122f5a7cba2fa818",
     "acd071bd9c09e7dd2586fdd67cfc2e9e8f979149",
     "55bf2044edd4890ffb2a9a14c9d418b8c4c17b44",
@@ -121,6 +124,7 @@
     "d4d29b07b87e5cdd51a7c5bca643edfbbf406283"
   ],
   "https://blog.bytebytego.com/feed": [
+    "https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to",
     "https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more",
     "https://blog.bytebytego.com/p/the-different-database-shapes-and",
     "https://blog.bytebytego.com/p/how-to-make-a-stronger-model-by-stitching",

@@ -1,5 +1,15 @@
 [
   {
+    "id": "https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the",
+    "blog_name": "ByteByteGo",
+    "title": "The Hidden Infrastructure of the Internet",
+    "link": "https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the",
+    "summary": "In this article, we&#8217;re going to look at this hidden layer in detail.",
+    "published_iso": "2026-12-31T16:31:08+00:00",
+    "published_display": "2026-12-31",
+    "feed_url": "https://blog.bytebytego.com/feed"
+  },
+  {
     "id": "649835d013afbed1210f2a79a19808d91d907756",
     "blog_name": "AWS Architecture Blog",
     "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 3",
@@ -848,16 +858,6 @@
     "published_iso": "2026-12-03T00:00:00+00:00",
     "published_display": "2026-12-03",
     "feed_url": "https://stripe.com/blog/feed.rss"
-  },
-  {
-    "id": "https://blog.bytebytego.com/p/how-llms-see-a-picture",
-    "blog_name": "ByteByteGo",
-    "title": "How LLMs See a Picture",
-    "link": "https://blog.bytebytego.com/p/how-llms-see-a-picture",
-    "summary": "In this article, we&#8217;ll look at how LLMs see a picture.",
-    "published_iso": "2026-12-02T16:30:42+00:00",
-    "published_display": "2026-12-02",
-    "feed_url": "https://blog.bytebytego.com/feed"
   },
   {
     "id": "https://shopify.engineering/bfcm-skate-game",
